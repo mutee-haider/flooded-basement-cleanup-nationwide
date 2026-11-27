@@ -1,0 +1,148 @@
+{
+  "what-to-do-when-basement-floods": {
+    "table": {
+      "heading": "The first hour, in order",
+      "intro": "If you do nothing else, do these in this order. Safety comes before saving anything.",
+      "head": ["Order", "Action", "Why"],
+      "rows": [
+        ["1", "Keep everyone out of standing water that may be energized", "Electrocution is the top risk; the CDC warns against touching electrical equipment in or near water"],
+        ["2", "Cut power to the area only if you can reach the panel safely", "Otherwise have the utility or an electrician do it"],
+        ["3", "Stop the source if it is a reachable plumbing shut-off", "Stops an indoor leak at the source"],
+        ["4", "Photograph the damage and the water line", "Supports an insurance claim later"],
+        ["5", "Call a 24/7 flood cleanup line", "Extraction and drying should start within the EPA's 24 to 48 hour window"]
+      ]
+    }
+  },
+
+  "flooded-basement-cleanup-cost": {
+    "table": {
+      "heading": "What a written estimate should itemize",
+      "intro": "A single headline number is hard to compare. A useful estimate breaks the work into lines you can check.",
+      "head": ["Line item", "What it covers"],
+      "rows": [
+        ["Water extraction", "Pumping and removing standing water"],
+        ["Material removal", "Flood cuts, tear-out of unsalvageable drywall, insulation and flooring"],
+        ["Drying equipment and monitoring", "Air movers, dehumidifiers and daily moisture readings"],
+        ["Cleaning and sanitizing", "Antimicrobial treatment of salvageable surfaces"],
+        ["Reconstruction (often separate)", "Rebuilding drywall, flooring, trim and paint"]
+      ]
+    }
+  },
+
+  "flooded-basement-insurance-coverage": {
+    "table": {
+      "heading": "Coverage by water source, at a glance",
+      "intro": "This is general information, not a coverage determination. Your policy and insurer decide any specific loss.",
+      "head": ["Water source", "Policy that may apply", "Key question"],
+      "rows": [
+        ["Burst interior pipe", "Homeowners (sudden and accidental)", "Was it sudden and accidental?"],
+        ["Sewer or drain backup", "Water-backup endorsement", "Is the endorsement on the policy?"],
+        ["Sump pump overflow or failure", "Sump/backup endorsement", "Is overflow coverage included?"],
+        ["Rain or surface water at ground level", "Flood insurance", "Is there a separate flood policy?"],
+        ["Rising external floodwater", "Flood insurance (NFIP or private)", "What are the basement limits?"]
+      ]
+    }
+  },
+
+  "diy-vs-professional-basement-cleanup": {
+    "table": {
+      "heading": "DIY-reasonable vs call a professional",
+      "intro": "The line is not about confidence or tools. It is about the water, the materials and what you cannot verify.",
+      "head": ["Factor", "DIY can be reasonable", "Call a professional"],
+      "rows": [
+        ["Water category", "Clean (Category 1)", "Gray or black (storm, sewage, unknown)"],
+        ["Depth and time", "Shallow, caught within hours", "Deep, or sat long enough to soak in"],
+        ["Space", "Unfinished, sealed concrete", "Finished: drywall, carpet, flooring"],
+        ["Electrical / HVAC", "None in contact with water", "Panel, outlets or HVAC got wet"],
+        ["Hidden moisture", "None suspected", "Any musty smell or trapped water you cannot reach"]
+      ]
+    }
+  },
+
+  "sump-pump-failure-basement-cleanup": {
+    "table": {
+      "heading": "Why sump pumps fail when you need them",
+      "intro": "Sump failures cluster around heavy weather, which is exactly when groundwater surges.",
+      "head": ["Cause", "What happens"],
+      "rows": [
+        ["Power outage in a storm", "A standard pump stops while groundwater is rising"],
+        ["Stuck float switch", "The pump does not turn on"],
+        ["Clogged pit or intake", "The pump cannot move water"],
+        ["Overwhelmed or undersized pump", "Water comes in faster than it is removed"],
+        ["Age or mechanical failure", "The pump quits without warning"]
+      ]
+    }
+  },
+
+  "what-to-remove-after-basement-flood": {
+    "table": {
+      "heading": "Keep or remove, at a glance",
+      "intro": "General guidance; moisture readings and the water category make the final call.",
+      "head": ["Material", "Usually keep", "Usually remove"],
+      "rows": [
+        ["Concrete slab", "Clean and dry", ""],
+        ["Solid wood framing", "If sound and clean", "If contaminated or rotted"],
+        ["Drywall", "Clean water, brief, verified dry", "Contaminated or stayed wet"],
+        ["Fiberglass insulation", "", "When saturated or contaminated"],
+        ["Carpet", "Clean water, caught fast", "Gray or black water"],
+        ["Carpet padding", "", "Usually removed"],
+        ["Laminate flooring", "", "Once the core swells"]
+      ]
+    }
+  },
+
+  "water-under-basement-flooring": {
+    "table": {
+      "heading": "Signs water may be trapped under the floor",
+      "intro": "A dry-looking surface is not proof. These signs point to checking the subfloor with a meter.",
+      "head": ["Sign", "What it suggests"],
+      "rows": [
+        ["Musty smell with no visible source", "Moisture still present under or behind finishes"],
+        ["Cupping, lifting or soft spots", "Water in the subfloor or planks"],
+        ["Water came in around room edges", "It likely reached the subfloor through seams"],
+        ["A flood that sat for more than a few hours", "Time for water to migrate beneath the surface"]
+      ]
+    }
+  },
+
+  "how-to-choose-water-mitigation-company": {
+    "table": {
+      "heading": "Green flags vs red flags",
+      "intro": "Most of what separates a solid company from a risky one is documentation and transparency.",
+      "head": ["Green flag", "Red flag"],
+      "rows": [
+        ["Takes moisture readings and gives a drying log", "Sets fans and leaves, no readings"],
+        ["Written scope before anything is removed", "Pressure to sign a broad authorization on the spot"],
+        ["Works to IICRC S500 and can explain it", "Vague about standards or methods"],
+        ["Clear on equipment charges and how long they stay", "Won't explain charges"],
+        ["Explains what is removed and why", "Removes materials without explanation"]
+      ]
+    }
+  },
+
+  "is-basement-floodwater-dangerous": {
+    "table": {
+      "heading": "The three hazards and what to do",
+      "intro": "Each hazard decides whether it is even safe to go down there.",
+      "head": ["Hazard", "Why it is dangerous", "What to do"],
+      "rows": [
+        ["Electrical", "Standing water can be energized by outlets, panels or appliances", "Confirm power is off before entering; do not touch equipment in water"],
+        ["Contamination", "Storm, groundwater and sewage carry pathogens even when clear", "Keep off skin; keep children and pets away"],
+        ["Structural", "Deep water plus saturated soil can collapse foundation walls if pumped too fast", "Pump down gradually; assess before aggressive pumping"]
+      ]
+    }
+  },
+
+  "how-long-does-basement-flood-cleanup-take": {
+    "table": {
+      "heading": "The three phases and their clocks",
+      "intro": "Cleanup is really three phases with different timelines. Drying ends on readings, not a date.",
+      "head": ["Phase", "Typical time", "Depends on"],
+      "rows": [
+        ["Water removal", "Hours, once it is safe", "Volume and access"],
+        ["Structural drying", "Days of monitored drying", "Water amount, materials, how long they were wet, the environment"],
+        ["Reconstruction", "Longer, usually separate", "How much was removed"]
+      ]
+    }
+  }
+}

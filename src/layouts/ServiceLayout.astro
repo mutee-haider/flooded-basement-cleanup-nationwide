@@ -7,6 +7,7 @@ import site from "@data/site.json";
 import services from "@data/services.json";
 import blog from "@data/blog-content.json";
 import serviceImages from "@data/service-images.json";
+import serviceExtra from "@data/service-extra.json";
 
 export interface Props {
   service: any;
@@ -14,6 +15,8 @@ export interface Props {
 }
 const { service, content } = Astro.props;
 const hero = serviceImages[service.slug];
+const extra = serviceExtra[service.slug] || {};
+const allFaqs = [...(content.faqs || []), ...(extra.faqs || [])];
 const byslug = Object.fromEntries(services.map((s) => [s.slug, s]));
 const related = (service.relatedServices || services.filter((s) => s.slug !== service.slug).slice(0, 3).map((s) => s.slug))
   .map((slug) => byslug[slug]).filter(Boolean);
@@ -28,14 +31,10 @@ const serviceSchema = {
   areaServed: { "@type": "Country", name: site.serviceAreaName },
   url: `${site.url}/services/${service.slug}/`,
 };
-const faqSchema = content.faqs && content.faqs.length ? {
+const faqSchema = allFaqs.length ? {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  mainEntity: content.faqs.map((f) => ({
-    "@type": "Question",
-    name: f.q,
-    acceptedAnswer: { "@type": "Answer", text: f.a },
-  })),
+  mainEntity: allFaqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
 } : null;
 const schema = faqSchema ? [serviceSchema, faqSchema] : [serviceSchema];
 
@@ -93,6 +92,12 @@ const breadcrumbs = [
               ? <ol>{sec.list.items.map((it) => <li set:html={linkify(it)}></li>)}</ol>
               : <ul>{sec.list.items.map((it) => <li set:html={linkify(it)}></li>)}</ul>
           )}
+          {sec.table && (
+            <table>
+              <thead><tr>{sec.table.head.map((h) => <th set:html={linkify(h)}></th>)}</tr></thead>
+              <tbody>{sec.table.rows.map((r) => <tr>{r.map((c) => <td set:html={linkify(c)}></td>)}</tr>)}</tbody>
+            </table>
+          )}
           {sec.subsections && sec.subsections.map((sub) => (
             <>
               <h3>{sub.h3}</h3>
@@ -101,6 +106,23 @@ const breadcrumbs = [
           ))}
         </>
       ))}
+
+      {extra.table && (
+        <>
+          <h2>{extra.table.heading}</h2>
+          {extra.table.intro && <p set:html={linkify(extra.table.intro)}></p>}
+          <table>
+            <thead><tr>{extra.table.head.map((h) => <th set:html={linkify(h)}></th>)}</tr></thead>
+            <tbody>{extra.table.rows.map((r) => <tr>{r.map((c) => <td set:html={linkify(c)}></td>)}</tr>)}</tbody>
+          </table>
+        </>
+      )}
+
+      <div class="callout" style="margin-top: var(--space-8);">
+        <p style="margin:0;">Dealing with this now? Reach a flood cleanup specialist on the 24/7 line at <a href={site.phoneHref} class="callphone">{site.phone}</a>, anywhere in the United States.</p>
+      </div>
+
+      <p class="sourceline">Safety and technical points on this page follow guidance from the <strong>EPA</strong>, <strong>CDC</strong> and the <strong>IICRC S500</strong> water damage restoration standard. See <a href="/editorial-policy/">editorial and sources</a>.</p>
     </div>
   </section>
 
@@ -123,7 +145,7 @@ const breadcrumbs = [
     </div>
   </section>
 
-  <FAQ items={content.faqs} title={`${service.title}: frequently asked questions`} />
+  <FAQ items={allFaqs} title={`${service.title}: frequently asked questions`} />
 
   <CTABand heading={`Need ${service.title.toLowerCase()} help? Reach a specialist on the 24/7 line.`} />
 </BaseLayout>
@@ -137,4 +159,5 @@ const breadcrumbs = [
   .atglance li { margin-bottom: 0.25rem; }
   .service-icon { font-size: 2rem; margin-bottom: var(--space-2); }
   .related-read { margin-top: var(--space-6); text-align: center; }
+  .sourceline { font-size: 0.9rem; color: var(--color-text-muted); margin-top: var(--space-6); border-top: 1px solid var(--color-border); padding-top: var(--space-4); }
 </style>

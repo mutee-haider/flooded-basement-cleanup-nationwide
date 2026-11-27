@@ -7,10 +7,12 @@ import site from "@data/site.json";
 import services from "@data/services.json";
 import blog from "@data/blog-content.json";
 import blogImages from "@data/blog-images.json";
+import blogExtra from "@data/blog-extra.json";
 
 export interface Props { slug: string; post: any; }
 const { slug, post } = Astro.props;
 const hero = blogImages[slug];
+const extra = blogExtra[slug] || {};
 const byslug = Object.fromEntries(services.map((s) => [s.slug, s]));
 const relServices = (post.relatedServices || []).map((s) => byslug[s]).filter(Boolean);
 const relBlogs = (post.relatedBlogs || []).map((b) => ({ slug: b, ...blog[b] })).filter((b) => b.title);
@@ -75,6 +77,12 @@ const prettyDate = new Date(post.date).toLocaleDateString("en-US", { year: "nume
               ? <ol>{sec.list.items.map((it) => <li set:html={linkify(it)}></li>)}</ol>
               : <ul>{sec.list.items.map((it) => <li set:html={linkify(it)}></li>)}</ul>
           )}
+          {sec.table && (
+            <table>
+              <thead><tr>{sec.table.head.map((h) => <th set:html={linkify(h)}></th>)}</tr></thead>
+              <tbody>{sec.table.rows.map((r) => <tr>{r.map((c) => <td set:html={linkify(c)}></td>)}</tr>)}</tbody>
+            </table>
+          )}
           {sec.subsections && sec.subsections.map((sub) => (
             <>
               <h3>{sub.h3}</h3>
@@ -83,6 +91,17 @@ const prettyDate = new Date(post.date).toLocaleDateString("en-US", { year: "nume
           ))}
         </>
       ))}
+
+      {extra.table && (
+        <>
+          <h2>{extra.table.heading}</h2>
+          {extra.table.intro && <p set:html={linkify(extra.table.intro)}></p>}
+          <table>
+            <thead><tr>{extra.table.head.map((h) => <th set:html={linkify(h)}></th>)}</tr></thead>
+            <tbody>{extra.table.rows.map((r) => <tr>{r.map((c) => <td set:html={linkify(c)}></td>)}</tr>)}</tbody>
+          </table>
+        </>
+      )}
 
       <div class="callout" style="margin-top: var(--space-8);">
         <p style="margin:0;">A flooded basement doesn't wait. For emergency water extraction, drying or cleanup help, call <a href={site.phoneHref} class="callphone">{site.phone}</a>, a 24/7 line, anywhere in the United States.</p>

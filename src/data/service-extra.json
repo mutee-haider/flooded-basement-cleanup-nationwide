@@ -1,0 +1,279 @@
+{
+  "flood-water-removal": {
+    "table": {
+      "heading": "Matching the removal method to the water",
+      "intro": "The right extraction approach depends on how much water is present and where it came from. This is the general picture; a crew confirms it on site.",
+      "head": ["Situation", "Typical approach"],
+      "rows": [
+        ["Small clean-water spill, under about 10 sq ft, caught within hours", "Wet/dry vacuum plus strong air movement"],
+        ["Several inches up to about a foot of water", "Submersible pump and truck-mounted or portable extractor"],
+        ["Deep water, more than roughly two feet", "Gradual pump-down after a professional assessment, to protect the foundation"],
+        ["Any sewage, storm or unknown-source water", "Treated as contaminated; see [[basement-sewage-backup-cleanup|sewage backup cleanup]]"]
+      ]
+    },
+    "faqs": [
+      { "q": "How do you get water out of a basement fast?", "a": "Safely first, then with the right tool for the volume. A small clean spill can be handled with a wet/dry vacuum and air movement; several inches or more needs a submersible pump and extractor. Deep water is pumped down gradually, not all at once, because the saturated soil outside can crack the foundation if the water is removed too quickly." },
+      { "q": "Can I use a shop vac or pool pump for a flooded basement?", "a": "A wet/dry (shop) vacuum works for a small, clean-water spill caught quickly. A pool or utility pump can move deeper water, but deep flooding should be pumped down gradually and, if the source is contaminated or unknown, handled with the right protection. Surface removal alone does not dry the materials underneath." }
+    ]
+  },
+
+  "flood-cleanup-sanitization": {
+    "table": {
+      "heading": "Can this surface be cleaned, or does it come out?",
+      "intro": "Whether a surface can be sanitized in place or has to be removed depends on whether it is porous and what water category it met.",
+      "head": ["Surface or material", "Typical decision"],
+      "rows": [
+        ["Sealed concrete or tile (non-porous)", "Clean and disinfect in place"],
+        ["Drywall that absorbed contaminated water", "Remove; disinfecting the surface does not reach the inside"],
+        ["Carpet padding", "Usually removed"],
+        ["Sound, clean wood framing", "Clean and dry in place"],
+        ["Any area with visible mold", "Contain first; the EPA warns against running fans over visible mold"]
+      ]
+    },
+    "faqs": [
+      { "q": "What kills bacteria after a basement flood?", "a": "Professionals use EPA-registered antimicrobial products matched to the surface and the water category. The more important step is removing porous materials that absorbed contaminated water, because an antimicrobial on the surface does not decontaminate the inside of a porous material." },
+      { "q": "Is bleach enough to clean a flooded basement?", "a": "Bleach can disinfect some hard, non-porous surfaces, but it is not a complete answer. It does not restore a porous material that soaked up contaminated water, and using it in a closed basement raises fume concerns. The decision of what to remove versus clean matters more than the product used." }
+    ]
+  },
+
+  "structural-drying-dehumidification": {
+    "table": {
+      "heading": "Air movers and dehumidifiers do opposite halves of the job",
+      "intro": "Drying needs both. One moves moisture out of the material into the air, the other pulls it out of the air.",
+      "head": ["Equipment", "What it does", "On its own"],
+      "rows": [
+        ["Air mover", "Pushes air across wet surfaces to speed evaporation", "Raises humidity; moisture lingers and can redeposit"],
+        ["Dehumidifier", "Removes moisture from the air", "Surfaces give up water slowly without airflow"],
+        ["Both together, sized to the space", "Evaporate and remove moisture to a target", "This is how drying actually reaches completion"]
+      ]
+    },
+    "faqs": [
+      { "q": "How many air movers and dehumidifiers does a basement need?", "a": "It depends on the square footage, how wet the materials are and the layout, which is why a crew sizes the equipment to the space rather than using a fixed number. The goal is enough airflow and dehumidification to bring materials down to a target reading, confirmed with a meter." },
+      { "q": "Will a household fan dry a flooded basement?", "a": "A box fan moves some air but cannot remove moisture from the air or reach inside materials, so on its own it tends to raise humidity and dry only the surface. Verified structural drying uses air movers paired with dehumidifiers and tracks progress with moisture readings." }
+    ]
+  },
+
+  "basement-moisture-detection": {
+    "table": {
+      "heading": "Detection tools and what each one can and cannot do",
+      "intro": "No single tool sees everything, so they are used together and read by someone who knows their limits.",
+      "head": ["Tool", "What it shows", "Its limit"],
+      "rows": [
+        ["Pin or pinless moisture meter", "How wet a material is at a spot", "A single-spot reading"],
+        ["Thermal (infrared) camera", "Temperature patterns that can indicate moisture", "Shows temperature, not water; confirmed with a meter"],
+        ["Hygrometer", "Air humidity and temperature", "Guides the drying plan, not material moisture"],
+        ["Dry standard", "A target reading from an unaffected area", "Needed to make the other readings mean anything"]
+      ]
+    },
+    "faqs": [
+      { "q": "How do professionals find water behind a wall without opening it?", "a": "Pinless moisture meters can read through a surface, and a thermal camera can flag a suspicious cool area, which is then confirmed with a meter. If readings and the water history point to trapped moisture behind the wall, a small inspection opening may be made to confirm it and to let the cavity dry." },
+      { "q": "What is a normal moisture reading for a basement?", "a": "There is no single universal number, because materials differ. That is why a dry standard is used: a reading is taken from an unaffected area of the same material and the wet areas are compared to it. Drying is complete when the affected materials reach that standard." }
+    ]
+  },
+
+  "basement-sewage-backup-cleanup": {
+    "table": {
+      "heading": "Category 3 water: what is kept and what comes out",
+      "intro": "Sewage is Category 3 (black) water, so the rule leans heavily toward removing porous materials that contacted it.",
+      "head": ["Material", "Decision under Category 3 water"],
+      "rows": [
+        ["Sealed concrete or tile", "Clean and fully decontaminate"],
+        ["Drywall that contacted the water", "Remove"],
+        ["Carpet and padding", "Remove"],
+        ["Fiberglass insulation", "Remove"],
+        ["Hard, non-porous items", "Clean and disinfect"],
+        ["Porous belongings that contacted it", "Usually discarded"]
+      ]
+    },
+    "faqs": [
+      { "q": "Is a sewage backup in the basement a health hazard?", "a": "Yes. Sewage is Category 3 water and can carry bacteria, viruses and other harmful material, which is why public-health agencies advise keeping people and pets away from it and using protective equipment. Large or uncertain sewage backups are safer handled professionally." },
+      { "q": "Do I have to leave my house during sewage cleanup?", "a": "Not always, but the affected area is contained and kept off-limits during the work, and in some cases staying elsewhere is advised depending on the extent and the home's layout. A crew assesses that as part of containment." }
+    ]
+  },
+
+  "basement-storm-flood-cleanup": {
+    "table": {
+      "heading": "Storm scenarios and what the response focuses on",
+      "intro": "Outside-source water behaves differently from an indoor leak, and the plan changes with the scenario.",
+      "head": ["Scenario", "What the response focuses on"],
+      "rows": [
+        ["Flash flood with deep water", "Gradual pump-down and foundation caution"],
+        ["Groundwater through walls or floor seams", "Treated as contaminated; locate the entry path"],
+        ["Window-well intrusion", "Extract, dry, and check the wall cavity"],
+        ["More rain in the forecast", "Mitigate and limit further water entry"]
+      ]
+    },
+    "faqs": [
+      { "q": "Why does my basement flood only when it rains hard?", "a": "Heavy rain can overwhelm drainage, raise the water table and push water in through window wells, walls and floor seams. The cleanup addresses this event, but repeated rain flooding points to an entry path or drainage issue worth diagnosing separately." },
+      { "q": "How fast can storm water be pumped out of a basement?", "a": "Deep storm flooding is pumped down gradually rather than all at once, because the saturated soil outside presses on the foundation and the water inside is partly balancing it. Removing it too fast can crack or collapse the walls, so assessment comes first for deep water." }
+    ]
+  },
+
+  "basement-flood-debris-removal": {
+    "table": {
+      "heading": "Flood debris and how each kind is handled",
+      "intro": "Debris removal clears what is loose or ruined so the basement can be cleaned, inspected and dried.",
+      "head": ["Debris", "How it is handled"],
+      "rows": [
+        ["Mud and silt", "Removed down to cleanable surfaces"],
+        ["Ruined porous contents", "Bagged and disposed of appropriately"],
+        ["Contaminated material", "Handled per its water category and local rules"],
+        ["Salvageable belongings", "Separated for [[basement-contents-restoration|contents restoration]]"]
+      ]
+    },
+    "faqs": [
+      { "q": "Who hauls away flood-damaged materials?", "a": "Debris removal is part of flood cleanup: ruined contents, mud and torn-out materials are sorted, bagged where needed and hauled away so the space can be cleaned and dried. Attached building materials are a separate, controlled removal step." },
+      { "q": "Should I throw out everything the floodwater touched?", "a": "Not automatically. Loose, ruined porous items and contaminated materials usually go, but many belongings can be assessed for salvage first. Photograph damaged items before disposal in case they are part of an insurance claim." }
+    ]
+  },
+
+  "basement-water-damaged-material-removal": {
+    "table": {
+      "heading": "Remove, or dry in place?",
+      "intro": "The call comes down to the material, the water category and how long it stayed wet, confirmed with moisture readings.",
+      "head": ["Material", "Typical outcome"],
+      "rows": [
+        ["Drywall, clean water, brief exposure, verified dry", "Can stay"],
+        ["Drywall, contaminated or stayed wet", "Flood cut and remove"],
+        ["Fiberglass insulation, saturated", "Remove"],
+        ["Particleboard or MDF trim", "Usually remove"],
+        ["Solid wood framing, sound and clean", "Dry in place"]
+      ]
+    },
+    "faqs": [
+      { "q": "How high up is drywall removed after flooding?", "a": "Commonly about a foot above the highest point the water reached, so the full wet zone and the insulation behind it come out while the dry upper wall stays. The exact height depends on how far moisture wicked up, which is confirmed with a moisture meter." },
+      { "q": "What does water-damaged drywall removal cost?", "a": "It depends on how much is removed, the water category, disposal, and whether insulation and other materials come out with it. There is no flat rate; a written scope that lists what is being removed is the meaningful number. See the [[blog:flooded-basement-cleanup-cost|cost guide]]." }
+    ]
+  },
+
+  "basement-carpet-padding-restoration": {
+    "table": {
+      "heading": "Carpet and padding by water category",
+      "intro": "The carpet face and the padding beneath it are judged separately, and the water category drives both.",
+      "head": ["Water category", "Carpet", "Padding"],
+      "rows": [
+        ["Category 1 (clean), caught fast", "Often salvageable after extraction and cleaning", "Usually replaced"],
+        ["Category 2 (gray)", "Case by case, leans toward removal", "Removed"],
+        ["Category 3 (black / sewage)", "Removed", "Removed"]
+      ]
+    },
+    "faqs": [
+      { "q": "Can wet basement carpet be saved?", "a": "Carpet soaked by clean water and addressed within a day or two can often be extracted, cleaned and dried. Carpet exposed to gray or black water, or left wet for days, is usually removed. The padding underneath is frequently replaced in either case." },
+      { "q": "How long does it take to dry carpet after a flood?", "a": "After the water is extracted and the pad is handled, drying the carpet and the subfloor beneath it usually takes a few days of monitored drying, confirmed with moisture readings rather than by how the surface feels." }
+    ]
+  },
+
+  "basement-flooring-subfloor-restoration": {
+    "table": {
+      "heading": "Floor type and the usual decision",
+      "intro": "A water-resistant surface is not proof the assembly underneath is dry, so the decision depends on the material and the subfloor reading.",
+      "head": ["Floor type", "How it behaves", "Usual decision"],
+      "rows": [
+        ["Vinyl plank (LVP)", "Traps water beneath the surface", "Often lifted to dry the subfloor, then relaid"],
+        ["Laminate", "Core swells and delaminates", "Usually removed"],
+        ["Tile over concrete", "Tile may survive", "Check the slab for retained moisture"],
+        ["OSB or plywood subfloor", "Dries if caught early and sound", "Replaced if swollen or delaminated"],
+        ["Concrete slab", "Holds moisture after it looks dry", "Dry and verify before new flooring"]
+      ]
+    },
+    "faqs": [
+      { "q": "Can water be trapped under vinyl plank flooring?", "a": "Yes. LVP resists water on the surface but water enters through seams and room edges and sits on the subfloor beneath, where the plank keeps it from evaporating. The surface can feel dry while the assembly underneath stays wet, so it is checked with meters." },
+      { "q": "Should I replace my basement subfloor after flooding?", "a": "Only if the readings or its condition call for it. An OSB or plywood subfloor caught early and still structurally sound can often be dried; one that swelled or delaminated is replaced. Laying new flooring over a subfloor that was never verified dry is what causes problems later." }
+    ]
+  },
+
+  "basement-contents-restoration": {
+    "table": {
+      "heading": "Belongings and the salvage approach",
+      "intro": "Contents are judged item by item on material, exposure and the water category.",
+      "head": ["Item type", "Typical approach"],
+      "rows": [
+        ["Hard non-porous (metal, glass, sealed plastic)", "Clean and disinfect"],
+        ["Solid wood furniture", "Dry and assess"],
+        ["Upholstered furniture", "Depends on fabric and contamination"],
+        ["Electronics", "Power off; specialist evaluation before use"],
+        ["Documents and photos", "Specialized drying where available"],
+        ["Porous items exposed to Category 3 water", "Usually discarded"]
+      ]
+    },
+    "faqs": [
+      { "q": "Can water-damaged electronics be saved?", "a": "Sometimes, but they should be left off and unplugged until a specialist evaluates them, because powering on a wet device can cause further damage or a shock hazard. Recovery depends on the device, the exposure and the water category." },
+      { "q": "What do restoration companies do with your belongings?", "a": "Salvageable items are cleaned and dried, sometimes off site, and tracked on an inventory. Items being protected during the work may be moved through [[basement-contents-pack-out-storage|pack-out and storage]], and ruined items go through debris removal. Documenting everything supports an insurance claim." }
+    ]
+  },
+
+  "basement-contents-pack-out-storage": {
+    "table": {
+      "heading": "What each pack-out step protects against",
+      "intro": "A pack-out lives or dies on documentation, not on how the boxes are carried.",
+      "head": ["Step", "What it protects against"],
+      "rows": [
+        ["Itemized, photographed inventory", "Lost items and claim disputes"],
+        ["Labeling and chain of custody", "Mix-ups during transport and storage"],
+        ["Secure, climate-appropriate storage", "Further moisture and mold while away"],
+        ["Pack-back on completion", "Damage during the return and reinstall"]
+      ]
+    },
+    "faqs": [
+      { "q": "What is the difference between pack-out and pack-back?", "a": "Pack-out is the inventoried removal of belongings to storage so the basement can be worked on. Pack-back is the return and reinstallation of those items once the basement is restored. Both run off the same inventory." },
+      { "q": "Does insurance pay for contents storage during restoration?", "a": "It can, depending on the policy and the claim, which is one reason the inventory and documentation matter. Your insurer determines coverage; keeping the itemized pack-out records supports the claim. See the [[blog:flooded-basement-insurance-coverage|insurance guide]]." }
+    ]
+  },
+
+  "basement-hvac-duct-flood-cleanup": {
+    "table": {
+      "heading": "HVAC component: cleaned or replaced",
+      "intro": "What can be cleaned versus replaced depends on the material and whether it is porous. The system is inspected before it is operated.",
+      "head": ["Component", "Typical outcome"],
+      "rows": [
+        ["Metal ducts (non-porous), contaminated", "Often cleaned and decontaminated"],
+        ["Ducts with porous internal liner", "Frequently replaced"],
+        ["Flexible ducts, saturated", "Usually replaced"],
+        ["Furnace or blower electrical and gas parts", "Specialist evaluation before any use"]
+      ]
+    },
+    "faqs": [
+      { "q": "Can a furnace be saved after a basement flood?", "a": "Possibly, but it must not be operated until a qualified specialist inspects it. The EPA advises assessing a flood-affected HVAC system before use, because wet electrical and gas components are a hazard and running a contaminated system can spread mold through the house." },
+      { "q": "Is it safe to run the AC after basement flooding?", "a": "Not until the system and ductwork have been inspected. If flood water reached the air handler or ducts, running the system can distribute contaminants, and wet components are a safety risk. It is a stop-and-assess item, not a way to dry the house." }
+    ]
+  },
+
+  "basement-flood-damage-reconstruction": {
+    "table": {
+      "heading": "The reconstruction phases",
+      "intro": "Reconstruction only starts once the basement is verified dry. The scope depends on how much was removed during mitigation.",
+      "head": ["Phase", "What happens"],
+      "rows": [
+        ["Confirm dry", "Documented moisture readings before any rebuild"],
+        ["Rough-in", "Insulation and any electrical or plumbing work, permits where required"],
+        ["Drywall and finish", "Hang, tape and texture"],
+        ["Flooring", "Install over a verified-dry subfloor or slab"],
+        ["Trim and paint", "Baseboards, doors and final coat"],
+        ["Walkthrough", "Final check of the rebuilt space"]
+      ]
+    },
+    "faqs": [
+      { "q": "Is reconstruction included in flood cleanup?", "a": "Usually it is a separate phase. Mitigation (water removal, material removal, cleaning and drying) comes first; reconstruction (rebuilding drywall, flooring and finishes) comes after, and the two are often estimated and sometimes performed separately." },
+      { "q": "How long after drying can rebuilding start?", "a": "As soon as the structure is documented dry by moisture readings, not on a fixed date. Starting before verified-dry readings traps moisture inside new walls and floors, which is the problem reconstruction is meant to avoid." }
+    ]
+  },
+
+  "basement-flood-odor-removal": {
+    "table": {
+      "heading": "Odor source and the real fix",
+      "intro": "A lingering smell is a symptom. Masking it does nothing while the source keeps producing odor, so the fix starts with finding the source.",
+      "head": ["Likely source", "The real fix"],
+      "rows": [
+        ["Trapped moisture feeding microbial growth", "Find and dry it: [[basement-moisture-detection|detection]] plus [[structural-drying-dehumidification|drying]]"],
+        ["Contaminated material left in place", "Remove it"],
+        ["HVAC or duct contamination", "[[basement-hvac-duct-flood-cleanup|Duct cleanup]]"],
+        ["Drain or P-trap issue", "Address the plumbing, not the air"],
+        ["Residual odor after the source is handled", "Thermal fogging or hydroxyl treatment"]
+      ]
+    },
+    "faqs": [
+      { "q": "Why does my basement still smell musty after drying?", "a": "A musty smell that persists usually means the source was missed: moisture still trapped under a floor or in a wall, a contaminated material left in place, or a duct or drain issue. Odor removal starts by finding that source rather than adding more deodorizer." },
+      { "q": "Does ozone remove flood smell from a basement?", "a": "Ozone can neutralize odor at the molecular level in an unoccupied space under controlled conditions, but only after the moisture or contaminated material causing the smell has been removed or dried. Used on an unaddressed source, the odor returns." }
+    ]
+  }
+}
