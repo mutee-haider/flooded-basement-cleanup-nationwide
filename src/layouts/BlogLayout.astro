@@ -1,59 +1,120 @@
 ---
 import BaseLayout from "./BaseLayout.astro";
 import CTABand from "@components/CTABand.astro";
+import FAQ from "@components/FAQ.astro";
+import { linkify } from "@lib/linkify.js";
+import site from "@data/site.json";
+import services from "@data/services.json";
+import blog from "@data/blog-content.json";
 
-export interface Props {
-  frontmatter: {
-    title: string;
-    description: string;
-    pubDate: string;
-    author?: string;
-    heroImage?: string;
-  };
-}
-const { frontmatter } = Astro.props;
+export interface Props { slug: string; post: any; }
+const { slug, post } = Astro.props;
+const byslug = Object.fromEntries(services.map((s) => [s.slug, s]));
+const relServices = (post.relatedServices || []).map((s) => byslug[s]).filter(Boolean);
+const relBlogs = (post.relatedBlogs || []).map((b) => ({ slug: b, ...blog[b] })).filter((b) => b.title);
 
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: frontmatter.title,
-  description: frontmatter.description,
-  datePublished: frontmatter.pubDate,
-  author: {
-    "@type": "Organization",
-    name: frontmatter.author ?? "Flooded Basement Cleanup",
-  },
+  headline: post.h1 || post.title,
+  description: post.metaDescription,
+  datePublished: post.date,
+  dateModified: post.date,
+  author: { "@type": "Organization", name: site.name, url: site.url },
+  publisher: { "@type": "Organization", name: site.name, logo: { "@type": "ImageObject", url: `${site.url}/images/logo.svg` } },
+  mainEntityOfPage: `${site.url}/blog/${slug}/`,
 };
+const faqSchema = post.faqs && post.faqs.length ? {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: post.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+} : null;
+const schema = faqSchema ? [articleSchema, faqSchema] : [articleSchema];
 
 const breadcrumbs = [
   { label: "Home", href: "/" },
   { label: "Resources", href: "/blog/" },
-  { label: frontmatter.title },
+  { label: post.title },
 ];
+const prettyDate = new Date(post.date).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
 ---
 
 <BaseLayout
-  title={frontmatter.title}
-  description={frontmatter.description}
+  title={`${post.title} | ${site.name}`}
+  description={post.metaDescription}
+  canonical={`/blog/${slug}/`}
   type="article"
-  schema={articleSchema}
+  schema={schema}
   breadcrumbs={breadcrumbs}
 >
   <header class="page-header">
     <div class="container">
-      <h1>{frontmatter.title}</h1>
-      <p class="lead">{frontmatter.description}</p>
-      <p style="color: var(--color-text-muted); font-size: 0.9rem;">
-        Published {new Date(frontmatter.pubDate).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}
-      </p>
+      <p class="eyebrow">{post.category}</p>
+      <h1>{post.h1 || post.title}</h1>
+      <p class="post-meta">Published {prettyDate} · Reviewed against EPA, CDC, FEMA/NFIP and IICRC S500 guidance</p>
     </div>
   </header>
 
   <article class="section">
     <div class="container prose">
-      <slot />
+      <p class="intro" set:html={linkify(post.intro)}></p>
+
+      {post.sections.map((sec) => (
+        <>
+          <h2>{sec.h}</h2>
+          {sec.body && sec.body.map((p) => <p set:html={linkify(p)}></p>)}
+          {sec.list && (
+            sec.list.ordered
+              ? <ol>{sec.list.items.map((it) => <li set:html={linkify(it)}></li>)}</ol>
+              : <ul>{sec.list.items.map((it) => <li set:html={linkify(it)}></li>)}</ul>
+          )}
+          {sec.subsections && sec.subsections.map((sub) => (
+            <>
+              <h3>{sub.h3}</h3>
+              {sub.body && sub.body.map((p) => <p set:html={linkify(p)}></p>)}
+            </>
+          ))}
+        </>
+      ))}
+
+      <div class="callout" style="margin-top: var(--space-8);">
+        <p style="margin:0;">A flooded basement doesn't wait. For emergency water extraction, drying or cleanup help, call <a href={site.phoneHref} class="callphone">{site.phone}</a> — a 24/7 line, anywhere in the United States.</p>
+      </div>
     </div>
   </article>
 
+  <FAQ items={post.faqs} title="Frequently asked questions" />
+
+  {(relServices.length > 0 || relBlogs.length > 0) && (
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Keep reading</h2>
+        <div class="grid grid-3 related-grid">
+          {relServices.map((s) => (
+            <a href={`/services/${s.slug}/`} class="card">
+              <div style="font-size:2rem;margin-bottom:var(--space-2);" aria-hidden="true">{s.icon}</div>
+              <h3>{s.title}</h3>
+              <p>{s.shortDescription}</p>
+              <span class="card-link">Service details →</span>
+            </a>
+          ))}
+          {relBlogs.map((b) => (
+            <a href={`/blog/${b.slug}/`} class="card">
+              <div style="font-size:2rem;margin-bottom:var(--space-2);" aria-hidden="true">📖</div>
+              <h3>{b.title}</h3>
+              <p>{b.metaDescription}</p>
+              <span class="card-link">Read guide →</span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
   <CTABand />
 </BaseLayout>
+<style>
+  .eyebrow { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.8rem; font-weight: 700; color: var(--color-primary); margin-bottom: var(--space-2); }
+  .post-meta { color: var(--color-text-muted); font-size: 0.9rem; }
+  .prose .intro { font-size: 1.12rem; }
+</style>

@@ -1,52 +1,35 @@
 ---
 import BaseLayout from "@layouts/BaseLayout.astro";
 import site from "@data/site.json";
-
-const breadcrumbs = [
-  { label: "Home", href: "/" },
-  { label: "Terms of Service" },
-];
-const updated = "2026-11-27";
+const breadcrumbs = [{ label: "Home", href: "/" }, { label: "Terms of Service" }];
+const updated = "November 27, 2026";
 ---
-
 <BaseLayout
-  title="Terms of Service"
+  title={`Terms of Service | ${site.name}`}
   description={`Terms of service for ${site.domain}.`}
   canonical="/terms/"
   breadcrumbs={breadcrumbs}
 >
-  <header class="page-header">
-    <div class="container">
-      <h1>Terms of Service</h1>
-      <p class="lead">Last updated: {updated}</p>
-    </div>
-  </header>
+  <header class="page-header"><div class="container"><h1>Terms of Service</h1><p class="lead">Last updated: {updated}</p></div></header>
+  <section class="section"><div class="container prose">
+    <p>By using {site.domain}, you agree to these Terms of Service.</p>
 
-  <section class="section">
-    <div class="container prose">
-      <p>By using {site.domain}, you agree to these Terms of Service.</p>
+    <h2>What this site provides</h2>
+    <p>{site.name} provides information about flooded basement cleanup and connects homeowners with independent restoration providers. The site itself does not perform cleanup work. Information on the site is for general educational purposes and is not professional, legal, insurance or engineering advice for your specific property.</p>
 
-      <h2>Use of this site</h2>
-      <p>This website provides information about flooded basement cleanup and water damage restoration services.
-      Content on this site is for informational purposes.</p>
+    <h2>Requests and referrals</h2>
+    <p>Contacting the site or submitting a request does not create a service contract. Any service agreement is between you and the restoration provider, who sets their own scope, pricing and terms in writing. No price, discount, guarantee or insurance outcome is offered or promised through this site.</p>
 
-      <h2>Service requests</h2>
-      <p>Submitting a form does not constitute a contract. A service agreement is created only after our restoration
-      coordinator confirms scope, pricing, and timing in writing.</p>
+    <h2>No warranty</h2>
+    <p>Information is provided "as is" without warranty of any kind. Reasonable effort is made to keep it accurate and current, but accuracy cannot be guaranteed.</p>
 
-      <h2>No warranty</h2>
-      <p>Information on this site is provided "as is" without warranty of any kind. We make reasonable efforts to keep
-      information accurate but cannot guarantee it.</p>
+    <h2>Limitation of liability</h2>
+    <p>To the maximum extent permitted by law, {site.name} is not liable for indirect or consequential damages arising from use of this site or from services performed by any independent provider.</p>
 
-      <h2>Limitation of liability</h2>
-      <p>To the maximum extent permitted by law, {site.legalName} is not liable for indirect or consequential damages
-      arising from use of this site.</p>
+    <h2>Changes</h2>
+    <p>These terms may be updated; continued use after changes constitutes acceptance.</p>
 
-      <h2>Changes</h2>
-      <p>We may update these terms. Continued use after changes constitutes acceptance.</p>
-
-      <h2>Contact</h2>
-      <p>Questions? Contact <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a>.</p>
-    </div>
-  </section>
+    <h2>Contact</h2>
+    <p>Questions about these terms can be sent through the <a href="/contact/">contact page</a>.</p>
+  </div></section>
 </BaseLayout>

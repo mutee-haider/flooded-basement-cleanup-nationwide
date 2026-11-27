@@ -3,19 +3,11 @@ import site from "@data/site.json";
 export interface Props {
   heading?: string;
   subheading?: string;
-  ctaLabel?: string;
-  ctaHref?: string;
-  secondaryLabel?: string;
-  secondaryHref?: string;
   showBadges?: boolean;
 }
 const {
   heading = site.tagline,
-  subheading = site.description,
-  ctaLabel = "Request Emergency Service",
-  ctaHref = "/contact/",
-  secondaryLabel = "Explore Services",
-  secondaryHref = "/services/",
+  subheading = "A flooded basement gets worse by the hour. Reach a 24/7 flood cleanup line for emergency water extraction, structural drying, sanitization and reconstruction help — anywhere in the United States.",
   showBadges = true,
 } = Astro.props;
 ---
@@ -25,9 +17,10 @@ const {
     <h1>{heading}</h1>
     <p class="lead">{subheading}</p>
     <div class="hero-cta">
-      <a href={ctaHref} class="btn btn-primary btn-lg">{ctaLabel}</a>
-      <a href={secondaryHref} class="btn btn-secondary btn-lg">{secondaryLabel}</a>
+      <a href={site.phoneHref} class="btn btn-call btn-lg">📞 Call {site.phone}</a>
+      <a href="/services/" class="btn btn-secondary btn-lg">See all cleanup services</a>
     </div>
+    <p class="hero-callnote">24/7 emergency line · Speak to a flood cleanup specialist now</p>
     {showBadges && (
       <ul class="hero-badges">
         {site.trustBadges.map((b) => <li>✓ {b}</li>)}
@@ -35,3 +28,6 @@ const {
     )}
   </div>
 </section>
+<style>
+  .hero-callnote { color: #dbeafe; font-size: 0.95rem; margin-top: -0.5rem; margin-bottom: var(--space-8); }
+</style>

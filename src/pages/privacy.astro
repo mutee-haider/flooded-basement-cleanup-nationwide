@@ -1,55 +1,40 @@
 ---
 import BaseLayout from "@layouts/BaseLayout.astro";
 import site from "@data/site.json";
-
-const breadcrumbs = [
-  { label: "Home", href: "/" },
-  { label: "Privacy Policy" },
-];
-const updated = "2026-11-27";
+const breadcrumbs = [{ label: "Home", href: "/" }, { label: "Privacy Policy" }];
+const updated = "November 27, 2026";
 ---
-
 <BaseLayout
-  title="Privacy Policy"
-  description={`Privacy policy for ${site.domain}. How we collect, use, and protect your information.`}
+  title={`Privacy Policy | ${site.name}`}
+  description={`Privacy policy for ${site.domain} — what information is collected when you request flooded basement cleanup help, and how it is used.`}
   canonical="/privacy/"
   breadcrumbs={breadcrumbs}
+  noindex={false}
 >
-  <header class="page-header">
-    <div class="container">
-      <h1>Privacy Policy</h1>
-      <p class="lead">Last updated: {updated}</p>
-    </div>
-  </header>
+  <header class="page-header"><div class="container"><h1>Privacy Policy</h1><p class="lead">Last updated: {updated}</p></div></header>
+  <section class="section"><div class="container prose">
+    <p>This Privacy Policy explains what information {site.name} ("the site") collects through {site.domain} and how it is used. {site.name} operates as a flooded basement cleanup information resource and restoration-provider referral service.</p>
 
-  <section class="section">
-    <div class="container prose">
-      <p>
-        This Privacy Policy describes how {site.legalName} ("we," "us," "our") collects, uses, and protects information
-        you provide through {site.domain}.
-      </p>
+    <h2>Information collected</h2>
+    <p>When you call the listed phone line or submit a request, the information you provide is collected — typically your name, phone number, location, and a description of the flooding situation. Standard web analytics may also collect non-identifying usage data such as pages viewed and general location.</p>
 
-      <h2>Information we collect</h2>
-      <p>When you submit a form on this site, we collect the information you provide, including your name,
-      email address, phone number, state, and details about the restoration service you need.</p>
+    <h2>How information is used</h2>
+    <ul>
+      <li>To understand your situation and connect you with a restoration provider who serves your area.</li>
+      <li>To communicate with you about your request.</li>
+      <li>To maintain and improve the site.</li>
+    </ul>
 
-      <h2>How we use your information</h2>
-      <ul>
-        <li>To respond to your service request and dispatch a local restoration crew</li>
-        <li>To communicate with you about your project</li>
-        <li>To provide ongoing service and support</li>
-      </ul>
+    <h2>Sharing with providers</h2>
+    <p>Because {site.name} is a referral service, the details of your request are shared with the restoration provider matched to it so they can respond. Your information is not sold to unrelated third parties.</p>
 
-      <h2>Information sharing</h2>
-      <p>We share your service request only with the local restoration crew assigned to your job. We do not sell your
-      personal information to third parties.</p>
+    <h2>Cookies and analytics</h2>
+    <p>The site may use cookies and analytics tools to understand usage. You can control cookies through your browser settings.</p>
 
-      <h2>Cookies and analytics</h2>
-      <p>We may use cookies and analytics tools (such as Google Analytics) to understand site usage. You can disable
-      cookies through your browser settings.</p>
+    <h2>Your choices</h2>
+    <p>You can decline to provide information, though that may make it impossible to route your request. You can ask what information is held about you by contacting the site through the <a href="/contact/">contact page</a>.</p>
 
-      <h2>Contact</h2>
-      <p>Questions about this policy? Contact us at <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a>.</p>
-    </div>
-  </section>
+    <h2>Changes</h2>
+    <p>This policy may be updated. Material changes will be reflected here with a revised date.</p>
+  </div></section>
 </BaseLayout>

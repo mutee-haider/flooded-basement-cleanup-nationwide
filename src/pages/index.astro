@@ -1,126 +1,148 @@
 ---
 import BaseLayout from "@layouts/BaseLayout.astro";
 import Hero from "@components/Hero.astro";
-import ServiceCard from "@components/ServiceCard.astro";
-import StateGrid from "@components/StateGrid.astro";
+import FAQ from "@components/FAQ.astro";
 import CTABand from "@components/CTABand.astro";
 import site from "@data/site.json";
 import services from "@data/services.json";
 
-const featuredServices = services.slice(0, 6);
+const byslug = Object.fromEntries(services.map((s) => [s.slug, s]));
+const featured = ["flood-water-removal", "structural-drying-dehumidification", "basement-sewage-backup-cleanup", "flood-cleanup-sanitization", "basement-moisture-detection", "basement-flood-damage-reconstruction"].map((s) => byslug[s]);
 
-const homeSchema = {
+const faqs = [
+  { q: "What is flooded basement cleanup?", a: "Flooded basement cleanup is the process of making a water-damaged basement safe, removing the standing water, assessing what is damaged, cleaning and drying the structure, and verifying with moisture readings that it is actually dry. Depending on the water source and how much soaked in, it can also include removing unsalvageable materials and rebuilding." },
+  { q: "What should I do first when my basement floods?", a: "Protect people first. Stay out of standing water if it may be in contact with electricity, and don't touch electrical equipment while standing in or near water. If you can safely reach a plumbing shut-off, stop the source. Photograph the damage before cleanup, and don't run a furnace or HVAC that got wet. Then call a 24/7 line for extraction and drying." },
+  { q: "Who should I call for a flooded basement?", a: "A water damage restoration crew handles extraction, drying and cleanup. An electrician handles energized water or panel issues; a plumber handles a plumbing source. For the cleanup itself — water removal through drying and reconstruction — call (800) 231-6861 to reach a specialist 24/7." },
+  { q: "How fast does a flooded basement need to be cleaned up?", a: "Quickly. The EPA points to a 24–48 hour window for drying flood-affected areas to limit mold growth, and water keeps soaking deeper into materials the longer it sits. Prompt extraction followed by verified drying is what limits secondary damage." },
+  { q: "Does removing the water mean the basement is dry?", a: "No. Extraction removes liquid water, but moisture stays inside drywall, insulation, framing and the concrete slab. That hidden moisture is what causes mold and odor later, which is why extraction is followed by moisture detection and structural drying verified with readings." },
+];
+
+const faqSchema = {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "@id": `${site.url}/#business`,
-  name: site.legalName,
-  url: site.url,
-  description: site.description,
-  areaServed: { "@type": "Country", name: site.serviceAreaName },
-  priceRange: "$$",
-  openingHours: "Mo-Su 00:00-23:59",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
 };
 ---
 
 <BaseLayout
-  title={site.tagline}
-  description={site.description}
+  title={`Flooded Basement Cleanup & Water Damage Restoration | ${site.name}`}
+  description="Flooded basement cleanup and water damage restoration help across the United States. Reach a 24/7 line for emergency water extraction, drying, sanitization and reconstruction. Call (800) 231-6861."
   canonical="/"
-  schema={homeSchema}
+  schema={faqSchema}
 >
   <Hero />
 
-  <!-- Central entity definition (Koray) -->
+  <!-- Central entity, answer-first -->
   <section class="section">
-    <div class="container prose">
-      <h2>Nationwide Flooded Basement Cleanup</h2>
-      <p>
-        <strong>Flooded basement cleanup</strong> is the complete process of removing water, drying structural materials,
-        sanitizing contaminated surfaces, and restoring a basement to its pre-loss condition after a flood or water intrusion event.
-        Every job covers <a href="/services/flood-water-removal/">water removal</a>,
-        <a href="/services/structural-drying-dehumidification/">structural drying</a>,
-        <a href="/services/flood-cleanup-sanitization/">sanitization</a>,
-        and where needed <a href="/services/basement-flood-damage-reconstruction/">reconstruction</a>.
-      </p>
-      <p>
-        We deliver this service across all 50 US states, 24 hours a day, with crews trained to IICRC S500 water damage
-        restoration standards. From storm flooding and sewage backups to burst pipes and sump pump failures,
-        we handle every category of basement water damage.
-      </p>
+    <div class="container prose" style="max-width: 860px;">
+      <h2>Flooded basement cleanup, start to finish</h2>
+      <p class="intro"><strong>Flooded basement cleanup</strong> is the work of making a water-damaged basement safe again: removing the standing water, finding where it traveled, drying the structure, cleaning what can be saved, and rebuilding what can't. It is a sequence, not a single task, and the right order matters — rushing drying or skipping the hidden moisture is what turns a one-week problem into a months-later mold and odor problem.</p>
+      <p>This site explains each stage in plain terms and connects you with flood cleanup help anywhere in the United States. If water is in your basement right now, the fastest move is to call <a href={site.phoneHref} class="callphone">{site.phone}</a> — a 24/7 line — after you've made sure it's safe to be near the water.</p>
     </div>
   </section>
 
-  <!-- Services (attributes) -->
+  <!-- Safety first -->
   <section class="section section-alt">
+    <div class="container prose" style="max-width: 860px;">
+      <h2>First, is it safe to be down there?</h2>
+      <p>Before cleanup comes safety, and the biggest risk is not the water — it's electricity. The CDC warns never to touch electrical equipment while standing in or near water, so don't enter standing water that may be in contact with outlets, a panel or appliances until the power to that area is confirmed off.</p>
+      <p>Two more things to check before anyone starts: don't assume the water is clean (storm and sewer water carry contaminants even when clear), and don't switch on a furnace or HVAC system that got wet. If fuel oil is floating on the water, stay out entirely. The full safety picture is in <a href="/blog/is-basement-floodwater-dangerous/">is basement floodwater dangerous</a>, and the first-hour steps are in <a href="/blog/what-to-do-when-basement-floods/">what to do when your basement floods</a>.</p>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section">
     <div class="container">
-      <h2 class="section-title">Our Core Restoration Services</h2>
-      <p class="section-subtitle">End-to-end flooded basement recovery, from first pump-out to final sanitization and reconstruction.</p>
-      <div class="grid grid-3">
-        {featuredServices.map((s) => (
-          <ServiceCard
-            slug={s.slug}
-            title={s.title}
-            shortDescription={s.shortDescription}
-            icon={s.icon}
-          />
+      <h2 class="section-title">Cleanup services for every stage</h2>
+      <p class="section-subtitle">Fifteen services cover the whole recovery, from the first pump-out to the final rebuild. Here are the ones homeowners reach for most.</p>
+      <div class="grid grid-3 related-grid">
+        {featured.map((s) => (
+          <a href={`/services/${s.slug}/`} class="card">
+            <div style="font-size:2rem;margin-bottom:var(--space-2);" aria-hidden="true">{s.icon}</div>
+            <h3>{s.title}</h3>
+            <p>{s.shortDescription}</p>
+            <span class="card-link">Learn more →</span>
+          </a>
         ))}
       </div>
-      <div style="text-align: center; margin-top: var(--space-8);">
-        <a href="/services/" class="btn btn-secondary btn-lg">View All 15 Services</a>
+      <div style="text-align:center;margin-top:var(--space-8);">
+        <a href="/services/" class="btn btn-secondary btn-lg">See all 15 services</a>
       </div>
     </div>
   </section>
 
   <!-- Process -->
-  <section class="section">
-    <div class="container prose">
-      <h2>How Our Process Works</h2>
-      <p>A documented, insurance-approved restoration process every job follows:</p>
+  <section class="section section-alt">
+    <div class="container prose" style="max-width: 860px;">
+      <h2>How professional cleanup works</h2>
+      <p>Every flooded basement follows the same logical path, and each step decides the next.</p>
       <ol>
-        <li><strong>Emergency call &amp; dispatch</strong> — 24/7 response, nearest crew deployed</li>
-        <li><strong>Inspection &amp; moisture mapping</strong> — thermal imaging and moisture meters</li>
-        <li><strong>Water extraction</strong> — pumps and truck-mounted extractors remove standing water</li>
-        <li><strong>Structural drying</strong> — industrial air movers and dehumidifiers restore moisture levels</li>
-        <li><strong>Sanitization &amp; deodorization</strong> — EPA-registered antimicrobials, odor neutralization</li>
-        <li><strong>Reconstruction</strong> — drywall, flooring, trim, paint, and finish</li>
-        <li><strong>Documentation &amp; claim support</strong> — photos, moisture logs, claim-ready reporting</li>
+        <li><strong>Assess and make safe.</strong> Check for electrical and structural hazards and identify the water source, because the source sets the contamination level.</li>
+        <li><strong>Remove standing water.</strong> Pumps and extractors take out the water you can see — see <a href="/services/flood-water-removal/">flood water removal</a>. Deep flooding is pumped down gradually to protect the foundation.</li>
+        <li><strong>Find the hidden moisture.</strong> <a href="/services/basement-moisture-detection/">Moisture detection</a> maps water that soaked into walls, flooring and the slab.</li>
+        <li><strong>Decide what to remove.</strong> Unsalvageable drywall, insulation and flooring come out — <a href="/services/basement-water-damaged-material-removal/">material removal</a> — while sound material stays.</li>
+        <li><strong>Clean and sanitize.</strong> Salvageable surfaces are cleaned and treated — <a href="/services/flood-cleanup-sanitization/">cleanup and sanitization</a>.</li>
+        <li><strong>Dry and verify.</strong> <a href="/services/structural-drying-dehumidification/">Structural drying</a> removes the moisture inside materials, confirmed with readings — not guessed from a dry-looking surface.</li>
+        <li><strong>Rebuild.</strong> Once verified dry, <a href="/services/basement-flood-damage-reconstruction/">reconstruction</a> puts the basement back together.</li>
       </ol>
     </div>
   </section>
 
-  <!-- Nationwide coverage (context) -->
-  <section class="section section-alt">
-    <div class="container">
-      <h2 class="section-title">Nationwide Coverage — All 50 States</h2>
-      <p class="section-subtitle">Local response, consistent national standards. Select your state for local service info.</p>
-      <StateGrid />
+  <!-- Causes -->
+  <section class="section">
+    <div class="container prose" style="max-width: 860px;">
+      <h2>What caused your basement to flood?</h2>
+      <p>The cause matters because it sets both the contamination level and the coverage question. The common ones:</p>
+      <ul>
+        <li><strong>Heavy rain and storm water</strong> entering from outside — see <a href="/services/basement-storm-flood-cleanup/">storm flood cleanup</a>.</li>
+        <li><strong>Sump pump failure</strong>, often during a power outage in a storm — see <a href="/blog/sump-pump-failure-basement-cleanup/">sump pump failure cleanup</a>.</li>
+        <li><strong>Sewer or drain backup</strong>, the most contaminated case — see <a href="/services/basement-sewage-backup-cleanup/">sewage backup cleanup</a>.</li>
+        <li><strong>Burst or leaking pipes</strong>, usually clean water if caught quickly.</li>
+        <li><strong>Groundwater rising</strong> through the slab or walls after prolonged wet weather.</li>
+      </ul>
     </div>
   </section>
 
-  <!-- FAQ (source context) -->
-  <section class="section">
-    <div class="container">
-      <h2 class="section-title">Flooded Basement — Frequently Asked</h2>
-      <div class="faq">
-        <details>
-          <summary>How fast should a flooded basement be cleaned up?</summary>
-          <p>Within 24-48 hours. Mold growth begins within 24-48 hours of water exposure, and structural damage accelerates with every hour water sits. Emergency response is always the right call.</p>
-        </details>
-        <details>
-          <summary>Does homeowners insurance cover flooded basement cleanup?</summary>
-          <p>It depends on the source. Sudden, accidental water damage (burst pipe, sewer backup with endorsement, sump pump failure with endorsement) is usually covered. Flooding from outside (storm surge, rising groundwater) typically requires separate flood insurance through NFIP or a private carrier.</p>
-        </details>
-        <details>
-          <summary>What are the water damage categories?</summary>
-          <p>IICRC defines three: Category 1 (clean water from a supply line), Category 2 (gray water with some contamination), Category 3 (black water — sewage, flood water, highly contaminated). Each requires different protocols and PPE.</p>
-        </details>
-        <details>
-          <summary>Can I clean up a flooded basement myself?</summary>
-          <p>Small clean-water spills under 10 sq ft and less than 24 hours old can often be handled with wet/dry vacs and fans. Anything larger, older, or involving sewage or storm water should be handled professionally — hidden moisture causes mold and structural damage weeks or months later.</p>
-        </details>
-      </div>
+  <!-- What can be saved -->
+  <section class="section section-alt">
+    <div class="container prose" style="max-width: 860px;">
+      <h2>What can be saved after a basement flood?</h2>
+      <p>Two questions decide every material: is it porous, and did it touch contaminated water? Non-porous surfaces hit by clean water can usually be cleaned and kept. Porous materials soaked by contaminated water — carpet pad, fiberglass insulation, drywall that wicked it up — usually have to go, because disinfecting the surface doesn't reach the contamination inside. Time matters too: even clean water, left long enough, saturates materials past saving.</p>
+      <p>The material-by-material breakdown is in <a href="/blog/what-to-remove-after-basement-flood/">what to remove after a basement flood</a>, and the specific puzzle of water hiding under floors is in <a href="/blog/water-under-basement-flooring/">water under basement flooring</a>.</p>
     </div>
   </section>
+
+  <!-- Cost -->
+  <section class="section">
+    <div class="container prose" style="max-width: 860px;">
+      <h2>What cleanup cost depends on</h2>
+      <p>There's no flat rate for flooded basement cleanup, because the cost tracks the damage: the water category, how much area and how deep, how long materials stayed wet, how much has to be removed, and whether reconstruction is needed. Emergency work (mitigation) and the rebuild are usually separate numbers. The honest way to compare providers is a written, itemized scope — not a single headline figure.</p>
+      <p>The full breakdown of cost factors and what an estimate should include is in <a href="/blog/flooded-basement-cleanup-cost/">what flooded basement cleanup cost depends on</a>.</p>
+    </div>
+  </section>
+
+  <!-- Insurance -->
+  <section class="section section-alt">
+    <div class="container prose" style="max-width: 860px;">
+      <h2>Will insurance cover it?</h2>
+      <p>It depends entirely on where the water came from. A sudden burst pipe, a sewer backup, and rising storm water are three different events with three different coverage answers. Standard homeowners policies generally exclude outside flooding (that's separate flood insurance), sewer backups often need a specific endorsement, and even NFIP flood coverage is limited in basements. Documenting the damage early and identifying the source are what give a claim what it needs.</p>
+      <p>The distinctions are laid out in <a href="/blog/flooded-basement-insurance-coverage/">does insurance cover a flooded basement</a>. Your insurer determines any specific loss.</p>
+    </div>
+  </section>
+
+  <!-- How it works / honest model -->
+  <section class="section">
+    <div class="container prose" style="max-width: 860px;">
+      <h2>How {site.name} connects you with help</h2>
+      <p>{site.name} is a flooded basement cleanup information resource and restoration-provider referral service for the United States. When you call <a href={site.phoneHref} class="callphone">{site.phone}</a>, the goal is to understand your situation — the water source, how deep, how long, and whether it's safe — and connect you with a flood cleanup provider who can respond. The guides on this site explain the decisions so you can judge the work and ask the right questions.</p>
+      <p>How that referral works, and how to evaluate any provider, is explained in <a href="/how-it-works/">how it works</a> and <a href="/blog/how-to-choose-water-mitigation-company/">how to choose a water mitigation company</a>.</p>
+    </div>
+  </section>
+
+  <FAQ items={faqs} title="Flooded basement cleanup: common questions" />
 
   <CTABand />
 </BaseLayout>
+<style>
+  .prose .intro { font-size: 1.14rem; }
+</style>

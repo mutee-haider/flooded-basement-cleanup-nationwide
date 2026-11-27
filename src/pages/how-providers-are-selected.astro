@@ -1,0 +1,45 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import CTABand from "@components/CTABand.astro";
+import site from "@data/site.json";
+
+const breadcrumbs = [{ label: "Home", href: "/" }, { label: "How Providers Are Selected" }];
+---
+
+<BaseLayout
+  title={`How Providers Are Selected | ${site.name}`}
+  description="What matters when matching a flooded basement cleanup provider — the standards, documentation and transparency that separate a solid restoration company from a risky one."
+  canonical="/how-providers-are-selected/"
+  breadcrumbs={breadcrumbs}
+>
+  <header class="page-header">
+    <div class="container">
+      <h1>How providers are selected</h1>
+      <p class="lead">The qualities that matter in a flooded basement cleanup provider — and the ones you should check for yourself.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container prose">
+      <h2>What matters in a restoration provider</h2>
+      <p>Good flooded basement work has a few consistent markers, and they're the same markers you can verify yourself. The point of this page is to be transparent about what matters, not to make claims that can't be checked.</p>
+      <ul>
+        <li><strong>Works to a recognized standard.</strong> IICRC S500 is the industry standard for water damage restoration — water categories, drying and verification.</li>
+        <li><strong>Documents moisture.</strong> Readings against a dry standard, recorded over time, are how drying is proven. A provider who dries without documenting it can't demonstrate the basement is dry.</li>
+        <li><strong>Puts the scope in writing.</strong> A written scope of what's removed, cleaned, dried and rebuilt is what makes the work reviewable.</li>
+        <li><strong>Explains decisions.</strong> There should be a clear, material-based reason for what's removed versus dried.</li>
+        <li><strong>Is transparent about charges and changes.</strong> How equipment charges work, how long equipment stays, and how hidden damage is handled.</li>
+      </ul>
+
+      <h2>Check for yourself, too</h2>
+      <p>No referral replaces your own due diligence. Before work begins, confirm the provider's licensing and insurance as required in your state, ask for the written scope, and ask how drying will be documented. The <a href="/blog/how-to-choose-water-mitigation-company/">how to choose a water mitigation company</a> guide turns this into a short list of questions and red flags you can use on the phone.</p>
+
+      <div class="callout warning">
+        <h3>What this page does not claim</h3>
+        <p style="margin:0;">{site.name} does not publish provider ratings, reviews, certifications or background-check results it cannot verify. Where a specific credential matters to you, confirm it directly with the provider and the issuing body. Treat any provider claim as something to verify, not to take on faith.</p>
+      </div>
+    </div>
+  </section>
+
+  <CTABand />
+</BaseLayout>

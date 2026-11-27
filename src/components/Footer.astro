@@ -1,56 +1,65 @@
 ---
 import site from "@data/site.json";
 import services from "@data/services.json";
-
-const topServices = services.slice(0, 6);
+const topServices = services.slice(0, 8);
 const year = new Date().getFullYear();
 ---
-
 <footer class="site-footer">
   <div class="container footer-grid">
     <div>
-      <h4>{site.name}</h4>
-      <p>{site.description}</p>
-      <p><strong>{site.contact.hours}</strong></p>
+      <img src="/images/logo-light.svg" alt={`${site.name} logo`} width="160" height="42" class="footer-logo" />
+      <p>Flooded basement cleanup and water damage restoration help across the United States, from emergency extraction through drying, sanitization and reconstruction.</p>
+      <a href={site.phoneHref} class="btn btn-call">📞 {site.phone}</a>
+      <p class="footer-hours">24/7 emergency line</p>
     </div>
     <div>
-      <h4>Core Services</h4>
+      <h4>Cleanup services</h4>
       <ul>
-        {topServices.map((s) => (
-          <li><a href={`/services/${s.slug}/`}>{s.title}</a></li>
-        ))}
-        <li><a href="/services/">View all services →</a></li>
+        {topServices.map((s) => (<li><a href={`/services/${s.slug}/`}>{s.title}</a></li>))}
+        <li><a href="/services/">All 15 services →</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Resources</h4>
+      <ul>
+        <li><a href="/blog/">Flood cleanup guides</a></li>
+        <li><a href="/blog/what-to-do-when-basement-floods/">What to do when your basement floods</a></li>
+        <li><a href="/blog/flooded-basement-cleanup-cost/">What cleanup cost depends on</a></li>
+        <li><a href="/blog/flooded-basement-insurance-coverage/">Insurance &amp; basement flooding</a></li>
+        <li><a href="/blog/how-to-choose-water-mitigation-company/">Choosing a mitigation company</a></li>
       </ul>
     </div>
     <div>
       <h4>Company</h4>
       <ul>
-        <li><a href="/about/">About Us</a></li>
-        <li><a href="/states/">Service Areas</a></li>
-        <li><a href="/blog/">Resources</a></li>
+        <li><a href="/about/">About {site.name}</a></li>
+        <li><a href="/how-it-works/">How it works</a></li>
+        <li><a href="/how-providers-are-selected/">How providers are selected</a></li>
+        <li><a href="/locations/">Service areas</a></li>
+        <li><a href="/editorial-policy/">Editorial &amp; sources</a></li>
         <li><a href="/contact/">Contact</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Legal</h4>
-      <ul>
-        <li><a href="/privacy/">Privacy Policy</a></li>
-        <li><a href="/terms/">Terms of Service</a></li>
-        <li><a href="/disclaimer/">Disclaimer</a></li>
       </ul>
     </div>
   </div>
   <div class="container footer-bottom">
-    <p>&copy; {year} {site.domain} — All rights reserved. Nationwide flooded basement cleanup across the United States.</p>
+    <p>&copy; {year} {site.name} · {site.domain}. Flooded basement cleanup information and restoration-provider referral for the United States.</p>
+    <p class="footer-legal">
+      <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/disclaimer/">Disclaimer</a>
+    </p>
   </div>
 </footer>
-
 <style>
-  .site-footer { background: var(--color-dark); color: #cbd5e1; padding: var(--space-16) 0 var(--space-4); }
-  .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--space-8); margin-bottom: var(--space-8); }
+  .site-footer { background: var(--color-dark); color: #cbd5e1; padding: var(--space-16) 0 var(--space-6); }
+  .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: var(--space-8); margin-bottom: var(--space-8); }
+  .footer-logo { height: 42px; width: auto; margin-bottom: var(--space-4); }
   .site-footer h4 { color: #fff; margin-bottom: var(--space-4); }
   .site-footer a { color: #cbd5e1; }
   .site-footer a:hover { color: #fff; }
   .site-footer ul li { margin-bottom: var(--space-2); }
-  .footer-bottom { border-top: 1px solid #1e2d3f; padding-top: var(--space-4); text-align: center; font-size: 0.9rem; }
+  .footer-hours { font-size: 0.85rem; margin-top: var(--space-2); color: #94a3b8; }
+  .site-footer .btn-call { margin-top: var(--space-2); }
+  .footer-bottom { border-top: 1px solid #1e2d3f; padding-top: var(--space-4); text-align: center; font-size: 0.85rem; }
+  .footer-legal { margin-top: var(--space-2); }
+  @media (max-width: 860px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) { .footer-grid { grid-template-columns: 1fr; } }
 </style>

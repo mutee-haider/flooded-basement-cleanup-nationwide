@@ -1,33 +1,41 @@
 ---
-// ServiceLayout — Koray framework applied to a service page.
-// Sections: central entity definition → attributes → process → context (where it's done) → source context (why) → related → CTA
 import BaseLayout from "./BaseLayout.astro";
 import CTABand from "@components/CTABand.astro";
-import StateGrid from "@components/StateGrid.astro";
+import FAQ from "@components/FAQ.astro";
+import { linkify } from "@lib/linkify.js";
 import site from "@data/site.json";
 import services from "@data/services.json";
+import blog from "@data/blog-content.json";
 
 export interface Props {
-  service: typeof services[number];
+  service: any;
+  content: any;
 }
-const { service } = Astro.props;
-
-const relatedServices = services.filter((s) => s.slug !== service.slug).slice(0, 6);
+const { service, content } = Astro.props;
+const byslug = Object.fromEntries(services.map((s) => [s.slug, s]));
+const related = (service.relatedServices || services.filter((s) => s.slug !== service.slug).slice(0, 3).map((s) => s.slug))
+  .map((slug) => byslug[slug]).filter(Boolean);
 
 const serviceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
   name: service.title,
   description: service.metaDescription,
-  provider: {
-    "@type": "Organization",
-    name: site.legalName,
-    url: site.url,
-  },
-  areaServed: { "@type": "Country", name: site.serviceAreaName },
   serviceType: service.centralEntity,
+  provider: { "@type": "Organization", name: site.legalName, url: site.url, telephone: site.phone },
+  areaServed: { "@type": "Country", name: site.serviceAreaName },
   url: `${site.url}/services/${service.slug}/`,
 };
+const faqSchema = content.faqs && content.faqs.length ? {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: content.faqs.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
+} : null;
+const schema = faqSchema ? [serviceSchema, faqSchema] : [serviceSchema];
 
 const breadcrumbs = [
   { label: "Home", href: "/" },
@@ -37,90 +45,89 @@ const breadcrumbs = [
 ---
 
 <BaseLayout
-  title={service.title}
+  title={`${service.title} | ${site.name}`}
   description={service.metaDescription}
   canonical={`/services/${service.slug}/`}
   type="service"
-  schema={serviceSchema}
+  schema={schema}
   breadcrumbs={breadcrumbs}
 >
-  <!-- Hero -->
-  <header class="page-header">
+  <header class="page-header service-head">
     <div class="container">
-      <div class="service-hero-icon">{service.icon}</div>
+      <div class="service-hero-icon" aria-hidden="true">{service.icon}</div>
       <h1>{service.h1}</h1>
-      <p class="lead">{service.shortDescription}</p>
-      <div style="margin-top: var(--space-6);">
-        <a href="/contact/" class="btn btn-primary btn-lg">Request Free Quote</a>
+      <p class="lead" set:html={linkify(service.shortDescription)}></p>
+      <div class="head-cta">
+        <a href={site.phoneHref} class="btn btn-call btn-lg">📞 Call {site.phone}</a>
+        <span class="head-note">24/7 emergency line</span>
       </div>
     </div>
   </header>
 
-  <!-- Central Entity + Attributes (Koray) -->
   <section class="section">
     <div class="container prose">
-      <h2>What is {service.centralEntity}?</h2>
-      <p>
-        <strong>{service.centralEntity}</strong> is a core attribute of <a href="/">{service.parentEntity}</a>.
-        It covers {service.attributes.slice(0, 3).join(", ")}, and related procedures required to
-        restore a basement after water intrusion. Our nationwide crews deliver this service in every US state
-        under consistent, IICRC-aligned standards.
-      </p>
+      <p class="intro" set:html={linkify(content.intro)}></p>
 
-      <h3>Service attributes we cover</h3>
-      <ul>
-        {service.attributes.map((a) => <li>{a}</li>)}
-      </ul>
+      {service.processSteps && service.processSteps.length > 0 && (
+        <div class="callout">
+          <h3>{service.title} at a glance</h3>
+          <ol class="atglance">
+            {service.processSteps.map((step) => <li>{step}</li>)}
+          </ol>
+        </div>
+      )}
 
-      <!-- Content slot for additional writing -->
-      <slot />
+      {content.sections.map((sec) => (
+        <>
+          <h2>{sec.h}</h2>
+          {sec.body && sec.body.map((p) => <p set:html={linkify(p)}></p>)}
+          {sec.list && (
+            sec.list.ordered
+              ? <ol>{sec.list.items.map((it) => <li set:html={linkify(it)}></li>)}</ol>
+              : <ul>{sec.list.items.map((it) => <li set:html={linkify(it)}></li>)}</ul>
+          )}
+          {sec.subsections && sec.subsections.map((sub) => (
+            <>
+              <h3>{sub.h3}</h3>
+              {sub.body && sub.body.map((p) => <p set:html={linkify(p)}></p>)}
+            </>
+          ))}
+        </>
+      ))}
     </div>
   </section>
 
-  <!-- Process -->
-  <section class="section section-alt">
-    <div class="container prose">
-      <h2>Our {service.title} Process</h2>
-      <p>Every {service.title.toLowerCase()} job follows the same documented process, from first inspection to final verification:</p>
-      <ol>
-        {service.processSteps.map((step) => <li><strong>{step}</strong></li>)}
-      </ol>
-    </div>
-  </section>
-
-  <!-- Nationwide (Context) -->
-  <section class="section">
-    <div class="container">
-      <h2 class="section-title">{service.title} — Available Nationwide</h2>
-      <p class="section-subtitle">Local response teams delivering {service.centralEntity} across all 50 US states.</p>
-      <StateGrid basePath={`/states`} />
-    </div>
-  </section>
-
-  <!-- Related Services (semantic internal linking) -->
   <section class="section section-alt">
     <div class="container">
-      <h2 class="section-title">Related Restoration Services</h2>
-      <p class="section-subtitle">Part of complete <a href="/services/">flooded basement cleanup</a> — these services are commonly performed together with {service.title.toLowerCase()}.</p>
-      <div class="grid grid-3">
-        {relatedServices.map((s) => (
-          <article class="card">
-            <div style="font-size: 2rem; margin-bottom: var(--space-3);">{s.icon}</div>
+      <h2 class="section-title">Related cleanup services</h2>
+      <div class="grid grid-3 related-grid">
+        {related.map((s) => (
+          <a href={`/services/${s.slug}/`} class="card">
+            <div class="service-icon" aria-hidden="true">{s.icon}</div>
             <h3>{s.title}</h3>
             <p>{s.shortDescription}</p>
-            <a href={`/services/${s.slug}/`} class="card-link">Learn more →</a>
-          </article>
+            <span class="card-link">Learn more →</span>
+          </a>
         ))}
       </div>
+      {service.relatedBlog && blog[service.relatedBlog] && (
+        <p class="related-read">Related reading: <a href={`/blog/${service.relatedBlog}/`}>{blog[service.relatedBlog].title}</a></p>
+      )}
     </div>
   </section>
 
-  <CTABand heading={`Need ${service.title.toLowerCase()} now? Our crews are on call 24/7.`} />
+  <FAQ items={content.faqs} title={`${service.title}: frequently asked questions`} />
+
+  <CTABand heading={`Need ${service.title.toLowerCase()} help? Reach a specialist on the 24/7 line.`} />
 </BaseLayout>
 
 <style>
-  .service-hero-icon {
-    font-size: 3rem;
-    margin-bottom: var(--space-4);
-  }
+  .service-hero-icon { font-size: 3rem; margin-bottom: var(--space-3); }
+  .head-cta { margin-top: var(--space-6); display: flex; gap: var(--space-4); align-items: center; justify-content: center; flex-wrap: wrap; }
+  .head-note { color: var(--color-text-muted); font-size: 0.9rem; }
+  .prose .intro { font-size: 1.12rem; color: var(--color-text); }
+  .atglance { margin: 0.5rem 0 0 1.25rem; }
+  .atglance li { margin-bottom: 0.25rem; }
+  .service-icon { font-size: 2rem; margin-bottom: var(--space-2); }
+  .related-read { margin-top: var(--space-6); text-align: center; }
 </style>

@@ -3,55 +3,50 @@ import BaseLayout from "@layouts/BaseLayout.astro";
 import CTABand from "@components/CTABand.astro";
 import site from "@data/site.json";
 
-const breadcrumbs = [
-  { label: "Home", href: "/" },
-  { label: "About" },
-];
+const breadcrumbs = [{ label: "Home", href: "/" }, { label: "About" }];
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  name: `About ${site.name}`,
+  url: `${site.url}/about/`,
+  about: { "@id": `${site.url}/#organization` },
+};
 ---
 
 <BaseLayout
-  title={`About ${site.name}`}
-  description={`About ${site.legalName} — nationwide flooded basement cleanup and water damage restoration across all 50 US states.`}
+  title={`About ${site.name} | Flooded Basement Cleanup Help`}
+  description="About MH Restoration — a flooded basement cleanup information resource and restoration-provider referral service for homeowners across the United States."
   canonical="/about/"
+  schema={schema}
   breadcrumbs={breadcrumbs}
 >
   <header class="page-header">
     <div class="container">
       <h1>About {site.name}</h1>
-      <p class="lead">Nationwide flooded basement cleanup and water damage restoration, built on consistent standards and 24/7 response.</p>
+      <p class="lead">A flooded basement cleanup resource and restoration-provider referral service for homeowners across the United States.</p>
     </div>
   </header>
 
   <section class="section">
     <div class="container prose">
-      <h2>Who we are</h2>
-      <p>
-        {site.legalName} is a nationwide flooded basement cleanup service covering all 50 US states. We deploy local
-        restoration crews that operate under consistent, documented standards aligned with the IICRC S500 water damage
-        restoration framework.
-      </p>
+      <h2>What {site.name} does</h2>
+      <p>{site.name} does two things. It explains flooded basement cleanup in plain terms — what the work involves, what the safe order is, and how to judge whether it's being done right — and it connects homeowners with flood cleanup providers who can respond. When you call <a href={site.phoneHref} class="callphone">{site.phone}</a>, the aim is to understand the situation and route it to a provider who handles that kind of work in your area.</p>
 
-      <h2>What we do</h2>
-      <p>
-        We handle the full lifecycle of basement water damage recovery — from first emergency pump-out, through structural
-        drying, sanitization, mold prevention, contents restoration, and final reconstruction. Every service is available
-        24 hours a day in every state we serve.
-      </p>
+      <h2>Why the guides come first</h2>
+      <p>A homeowner dealing with a flooded basement is making fast decisions under pressure: Is it safe to go down there? What has to be torn out? Is this covered? The guides and service pages on this site are built to answer those decisions honestly, so you can ask a provider the right questions and recognize good work. That's a deliberate choice — the most useful thing this site can offer is clarity, not slogans.</p>
 
-      <h2>How we work with insurance</h2>
-      <p>
-        We document every job with moisture logs, photo evidence, drying verification, and itemized restoration reports
-        suitable for insurance claim submission. Our process meets the documentation standards expected by major carriers.
-      </p>
-
-      <h2>Our standards</h2>
+      <h2>The standards this information is built on</h2>
+      <p>The technical and safety information here is grounded in recognized public and industry sources rather than opinion:</p>
       <ul>
-        <li>IICRC S500 water damage restoration alignment</li>
-        <li>IICRC S520 mold remediation alignment</li>
-        <li>EPA-registered antimicrobial products</li>
-        <li>Verified drying endpoints with documented moisture readings</li>
-        <li>24/7 emergency response, nationwide</li>
+        <li><strong>EPA</strong> — flood cleanup, indoor air quality and the 24–48 hour drying guidance.</li>
+        <li><strong>CDC</strong> — electrical and contamination safety after flooding.</li>
+        <li><strong>FEMA / NFIP</strong> — flood insurance and basement coverage limits.</li>
+        <li><strong>IICRC S500</strong> — the industry standard for professional water damage restoration, including water categories and drying verification.</li>
       </ul>
+      <p>How that content is researched and reviewed is described on the <a href="/editorial-policy/">editorial and sources</a> page.</p>
+
+      <h2>Being clear about the model</h2>
+      <p>{site.name} is an information and referral service. It does not claim to own trucks, employ the technicians who perform the work, or operate local branch offices. The cleanup itself is carried out by restoration providers. How providers are matched to a request, and what to look for in any provider, is covered in <a href="/how-it-works/">how it works</a> and <a href="/how-providers-are-selected/">how providers are selected</a>.</p>
     </div>
   </section>
 

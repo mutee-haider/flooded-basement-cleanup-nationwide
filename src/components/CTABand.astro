@@ -1,19 +1,18 @@
 ---
-export interface Props {
-  heading?: string;
-  ctaLabel?: string;
-  ctaHref?: string;
-}
-const {
-  heading = "Flooded basement? Don't wait — water damage worsens by the hour.",
-  ctaLabel = "Request Emergency Service",
-  ctaHref = "/contact/",
-} = Astro.props;
+import site from "@data/site.json";
+export interface Props { heading?: string; }
+const { heading = "A flooded basement gets worse by the hour. Reach a flood cleanup specialist now." } = Astro.props;
 ---
-
 <section class="cta-band">
   <div class="container cta-inner">
-    <h2>{heading}</h2>
-    <a href={ctaHref} class="btn btn-primary btn-lg">{ctaLabel}</a>
+    <div>
+      <h2>{heading}</h2>
+      <p class="cta-sub">24/7 emergency line · water extraction, drying, sanitization and reconstruction help nationwide</p>
+    </div>
+    <a href={site.phoneHref} class="btn btn-call btn-lg">📞 Call {site.phone}</a>
   </div>
 </section>
+<style>
+  .cta-sub { color: #cbd5e1; margin: 0.5rem 0 0; font-size: 0.95rem; }
+  .cta-band h2 { margin: 0; }
+</style>

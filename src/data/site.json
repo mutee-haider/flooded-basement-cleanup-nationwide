@@ -1,37 +1,32 @@
 {
-  "name": "Flooded Basement Cleanup",
-  "legalName": "Flooded Basement Cleanup Nationwide",
+  "name": "MH Restoration",
+  "legalName": "MH Restoration",
   "domain": "floodedbasementcleanup.us",
   "url": "https://floodedbasementcleanup.us",
-  "tagline": "Nationwide Flooded Basement Cleanup & Water Damage Restoration",
-  "description": "24/7 emergency flooded basement cleanup and water damage restoration services across all 50 US states. Certified technicians, insurance-approved process.",
+  "tagline": "Flooded Basement Cleanup & Water Damage Restoration",
+  "description": "Flooded basement cleanup and water damage restoration help across the United States. Reach a 24/7 flood cleanup line for emergency water extraction, drying, sanitization and reconstruction.",
   "centralEntity": "flooded basement cleanup",
   "serviceAreaType": "Country",
   "serviceAreaName": "United States",
-  "foundingYear": 2024,
+  "phone": "(800) 231-6861",
+  "phoneHref": "tel:+18002316861",
+  "phoneDigits": "8002316861",
   "contact": {
-    "email": "info@floodedbasementcleanup.us",
-    "phone": "",
-    "hours": "24/7 Emergency Response"
-  },
-  "social": {
-    "facebook": "",
-    "twitter": "",
-    "instagram": "",
-    "linkedin": ""
+    "hours": "24/7 emergency line"
   },
   "nav": [
     { "label": "Home", "href": "/" },
     { "label": "Services", "href": "/services/" },
-    { "label": "Service Areas", "href": "/states/" },
     { "label": "Resources", "href": "/blog/" },
-    { "label": "About", "href": "/about/" },
+    { "label": "Service Areas", "href": "/locations/" },
+    { "label": "How It Works", "href": "/how-it-works/" },
     { "label": "Contact", "href": "/contact/" }
   ],
   "trustBadges": [
-    "24/7 Emergency Response",
-    "IICRC-Aligned Standards",
-    "Works With All Insurance",
-    "Nationwide Coverage"
-  ]
+    "24/7 emergency line",
+    "Water category assessment",
+    "IICRC S500-aligned process",
+    "Nationwide service referral"
+  ],
+  "authorities": ["EPA", "CDC", "FEMA / NFIP", "IICRC S500", "NOAA"]
 }

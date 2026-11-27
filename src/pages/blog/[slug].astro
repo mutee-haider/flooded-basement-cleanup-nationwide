@@ -1,0 +1,14 @@
+---
+import BlogLayout from "@layouts/BlogLayout.astro";
+import blog from "@data/blog-content.json";
+
+export function getStaticPaths() {
+  return Object.entries(blog).map(([slug, post]) => ({
+    params: { slug },
+    props: { slug, post },
+  }));
+}
+
+const { slug, post } = Astro.props;
+---
+<BlogLayout slug={slug} post={post} />

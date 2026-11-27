@@ -1,10 +1,8 @@
-# floodedbasementcleanup.us
+# floodedbasementcleanup.us — MH Restoration
 
-Nationwide flooded basement cleanup website. Built with **Astro** (static output) and structured around **Koray Tuğberk's semantic SEO framework** for maximum topical authority.
+Nationwide flooded basement cleanup website. Astro (static output), built around a **Koray-inspired semantic SEO framework**, branded as **MH Restoration**, with the 24/7 call line **(800) 231-6861** as the primary call-to-action throughout.
 
-**Live:** https://floodedbasementcleanup.us
-**Hosting:** Cloudflare Pages
-**Repo:** https://github.com/mutee-haider/flooded-basement-cleanup-nationwide
+**Live domain:** https://floodedbasementcleanup.us · **Hosting:** Cloudflare Pages · **Repo:** https://github.com/mutee-haider/flooded-basement-cleanup-nationwide
 
 ---
 
@@ -12,149 +10,69 @@ Nationwide flooded basement cleanup website. Built with **Astro** (static output
 
 ```bash
 npm install
-npm run dev        # starts dev server at localhost:4321
-npm run build      # builds static site to ./dist
-npm run preview    # preview the production build locally
+npm run dev      # localhost:4321
+npm run build    # static output to ./dist
+npm run preview
 ```
 
-## What this site generates
-
-Astro turns the data files + templates into a full static site:
-
-| Page type             | Source file                                  | Pages generated |
-| --------------------- | -------------------------------------------- | --------------- |
-| Home                  | `src/pages/index.astro`                      | 1               |
-| Services hub          | `src/pages/services/index.astro`             | 1               |
-| Service pages         | `src/pages/services/[service].astro`         | **15**          |
-| States hub            | `src/pages/states/index.astro`               | 1               |
-| State pages           | `src/pages/states/[state].astro`             | **50**          |
-| State + Service pages | `src/pages/states/[state]/[service].astro`   | **750**         |
-| About, Contact, Legal | individual files                             | 6               |
-| Blog hub + posts      | `src/pages/blog/`                            | 1 + N           |
-| **Total**             |                                              | **~825+ pages** |
-
-All driven by two data files: `src/data/services.json` and `src/data/states.json`.
-
----
-
-## Koray semantic SEO framework — applied
-
-### 1. Central entity
-**"Flooded basement cleanup"** — declared on the homepage, repeated as the parent entity on every service page.
-
-### 2. Attributes (sub-topics)
-Each of the 15 services is a formal *attribute* of the central entity. Service pages declare:
-- `centralEntity` — the sub-entity (e.g. "flood water removal")
-- `parentEntity` — always "flooded basement cleanup"
-- `attributes[]` — sub-attributes of that service (e.g. submersible pump-out, truck-mounted extraction)
-
-### 3. Context (location layer)
-50 state pages × 15 services = **750 entity-attribute-context pages** — the long-tail money pages.
-
-### 4. Source context (informational layer)
-`/blog/` — process guides, mold timelines, insurance claim guides, water damage categories. Supports the commercial pages with "why/how" content.
-
-### 5. Semantic internal linking
-Every page:
-- Links up to its parent entity
-- Links sideways to sibling attributes
-- Links down to contextual sub-pages
-- Breadcrumb trail on every page (with Schema.org markup)
-
-### 6. Structured data
-`BaseLayout.astro` emits `Organization` + `WebSite` schema on every page. Service and location pages add `Service` schema with `areaServed`. Breadcrumbs emit `BreadcrumbList`.
-
----
-
-## File structure
-
-```
-.
-├── astro.config.mjs
-├── package.json
-├── tsconfig.json
-├── public/
-│   ├── favicon.svg
-│   ├── robots.txt
-│   └── images/
-└── src/
-    ├── data/
-    │   ├── site.json       # brand, nav, contact
-    │   ├── services.json   # 15 services (Koray attributes)
-    │   └── states.json     # 50 states with region, climate, cities
-    ├── styles/
-    │   ├── variables.css   # design tokens
-    │   └── global.css      # all global styles
-    ├── components/
-    │   ├── SEO.astro
-    │   ├── Header.astro · Footer.astro
-    │   ├── Hero.astro · CTABand.astro
-    │   ├── ServiceCard.astro · StateGrid.astro
-    │   └── ContactForm.astro
-    ├── layouts/
-    │   ├── BaseLayout.astro    # every page wraps in this
-    │   ├── ServiceLayout.astro # Koray structure for services
-    │   ├── StateLayout.astro   # Koray structure for states
-    │   └── BlogLayout.astro
-    ├── content/
-    │   └── blog/               # add .md posts here
-    └── pages/
-        ├── index.astro
-        ├── about.astro · contact.astro · 404.astro
-        ├── privacy.astro · terms.astro · disclaimer.astro
-        ├── services/
-        │   ├── index.astro
-        │   └── [service].astro        → 15 pages
-        ├── states/
-        │   ├── index.astro
-        │   ├── [state].astro          → 50 pages
-        │   └── [state]/
-        │       └── [service].astro    → 750 pages
-        └── blog/
-            ├── index.astro
-            └── [...slug].astro
-```
-
----
-
-## How to expand
-
-### Add a service
-Edit `src/data/services.json` — add an object with slug, title, attributes, processSteps, etc. Astro auto-generates the service page + 50 state×service pages for it.
-
-### Add a state
-Edit `src/data/states.json`. All 15 service pages auto-generate for it.
-
-### Add a blog post
-Create `src/content/blog/my-post.md` with frontmatter:
-```markdown
----
-title: "What to do when your basement floods"
-description: "Step-by-step emergency response guide."
-pubDate: "2026-11-27"
-layout: ../../layouts/BlogLayout.astro
----
-Your markdown content here.
-```
-
-### Customize per-service content
-Each `[service].astro` has a content slot. Add service-specific long-form content there if you want it to differ from the auto-generated template.
-
----
+Node 20 (see `.nvmrc`).
 
 ## Deploy to Cloudflare Pages
-
-1. Push to GitHub.
-2. In Cloudflare → Pages → Create project → Connect GitHub repo.
-3. Build settings:
-   - **Framework preset:** Astro
-   - **Build command:** `npm run build`
-   - **Build output directory:** `dist`
-   - **Node version:** 20
-4. Attach the domain `floodedbasementcleanup.us`.
+- Framework preset: **Astro**
+- Build command: `npm run build`
+- Output directory: `dist`
+- Node version: **20** (set `NODE_VERSION=20` env var, or rely on `.nvmrc`)
+- Attach domain `floodedbasementcleanup.us`
 
 ---
 
-## License
+## Content & brand rules enforced sitewide
+These are baked into the content and components:
+- **Call CTA first** — (800) 231-6861 in the header, hero, every CTA band, footer, and a sticky mobile call bar.
+- **No prices or price promises, no discounts/deals, no guarantees/warranties.** The only dollar figures anywhere are a clearly-attributed third-party national benchmark (Angi) in the cost guide.
+- **No first-person provider voice** (no "we/our/us/I") and nothing that claims the site performs the work. The model is stated honestly as an information + restoration-provider referral service.
+- **No fabricated trust** — no invented reviews, testimonials, ratings, certifications, crews, offices or background-check claims.
+- Safety/technical claims are grounded in EPA, CDC, FEMA/NFIP and IICRC S500.
 
-Proprietary — all rights reserved.
+## Architecture (launch scope)
+```
+/                                  Home (central commercial document)
+/services/                         Services hub (grouped by recovery stage)
+/services/<slug>/                  15 service pages — unique content each
+/blog/                             Resources hub
+/blog/<slug>/                      10 guides — unique content each
+/locations/                        Service-areas hub (state sub-pages deferred)
+/about/  /contact/
+/how-it-works/  /how-providers-are-selected/  /editorial-policy/
+/privacy/  /terms/  /disclaimer/   404
+```
+State/city/service-by-location pages are intentionally **not** generated yet (planned later, built individually with real local data — not templated).
+
+## How content is structured (not a template)
+Unique long-form content lives in data, rendered through shared layout chrome:
+- `src/data/services.json` — service metadata, process steps, internal-link map.
+- `src/data/service-content.json` — **unique** intro, sections, lists and FAQs per service.
+- `src/data/blog-content.json` — **unique** full content + FAQs per guide.
+- `src/data/site.json` — brand, phone, nav.
+- `src/data/states.json` — states for the locations hub.
+- `src/lib/linkify.js` — turns `[[slug|anchor]]` / `[[blog:slug|anchor]]` tokens into contextual internal links (Koray contextual bridges).
+
+### Koray framework mapping
+- **Central entity:** flooded basement cleanup (homepage) → repeated as `parentEntity` on service pages.
+- **Attributes:** 15 services, each a distinct sub-entity with its own attributes/process.
+- **Core section:** homepage + service hub + 15 services. **Outer section:** 10 guides.
+- **Contextual bridges:** inline `[[..]]` links connect each page to the services/guides it references.
+- **Semantic hierarchy:** services hub grouped by recovery stage; blog↔service cross-links follow the research link map.
+- **EEAT / sources:** editorial-policy page + source grounding; honest business model on about/how-it-works.
+- **Schema:** Organization + WebSite (sitewide), Service + FAQPage (services), Article + FAQPage (blogs), BreadcrumbList (inner pages), ItemList (hubs). No fake LocalBusiness.
+
+## Images
+No photo library or logo was present in the repo/workspace when this was built, so:
+- An **MH Restoration SVG logo** was created at `public/images/logo.svg` (dark) and `public/images/logo-light.svg` (footer), plus `public/favicon.svg`. These render immediately.
+- The design uses clean iconography rather than depending on photos, so nothing breaks if images are missing.
+- To add real photos: drop optimized WebP files into `public/images/` and they can be wired into service/blog heroes (with descriptive alt text). Do not present stock images as completed projects.
+
+## To do next
+- Add real WebP photography and (optionally) swap the SVG logo for the brand logo.
+- Build individual state (and later city) pages with genuine local data when ready.
+- Connect Google Search Console, submit the sitemap, and monitor.

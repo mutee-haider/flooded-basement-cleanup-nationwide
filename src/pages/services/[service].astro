@@ -1,36 +1,15 @@
 ---
 import ServiceLayout from "@layouts/ServiceLayout.astro";
 import services from "@data/services.json";
+import content from "@data/service-content.json";
 
 export function getStaticPaths() {
   return services.map((service) => ({
     params: { service: service.slug },
-    props: { service },
+    props: { service, content: content[service.slug] },
   }));
 }
 
-const { service } = Astro.props;
+const { service, content: pageContent } = Astro.props;
 ---
-
-<ServiceLayout service={service}>
-  <!--
-    Add service-specific long-form content here per service.
-    Example sections to fill in with Koray framework:
-    - Macro-context: how this service relates to flooded basement cleanup overall
-    - Attribute deep dive: process details, equipment, standards
-    - Source context: IICRC references, insurance notes, timelines
-    - FAQ
-  -->
-  <h3>When you need {service.title.toLowerCase()}</h3>
-  <p>
-    {service.title} is required whenever a basement experiences {service.attributes.slice(0, 2).join(" or ")}.
-    Common triggers include storm flooding, burst pipes, sewage backup, sump pump failure, and groundwater intrusion.
-    Early intervention within 24 hours prevents secondary damage like mold growth and structural deterioration.
-  </p>
-
-  <h3>Equipment and standards</h3>
-  <p>
-    Our {service.title.toLowerCase()} crews work to IICRC S500 water damage restoration standards using calibrated
-    equipment, documented moisture readings, and verified end-points before marking a job complete.
-  </p>
-</ServiceLayout>
+<ServiceLayout service={service} content={pageContent} />

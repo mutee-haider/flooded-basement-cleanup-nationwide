@@ -1,51 +1,77 @@
 ---
 import BaseLayout from "@layouts/BaseLayout.astro";
-import ServiceCard from "@components/ServiceCard.astro";
 import CTABand from "@components/CTABand.astro";
+import site from "@data/site.json";
 import services from "@data/services.json";
 
 const breadcrumbs = [
   { label: "Home", href: "/" },
   { label: "Services" },
 ];
+
+// Group services by stage of the flood-recovery journey (Koray contextual hierarchy)
+const groups = [
+  { name: "Emergency response & water removal", slugs: ["flood-water-removal", "basement-storm-flood-cleanup", "basement-sewage-backup-cleanup", "basement-flood-debris-removal"] },
+  { name: "Drying & assessment", slugs: ["basement-moisture-detection", "structural-drying-dehumidification"] },
+  { name: "Cleaning & material decisions", slugs: ["flood-cleanup-sanitization", "basement-water-damaged-material-removal", "basement-carpet-padding-restoration", "basement-flooring-subfloor-restoration", "basement-hvac-duct-flood-cleanup", "basement-flood-odor-removal"] },
+  { name: "Contents & rebuild", slugs: ["basement-contents-restoration", "basement-contents-pack-out-storage", "basement-flood-damage-reconstruction"] },
+];
+const byslug = Object.fromEntries(services.map((s) => [s.slug, s]));
+
+const itemListSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  itemListElement: services.map((s, i) => ({
+    "@type": "ListItem",
+    position: i + 1,
+    name: s.title,
+    url: `${site.url}/services/${s.slug}/`,
+  })),
+};
 ---
 
 <BaseLayout
-  title="Our Flooded Basement Cleanup Services"
-  description="Complete list of flooded basement cleanup and water damage restoration services available nationwide — water removal, drying, sanitization, mold, reconstruction, and more."
+  title={`Flooded Basement Cleanup Services | ${site.name}`}
+  description="All 15 flooded basement cleanup and water damage restoration services, grouped by stage of recovery — water removal, drying, cleaning, material decisions, contents and reconstruction."
   canonical="/services/"
+  schema={itemListSchema}
   breadcrumbs={breadcrumbs}
 >
   <header class="page-header">
     <div class="container">
       <h1>Flooded Basement Cleanup Services</h1>
-      <p class="lead">15 restoration services covering every stage of basement flood recovery — from the first pump-out to the final reconstruction.</p>
+      <p class="lead">Fifteen services cover every stage of basement flood recovery, from the first pump-out to the final rebuild. Each one is explained in depth on its own page.</p>
+      <div class="head-cta"><a href={site.phoneHref} class="btn btn-call btn-lg">📞 Call {site.phone}</a></div>
     </div>
   </header>
 
   <section class="section">
-    <div class="container prose">
-      <p>
-        <strong>Flooded basement cleanup</strong> is a multi-stage process. Each of the services below covers one attribute
-        of that process. Every service is available in all 50 US states with 24/7 emergency response.
-      </p>
+    <div class="container prose" style="max-width: 820px;">
+      <p><strong>Flooded basement cleanup</strong> is not one task but a sequence: get the water out, find and remove the moisture, decide what can be saved, and rebuild what can't. The services below are grouped the way the work actually unfolds, so you can start at whatever stage you're facing. Every service is available through a 24/7 line across the United States.</p>
     </div>
   </section>
 
-  <section class="section">
-    <div class="container">
-      <div class="grid grid-3">
-        {services.map((s) => (
-          <ServiceCard
-            slug={s.slug}
-            title={s.title}
-            shortDescription={s.shortDescription}
-            icon={s.icon}
-          />
-        ))}
+  {groups.map((group) => (
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">{group.name}</h2>
+        <div class="grid grid-3 related-grid">
+          {group.slugs.map((slug) => {
+            const s = byslug[slug];
+            return (
+              <a href={`/services/${s.slug}/`} class="card">
+                <div style="font-size: 2rem; margin-bottom: var(--space-2);" aria-hidden="true">{s.icon}</div>
+                <h3>{s.title}</h3>
+                <p>{s.shortDescription}</p>
+                <span class="card-link">Learn more →</span>
+              </a>
+            );
+          })}
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+  ))}
 
   <CTABand />
 </BaseLayout>
+<style>.head-cta{margin-top:var(--space-6);}</style>

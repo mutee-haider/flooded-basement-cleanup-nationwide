@@ -1,0 +1,46 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import CTABand from "@components/CTABand.astro";
+import site from "@data/site.json";
+
+const breadcrumbs = [{ label: "Home", href: "/" }, { label: "How It Works" }];
+---
+
+<BaseLayout
+  title={`How It Works | ${site.name}`}
+  description="How MH Restoration connects homeowners with flooded basement cleanup help: what happens when you call, how a provider is matched, and what the first response focuses on."
+  canonical="/how-it-works/"
+  breadcrumbs={breadcrumbs}
+>
+  <header class="page-header">
+    <div class="container">
+      <h1>How it works</h1>
+      <p class="lead">What happens between a flooded basement and a cleanup crew — explained honestly, start to finish.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container prose">
+      <h2>The short version</h2>
+      <p>{site.name} is an information and referral service. Call <a href={site.phoneHref} class="callphone">{site.phone}</a>, describe the flooding, and the request is routed to a restoration provider who handles flooded basements in your area. The guides on this site exist so you understand the work well enough to judge it.</p>
+
+      <h2>Step by step</h2>
+      <ol>
+        <li><strong>You call the 24/7 line.</strong> A flooded basement is time-sensitive, so the phone is the fastest route to help.</li>
+        <li><strong>The situation is assessed.</strong> The key details are the water source (storm, sump, sewer, pipe, groundwater), how deep it is, how long it's been there, and whether it's safe to be near — because those decide the urgency, the contamination level, and the response.</li>
+        <li><strong>A provider is matched.</strong> The request is connected to a restoration provider who performs flooded basement cleanup in your area.</li>
+        <li><strong>Emergency mitigation begins.</strong> The first priority is stabilizing the loss — extraction and drying — before any rebuild. This is the mitigation phase, separate from reconstruction.</li>
+        <li><strong>You stay informed.</strong> A good provider documents moisture readings, puts the scope in writing, and explains what's being removed and why. The <a href="/blog/how-to-choose-water-mitigation-company/">choosing a mitigation company</a> guide covers exactly what to expect.</li>
+      </ol>
+
+      <h2>What {site.name} is — and isn't</h2>
+      <p>{site.name} provides flood cleanup information and connects homeowners with providers. It does not perform the cleanup itself, own equipment, or operate local branch offices. Being clear about that matters, because it tells you where the work actually comes from and what questions to ask the provider who shows up. The criteria that matter when evaluating any provider are on <a href="/how-providers-are-selected/">how providers are selected</a>.</p>
+
+      <div class="callout">
+        <p style="margin:0;">No prices, deals or guarantees are promised through this site. Pricing and scope are set by the provider in a written estimate, and coverage is determined by your insurer — see <a href="/blog/flooded-basement-cleanup-cost/">what cleanup cost depends on</a> and <a href="/blog/flooded-basement-insurance-coverage/">insurance coverage</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <CTABand />
+</BaseLayout>

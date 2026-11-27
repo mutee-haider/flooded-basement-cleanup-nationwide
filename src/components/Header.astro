@@ -1,81 +1,48 @@
 ---
 import site from "@data/site.json";
 const path = Astro.url.pathname;
-const isActive = (href: string) => (href === "/" ? path === "/" : path.startsWith(href));
+const isActive = (href) => (href === "/" ? path === "/" : path.startsWith(href));
 ---
 
 <header class="site-header">
   <div class="container header-inner">
-    <a href="/" class="logo" aria-label={site.name}>
-      <strong>Flooded Basement</strong> <span>Cleanup</span>
+    <a href="/" class="logo" aria-label={`${site.name} — flooded basement cleanup`}>
+      <img src="/images/logo.svg" alt={`${site.name} logo`} width="150" height="40" />
     </a>
+
     <nav class="main-nav" aria-label="Primary">
       <ul>
         {site.nav.map((item) => (
-          <li>
-            <a href={item.href} class:list={[{ active: isActive(item.href) }]}>{item.label}</a>
-          </li>
+          <li><a href={item.href} class:list={[{ active: isActive(item.href) }]}>{item.label}</a></li>
         ))}
       </ul>
     </nav>
-    <a href="/contact/" class="btn btn-primary header-cta">Get Free Quote</a>
+
+    <a href={site.phoneHref} class="btn btn-call header-cta" aria-label={`Call ${site.phone} for 24/7 flooded basement cleanup`}>
+      <span class="call-icon" aria-hidden="true">📞</span> {site.phone}
+    </a>
+
     <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false" id="menuToggle">☰</button>
   </div>
 </header>
 
 <style>
-  .site-header {
-    background: #fff;
-    border-bottom: 1px solid var(--color-border);
-    position: sticky;
-    top: 0;
-    z-index: 50;
-  }
-  .header-inner {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: var(--space-4) var(--space-6);
-    gap: var(--space-4);
-  }
-  .logo { font-size: 1.15rem; color: var(--color-dark); text-decoration: none; }
-  .logo strong { font-weight: 800; }
-  .logo span { color: var(--color-primary); font-weight: 700; }
+  .site-header { background: #fff; border-bottom: 1px solid var(--color-border); position: sticky; top: 0; z-index: 50; }
+  .header-inner { display: flex; align-items: center; justify-content: space-between; padding: var(--space-3) var(--space-6); gap: var(--space-4); }
+  .logo { display: flex; align-items: center; }
+  .logo img { height: 40px; width: auto; }
   .main-nav ul { display: flex; gap: var(--space-6); }
-  .main-nav a {
-    color: var(--color-text);
-    font-weight: 500;
-    padding: var(--space-2) 0;
-    border-bottom: 2px solid transparent;
-  }
-  .main-nav a:hover, .main-nav a.active {
-    color: var(--color-primary);
-    border-bottom-color: var(--color-primary);
-    text-decoration: none;
-  }
-  .menu-toggle {
-    display: none;
-    background: none;
-    border: none;
-    font-size: 1.5rem;
-    cursor: pointer;
-    color: var(--color-dark);
-  }
-  @media (max-width: 860px) {
-    .main-nav {
-      display: none;
-      position: absolute;
-      top: 100%;
-      left: 0;
-      right: 0;
-      background: #fff;
-      border-bottom: 1px solid var(--color-border);
-      padding: var(--space-4) var(--space-6);
-    }
+  .main-nav a { color: var(--color-text); font-weight: 500; padding: var(--space-2) 0; border-bottom: 2px solid transparent; }
+  .main-nav a:hover, .main-nav a.active { color: var(--color-primary); border-bottom-color: var(--color-primary); text-decoration: none; }
+  .header-cta { white-space: nowrap; }
+  .call-icon { font-size: 0.95em; }
+  .menu-toggle { display: none; background: none; border: none; font-size: 1.5rem; cursor: pointer; color: var(--color-dark); }
+  @media (max-width: 900px) {
+    .main-nav { display: none; position: absolute; top: 100%; left: 0; right: 0; background: #fff; border-bottom: 1px solid var(--color-border); padding: var(--space-4) var(--space-6); }
     .main-nav.open { display: block; }
     .main-nav ul { flex-direction: column; gap: var(--space-3); }
-    .menu-toggle { display: block; }
-    .header-cta { display: none; }
+    .menu-toggle { display: block; order: 3; }
+    .header-cta { font-size: 0.9rem; padding: 10px 14px; }
   }
 </style>
 

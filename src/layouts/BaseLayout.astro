@@ -16,39 +16,35 @@ export interface Props {
   breadcrumbs?: { label: string; href?: string }[];
 }
 
-const {
-  title,
-  description,
-  canonical,
-  ogImage,
-  type,
-  schema,
-  noindex,
-  breadcrumbs,
-} = Astro.props;
+const { title, description, canonical, ogImage, type, schema, noindex, breadcrumbs } = Astro.props;
 
-// Build Organization + WebSite schema always
 const orgSchema = {
   "@context": "https://schema.org",
   "@type": "Organization",
+  "@id": `${site.url}/#organization`,
   name: site.legalName,
   url: site.url,
-  logo: `${site.url}/images/logo.png`,
+  logo: `${site.url}/images/logo.svg`,
   description: site.description,
-  areaServed: {
-    "@type": "Country",
-    name: site.serviceAreaName,
+  areaServed: { "@type": "Country", name: site.serviceAreaName },
+  contactPoint: {
+    "@type": "ContactPoint",
+    telephone: site.phone,
+    contactType: "customer service",
+    areaServed: "US",
+    availableLanguage: "en",
   },
 };
 
 const websiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
+  "@id": `${site.url}/#website`,
   name: site.name,
   url: site.url,
+  publisher: { "@id": `${site.url}/#organization` },
 };
 
-// Breadcrumb schema
 let breadcrumbSchema = null;
 if (breadcrumbs && breadcrumbs.length > 0) {
   breadcrumbSchema = {
@@ -58,35 +54,24 @@ if (breadcrumbs && breadcrumbs.length > 0) {
       "@type": "ListItem",
       position: i + 1,
       name: b.label,
-      item: b.href ? new URL(b.href, site.url).href : undefined,
+      ...(b.href ? { item: new URL(b.href, site.url).href } : {}),
     })),
   };
 }
 
 const schemas = [orgSchema, websiteSchema];
 if (breadcrumbSchema) schemas.push(breadcrumbSchema);
-if (schema) {
-  if (Array.isArray(schema)) schemas.push(...schema);
-  else schemas.push(schema);
-}
+if (schema) Array.isArray(schema) ? schemas.push(...schema) : schemas.push(schema);
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="en-US">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="generator" content={Astro.generator} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <SEO
-      title={title}
-      description={description}
-      canonical={canonical}
-      ogImage={ogImage}
-      type={type}
-      schema={schemas}
-      noindex={noindex}
-    />
+    <SEO title={title} description={description} canonical={canonical} ogImage={ogImage} type={type} schema={schemas} noindex={noindex} />
   </head>
   <body>
     <Header />
@@ -102,10 +87,33 @@ if (schema) {
       </nav>
     )}
 
-    <main id="main">
-      <slot />
-    </main>
+    <main id="main"><slot /></main>
 
     <Footer />
+
+    <a href={site.phoneHref} class="mobile-callbar" aria-label={`Call ${site.phone}`}>
+      📞 Call {site.phone} — 24/7
+    </a>
   </body>
 </html>
+
+<style>
+  .mobile-callbar {
+    display: none;
+    position: fixed;
+    bottom: 0; left: 0; right: 0;
+    background: var(--color-accent);
+    color: #fff;
+    text-align: center;
+    padding: 14px;
+    font-weight: 700;
+    z-index: 60;
+    text-decoration: none;
+    box-shadow: 0 -2px 12px rgba(0,0,0,.2);
+  }
+  .mobile-callbar:hover { color: #fff; text-decoration: none; }
+  @media (max-width: 760px) {
+    .mobile-callbar { display: block; }
+    main { padding-bottom: 56px; }
+  }
+</style>

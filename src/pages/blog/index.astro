@@ -1,51 +1,46 @@
 ---
 import BaseLayout from "@layouts/BaseLayout.astro";
 import CTABand from "@components/CTABand.astro";
+import site from "@data/site.json";
+import blog from "@data/blog-content.json";
 
-// When you add .md/.mdx posts to src/content/blog/, this will auto-list them.
-const posts = await Astro.glob("../../content/blog/*.{md,mdx}").catch(() => []);
-const sortedPosts = posts
-  .map((p: any) => p)
-  .sort((a: any, b: any) => new Date(b.frontmatter.pubDate).getTime() - new Date(a.frontmatter.pubDate).getTime());
+const posts = Object.entries(blog)
+  .map(([slug, p]) => ({ slug, ...p }))
+  .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
 
-const breadcrumbs = [
-  { label: "Home", href: "/" },
-  { label: "Resources" },
-];
+const breadcrumbs = [{ label: "Home", href: "/" }, { label: "Resources" }];
 ---
 
 <BaseLayout
-  title="Water Damage Resources & Guides"
-  description="Guides, how-tos, and resources on flooded basement cleanup, water damage restoration, mold prevention, and insurance claims."
+  title={`Flooded Basement Cleanup Guides & Resources | ${site.name}`}
+  description="Plain-English guides to basement flooding: what to do first, cleanup cost factors, insurance, DIY vs professional, hidden water under flooring, and choosing a mitigation company."
   canonical="/blog/"
   breadcrumbs={breadcrumbs}
 >
   <header class="page-header">
     <div class="container">
-      <h1>Resources &amp; Guides</h1>
-      <p class="lead">Practical guides on basement flooding, water damage, mold, and the restoration process.</p>
+      <h1>Flooded Basement Cleanup Guides</h1>
+      <p class="lead">Straight answers to the questions homeowners actually ask after a basement floods — safety, cost, insurance, salvage and hiring — written for real situations, not sales copy.</p>
     </div>
   </header>
 
   <section class="section">
     <div class="container">
-      {sortedPosts.length === 0 ? (
-        <div class="prose" style="text-align: center;">
-          <p>Articles coming soon. Check back for guides on flood response, mold prevention, insurance claims, and more.</p>
-        </div>
-      ) : (
-        <div class="grid grid-2">
-          {sortedPosts.map((post: any) => (
-            <a href={post.url} class="card">
-              <h3>{post.frontmatter.title}</h3>
-              <p>{post.frontmatter.description}</p>
-              <span class="card-link">Read more →</span>
-            </a>
-          ))}
-        </div>
-      )}
+      <div class="grid grid-3 related-grid">
+        {posts.map((post) => (
+          <a href={`/blog/${post.slug}/`} class="card">
+            <span class="eyebrow">{post.category}</span>
+            <h3>{post.title}</h3>
+            <p>{post.metaDescription}</p>
+            <span class="card-link">Read guide →</span>
+          </a>
+        ))}
+      </div>
     </div>
   </section>
 
   <CTABand />
 </BaseLayout>
+<style>
+  .eyebrow { display:block; text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.72rem; font-weight: 700; color: var(--color-primary); margin-bottom: var(--space-2); }
+</style>

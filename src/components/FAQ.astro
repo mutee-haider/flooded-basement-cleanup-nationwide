@@ -1,0 +1,23 @@
+---
+// Renders a visible FAQ list. Pair with faqSchema() in the layout for FAQPage JSON-LD.
+export interface Props {
+  items: { q: string; a: string }[];
+  title?: string;
+}
+const { items, title = "Frequently asked questions" } = Astro.props;
+---
+{items && items.length > 0 && (
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">{title}</h2>
+      <div class="faq">
+        {items.map((item) => (
+          <details>
+            <summary>{item.q}</summary>
+            <p>{item.a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+)}

@@ -1,0 +1,59 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import CTABand from "@components/CTABand.astro";
+import site from "@data/site.json";
+import states from "@data/states.json";
+
+const breadcrumbs = [{ label: "Home", href: "/" }, { label: "Service Areas" }];
+const regions = [...new Set(states.map((s) => s.region))];
+---
+
+<BaseLayout
+  title={`Service Areas — Flooded Basement Cleanup Across the U.S. | ${site.name}`}
+  description="Flooded basement cleanup help is available nationwide through a 24/7 line. See the states served and how coverage works. Call (800) 231-6861."
+  canonical="/locations/"
+  breadcrumbs={breadcrumbs}
+>
+  <header class="page-header">
+    <div class="container">
+      <h1>Service areas across the United States</h1>
+      <p class="lead">Flooded basement cleanup help is available nationwide through a single 24/7 line, which routes your request to a restoration provider in your area.</p>
+      <div class="head-cta"><a href={site.phoneHref} class="btn btn-call btn-lg">📞 Call {site.phone}</a></div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container prose" style="max-width: 820px;">
+      <h2>How nationwide coverage works</h2>
+      <p>Basement flooding happens everywhere, but the response is always local — a crew has to reach your basement. {site.name} works as a referral line: you call <a href={site.phoneHref} class="callphone">{site.phone}</a>, describe the situation, and the request is connected to a flood cleanup provider who serves your area. That's how one line can help across the country without claiming a branch office in every town.</p>
+      <p>Detailed, state-by-state pages are being added over time. For now, the fastest path to help anywhere in the U.S. is the phone line, and the <a href="/services/">service guides</a> explain the work no matter where you are.</p>
+    </div>
+  </section>
+
+  {regions.map((region) => (
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">{region}</h2>
+        <div class="state-chips">
+          {states.filter((s) => s.region === region).map((s) => (
+            <span class="chip">{s.name}</span>
+          ))}
+        </div>
+      </div>
+    </section>
+  ))}
+
+  <section class="section">
+    <div class="container prose" style="max-width: 820px;">
+      <h2>Local flood risk shapes the work</h2>
+      <p>Why the water came in varies by region — coastal storm surge and hurricanes along the Gulf and Southeast, snowmelt and river flooding across the Midwest and Northeast, flash flooding in the arid West, and a saturated water table almost anywhere after prolonged rain. The cleanup sequence is the same, but the cause changes the contamination level and the insurance question, which is why <a href="/services/basement-storm-flood-cleanup/">storm flood cleanup</a> and the <a href="/blog/flooded-basement-insurance-coverage/">insurance guide</a> matter wherever you are.</p>
+    </div>
+  </section>
+
+  <CTABand />
+</BaseLayout>
+<style>
+  .head-cta { margin-top: var(--space-6); }
+  .state-chips { display: flex; flex-wrap: wrap; gap: var(--space-2); justify-content: center; max-width: 900px; margin: 0 auto; }
+  .chip { background: #fff; border: 1px solid var(--color-border); border-radius: 999px; padding: 8px 16px; font-weight: 500; color: var(--color-text); font-size: 0.95rem; }
+</style>

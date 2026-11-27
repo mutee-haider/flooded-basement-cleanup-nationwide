@@ -1,48 +1,57 @@
 ---
 import BaseLayout from "@layouts/BaseLayout.astro";
-import ContactForm from "@components/ContactForm.astro";
 import site from "@data/site.json";
 
-const breadcrumbs = [
-  { label: "Home", href: "/" },
-  { label: "Contact" },
-];
+const breadcrumbs = [{ label: "Home", href: "/" }, { label: "Contact" }];
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  name: `Contact ${site.name}`,
+  url: `${site.url}/contact/`,
+};
 ---
 
 <BaseLayout
-  title="Contact — 24/7 Emergency Response"
-  description={`Contact ${site.legalName} for 24/7 emergency flooded basement cleanup. Request a free quote — we respond within hours in every US state.`}
+  title={`Contact — 24/7 Flooded Basement Cleanup Line | ${site.name}`}
+  description="Reach a flooded basement cleanup specialist on a 24/7 line. Call (800) 231-6861 for emergency water extraction, drying, sanitization and reconstruction help across the US."
   canonical="/contact/"
+  schema={schema}
   breadcrumbs={breadcrumbs}
 >
   <header class="page-header">
     <div class="container">
-      <h1>Request Emergency Service</h1>
-      <p class="lead">24/7 response across all 50 US states. Tell us what's happening — we'll dispatch the nearest crew.</p>
+      <h1>Reach a flood cleanup specialist</h1>
+      <p class="lead">A flooded basement gets worse by the hour. The fastest way to get help is the phone — the line is open 24/7, anywhere in the United States.</p>
+      <div class="contact-call">
+        <a href={site.phoneHref} class="btn btn-call btn-lg">📞 Call {site.phone}</a>
+        <p>24/7 emergency line</p>
+      </div>
     </div>
   </header>
 
   <section class="section">
-    <div class="container">
-      <ContactForm />
-    </div>
-  </section>
-
-  <section class="section section-alt">
     <div class="container prose">
-      <h2>What happens after you submit</h2>
+      <h2>Before you call, if it's safe to</h2>
+      <p>A few quick things make the call faster and the help more accurate — but only do them if it's safe:</p>
+      <ul>
+        <li>Make sure no one is standing in water that may be in contact with electricity.</li>
+        <li>If you can safely reach a plumbing shut-off, stop the source.</li>
+        <li>Note the water source if you know it (storm, sump, sewer, pipe) and roughly how deep.</li>
+        <li>Photograph the damage for your insurance claim before cleanup begins.</li>
+      </ul>
+
+      <h2>What happens when you call</h2>
       <ol>
-        <li>Your request routes immediately to the nearest available crew in your state.</li>
-        <li>A restoration coordinator contacts you to confirm the situation and dispatch an on-site assessment.</li>
-        <li>Emergency mitigation (water extraction, containment) begins on arrival.</li>
-        <li>You receive a documented scope of work and insurance-ready reporting.</li>
+        <li>You describe the situation — the water source, how deep, how long, and whether it's safe.</li>
+        <li>The call is routed to a flood cleanup provider who handles that work in your area.</li>
+        <li>Emergency mitigation — extraction and drying — is what the first response focuses on.</li>
       </ol>
 
-      <h2>Emergency situations</h2>
-      <p>
-        If your basement is actively flooding right now, shut off power to affected areas if safe to do so,
-        keep people and pets out of standing water, and submit this form — we respond to emergencies within hours.
-      </p>
+      <p>Not sure whether you need a professional at all? The <a href="/blog/diy-vs-professional-basement-cleanup/">DIY vs professional cleanup</a> guide draws a clear line, and <a href="/blog/what-to-do-when-basement-floods/">what to do when your basement floods</a> covers the first hour.</p>
     </div>
   </section>
 </BaseLayout>
+<style>
+  .contact-call { margin-top: var(--space-6); }
+  .contact-call p { color: var(--color-text-muted); font-size: 0.9rem; margin-top: var(--space-2); }
+</style>
