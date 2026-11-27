@@ -1,0 +1,17 @@
+{
+  "flood-water-removal": { "image": "/images/basement-standing-water-extraction-needed.webp", "alt": "Standing water across a flooded basement floor waiting to be extracted" },
+  "flood-cleanup-sanitization": { "image": "/images/contaminated-water-restoration-equipment.webp", "alt": "Restoration equipment set up to clean and sanitize a contaminated basement" },
+  "structural-drying-dehumidification": { "image": "/images/structural-drying-dehumidifier.webp", "alt": "Commercial dehumidifier running during basement structural drying" },
+  "basement-moisture-detection": { "image": "/images/basement-thermal-moisture-detection.webp", "alt": "Thermal imaging used to find hidden moisture in a basement wall" },
+  "basement-sewage-backup-cleanup": { "image": "/images/professional-basement-sewage-cleanup.webp", "alt": "Professional cleanup of a sewage-contaminated basement" },
+  "basement-storm-flood-cleanup": { "image": "/images/basement-foundation-water-intrusion.webp", "alt": "Storm water intruding through a basement foundation wall" },
+  "basement-flood-debris-removal": { "image": "/images/flood-damaged-basement-carpet.webp", "alt": "Flood-damaged basement carpet and debris ready for removal" },
+  "basement-water-damaged-material-removal": { "image": "/images/damaged-basement-drywall-and-studs.webp", "alt": "Water-damaged basement drywall removed down to the studs after a flood cut" },
+  "basement-carpet-padding-restoration": { "image": "/images/flood-damaged-carpet-drying.webp", "alt": "Flood-damaged basement carpet being extracted and dried" },
+  "basement-flooring-subfloor-restoration": { "image": "/images/water-damaged-basement-flooring.webp", "alt": "Water-damaged basement flooring over a wet subfloor" },
+  "basement-contents-restoration": { "image": "/images/moisture-damaged-basement-contents.webp", "alt": "Moisture-damaged belongings in a flooded basement being assessed for restoration" },
+  "basement-contents-pack-out-storage": { "image": "/images/restoration-containment-floor-protection.webp", "alt": "Containment and floor protection set up to pack out basement contents" },
+  "basement-hvac-duct-flood-cleanup": { "image": "/images/basement-drying-equipment-setup.webp", "alt": "Drying and cleanup equipment set up near flood-affected basement HVAC" },
+  "basement-flood-damage-reconstruction": { "image": "/images/water-damaged-basement-baseboards.webp", "alt": "Water-damaged basement baseboards awaiting reconstruction after mitigation" },
+  "basement-flood-odor-removal": { "image": "/images/damp-basement-corner-mold.webp", "alt": "Damp basement corner with mold, a common source of flood odor" }
+}

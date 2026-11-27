@@ -6,12 +6,14 @@ import { linkify } from "@lib/linkify.js";
 import site from "@data/site.json";
 import services from "@data/services.json";
 import blog from "@data/blog-content.json";
+import serviceImages from "@data/service-images.json";
 
 export interface Props {
   service: any;
   content: any;
 }
 const { service, content } = Astro.props;
+const hero = serviceImages[service.slug];
 const byslug = Object.fromEntries(services.map((s) => [s.slug, s]));
 const related = (service.relatedServices || services.filter((s) => s.slug !== service.slug).slice(0, 3).map((s) => s.slug))
   .map((slug) => byslug[slug]).filter(Boolean);
@@ -66,6 +68,11 @@ const breadcrumbs = [
 
   <section class="section">
     <div class="container prose">
+      {hero && (
+        <figure class="hero-figure">
+          <img src={hero.image} alt={hero.alt} width="1000" height="563" loading="eager" fetchpriority="high" />
+        </figure>
+      )}
       <p class="intro" set:html={linkify(content.intro)}></p>
 
       {service.processSteps && service.processSteps.length > 0 && (

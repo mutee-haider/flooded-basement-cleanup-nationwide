@@ -75,6 +75,14 @@ strong { color: var(--color-dark); }
 /* Inline call link emphasis */
 .callphone { font-weight: 700; color: var(--color-accent); white-space: nowrap; }
 
+/* Hero / content images */
+.hero-figure { max-width: 1000px; margin: 0 auto var(--space-4); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow); }
+.hero-figure img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+.content-figure { margin: var(--space-6) 0; border-radius: var(--radius-lg); overflow: hidden; }
+.content-figure img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block; }
+.content-figure figcaption { font-size: 0.85rem; color: var(--color-text-muted); padding: var(--space-2) 0; text-align: center; }
+.card-media { aspect-ratio: 3 / 2; width: 100%; object-fit: cover; border-radius: var(--radius); margin-bottom: var(--space-3); display: block; }
+
 /* ===== Cards ===== */
 .card {
   background: #fff;

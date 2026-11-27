@@ -6,9 +6,11 @@ import { linkify } from "@lib/linkify.js";
 import site from "@data/site.json";
 import services from "@data/services.json";
 import blog from "@data/blog-content.json";
+import blogImages from "@data/blog-images.json";
 
 export interface Props { slug: string; post: any; }
 const { slug, post } = Astro.props;
+const hero = blogImages[slug];
 const byslug = Object.fromEntries(services.map((s) => [s.slug, s]));
 const relServices = (post.relatedServices || []).map((s) => byslug[s]).filter(Boolean);
 const relBlogs = (post.relatedBlogs || []).map((b) => ({ slug: b, ...blog[b] })).filter((b) => b.title);
@@ -57,6 +59,11 @@ const prettyDate = new Date(post.date).toLocaleDateString("en-US", { year: "nume
 
   <article class="section">
     <div class="container prose">
+      {hero && (
+        <figure class="hero-figure">
+          <img src={hero.image} alt={hero.alt} width="1000" height="563" loading="eager" fetchpriority="high" />
+        </figure>
+      )}
       <p class="intro" set:html={linkify(post.intro)}></p>
 
       {post.sections.map((sec) => (
