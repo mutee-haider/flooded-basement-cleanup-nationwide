@@ -14,7 +14,7 @@ const guides = ["what-to-do-when-basement-floods", "flooded-basement-cleanup-cos
 const faqs = [
   { q: "What is flooded basement cleanup?", a: "Flooded basement cleanup is the process of making a water-damaged basement safe, removing the standing water, assessing what is damaged, cleaning and drying the structure, and verifying with moisture readings that it is actually dry. Depending on the water source and how much soaked in, it can also include removing unsalvageable materials and rebuilding." },
   { q: "What should I do first when my basement floods?", a: "Protect people first. Stay out of standing water if it may be in contact with electricity, and do not touch electrical equipment while standing in or near water. If you can safely reach a plumbing shut-off, stop the source. Photograph the damage before cleanup, and do not run a furnace or HVAC that got wet. Then call a 24/7 line for extraction and drying." },
-  { q: "Who should I call for a flooded basement?", a: "A water damage restoration crew handles extraction, drying and cleanup. An electrician handles energized water or panel issues, and a plumber handles a plumbing source. For the cleanup itself, from water removal through drying and reconstruction, call (877) 927-8127 to reach a specialist 24/7." },
+  { q: "Who should I call for a flooded basement?", a: `A flood cleanup (water mitigation) crew handles extraction, drying and cleanup. An electrician handles energized water or panel issues, and a plumber handles a plumbing source. For the cleanup itself, from basement water removal through drying and reconstruction, call ${site.phone} to reach a specialist 24/7.` },
   { q: "How fast does a flooded basement need to be cleaned up?", a: "Quickly. The EPA points to a 24 to 48 hour window for drying flood-affected areas to limit mold growth, and water keeps soaking deeper into materials the longer it sits. Prompt extraction followed by verified drying is what limits secondary damage." },
   { q: "Does removing the water mean the basement is dry?", a: "No. Extraction removes liquid water, but moisture stays inside drywall, insulation, framing and the concrete slab. That hidden moisture is what causes mold and odor later, which is why extraction is followed by moisture detection and structural drying verified with readings." },
   { q: "Is water from a flooded basement contaminated?", a: "It depends on the source. A clean supply line is Category 1, but storm water, groundwater and sewer backups are Category 2 or 3, meaning contaminated, even when the water looks clear. The category decides what can be cleaned and saved versus what has to be removed." },
@@ -29,7 +29,7 @@ const faqSchema = {
 const webpageSchema = {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  name: "Flooded Basement Cleanup & Water Damage Restoration",
+  name: "Flooded Basement Cleanup & Emergency Water Removal",
   url: `${site.url}/`,
   description: site.description,
   about: { "@id": `${site.url}/#organization` },
@@ -37,8 +37,8 @@ const webpageSchema = {
 ---
 
 <BaseLayout
-  title={`Flooded Basement Cleanup & Water Damage Restoration | ${site.name}`}
-  description="Flooded basement cleanup and water damage restoration help across the United States. 24/7 emergency water extraction, structural drying, sanitization and reconstruction. Call (877) 927-8127."
+  title={`Flooded Basement Cleanup & Emergency Water Removal | ${site.name}`}
+  description={`Flooded basement cleanup, emergency basement water removal and structural drying after storms, leaks, sump failures or sewage backups. Safety steps, costs and who to call. Call ${site.phone}.`}
   canonical="/"
   schema={[webpageSchema, faqSchema]}
 >
@@ -51,7 +51,7 @@ const webpageSchema = {
       <span><span class="tb-ico">✓</span>Water category assessment</span>
       <span><span class="tb-ico">✓</span>IICRC S500-aligned process</span>
       <span><span class="tb-ico">✓</span>Documented, verified drying</span>
-      <span><span class="tb-ico">✓</span>Nationwide service referral</span>
+      <span><span class="tb-ico">✓</span>Nationwide service coverage</span>
     </div>
   </div>
 
@@ -63,6 +63,7 @@ const webpageSchema = {
         <ol>
           <li><a href="#what-is">What flooded basement cleanup is</a></li>
           <li><a href="#first-steps">What to do in the first hour</a></li>
+          <li><a href="#who-to-call">Who to call</a></li>
           <li><a href="#causes">What caused the flooding</a></li>
           <li><a href="#danger">Is the water dangerous</a></li>
           <li><a href="#services">Cleanup services</a></li>
@@ -85,7 +86,7 @@ const webpageSchema = {
       <span class="eyebrow">Flooded basement cleanup</span>
       <h2>What flooded basement cleanup actually involves</h2>
       <p class="intro"><strong>Flooded basement cleanup</strong> is the work of making a water-damaged basement safe again: removing the standing water, finding where it traveled, drying the structure, cleaning what can be saved, and rebuilding what cannot. It is a sequence, not a single task, and the order is what protects your home. Skip the hidden moisture or rush the drying, and a one-week problem becomes a mold and odor problem months later.</p>
-      <p>Most homeowners meet this topic under a lot of other names: basement flood cleanup, basement water removal, water extraction, basement water damage restoration. They describe stages of the same job. This page walks through each stage in plain language so you can make good decisions fast, and connects you with flood cleanup help anywhere in the United States.</p>
+      <p>Most homeowners meet this topic under a lot of other names: basement flood cleanup, basement water removal, emergency basement water extraction, basement flooding cleanup. They describe stages of the same job. This page walks through each stage in plain language so you can make good decisions fast, and connects you with flood cleanup help anywhere in the United States.</p>
       <figure class="content-figure">
         <img src="/images/flooded-basement-conditions.webp" alt="Standing water and damage in a flooded residential basement before cleanup" width="900" height="600" loading="lazy" />
       </figure>
@@ -110,6 +111,27 @@ const webpageSchema = {
         <p style="margin:0;"><strong>If fuel oil is floating on the water, or the water is deep, stop.</strong> Deep flooding should be pumped down gradually to avoid foundation damage, and fuel oil on the water is a combined contamination and fire hazard. Call <a href={site.phoneHref} class="callphone">{site.phone}</a> for help rather than entering.</p>
       </div>
       <p>The full walkthrough is in <a href="/blog/what-to-do-when-basement-floods/">what to do when your basement floods</a>, and the safety detail is in <a href="/blog/is-basement-floodwater-dangerous/">is basement floodwater dangerous</a>.</p>
+    </div>
+  </section>
+
+  <!-- Who to call -->
+  <section class="section" id="who-to-call">
+    <div class="container section-body wide">
+      <span class="eyebrow">Who to call</span>
+      <h2>Who should you call for a flooded basement?</h2>
+      <p>The right professional depends on the water source and whether electrical, structural or contamination hazards are present. Often more than one is involved, but this is the quickest way to match the situation to the right call.</p>
+      <table>
+        <thead><tr><th>Situation</th><th>Who to contact first</th></tr></thead>
+        <tbody>
+          <tr><td>Water near an electrical panel, outlets or appliances</td><td>Electric utility or a licensed electrician, before anyone enters</td></tr>
+          <tr><td>Burst pipe or plumbing leak</td><td>A licensed plumber to stop the source, then flood cleanup</td></tr>
+          <tr><td>Sewer or drain backup</td><td>Plumber or wastewater utility, plus a <a href="/services/basement-sewage-backup-cleanup/">sewage backup cleanup</a> crew</td></tr>
+          <tr><td>Deep or contaminated standing water</td><td>A qualified water mitigation crew, call <a href={site.phoneHref} class="callphone">{site.phone}</a></td></tr>
+          <tr><td>Suspected structural movement or foundation cracks</td><td>A building official or structural professional</td></tr>
+          <tr><td>Damage you will claim on insurance</td><td>Your insurance company or agent, after photographing the damage</td></tr>
+        </tbody>
+      </table>
+      <p>For the cleanup itself, from <a href="/services/flood-water-removal/">basement water removal</a> through <a href="/services/structural-drying-dehumidification/">drying</a> and rebuild, the 24/7 line is <a href={site.phoneHref} class="callphone">{site.phone}</a>. Still deciding whether to handle it yourself? Read <a href="/blog/diy-vs-professional-basement-cleanup/">DIY vs professional basement cleanup</a>.</p>
     </div>
   </section>
 
@@ -210,7 +232,7 @@ const webpageSchema = {
           <tr><td>Belongings</td><td>Judged item by item by material, exposure and contamination.</td></tr>
         </tbody>
       </table>
-      <p>The full breakdown is in <a href="/blog/what-to-remove-after-basement-flood/">what to remove after a basement flood</a>, and material removal is handled on the <a href="/services/basement-water-damaged-material-removal/">material removal</a> page.</p>
+      <p>Duration, construction and accessibility matter too: even clean water, left long enough, saturates a porous material past saving. The full breakdown is in <a href="/blog/what-to-remove-after-basement-flood/">what to remove after a basement flood</a>, and each decision has its own page: <a href="/services/basement-water-damaged-material-removal/">material removal</a>, <a href="/services/basement-carpet-padding-restoration/">carpet and padding</a>, <a href="/services/basement-flooring-subfloor-restoration/">flooring and subfloor</a>, and <a href="/services/basement-contents-restoration/">contents restoration</a>.</p>
     </div>
   </section>
 
@@ -224,6 +246,8 @@ const webpageSchema = {
       <figure class="content-figure">
         <img src="/images/basement-thermal-moisture-detection.webp" alt="Thermal imaging and a moisture meter checking a basement wall for hidden water" width="900" height="600" loading="lazy" />
       </figure>
+      <h3>What proves the drying is finished</h3>
+      <p>Ask for the documentation. A proper job produces dated moisture readings for the affected materials, the drying goal those readings are compared against, and a record of the equipment used. That is what shows the basement is actually dry, rather than just looking dry, and it is what protects you if a charge is later questioned.</p>
       <p>This is why <a href="/services/basement-moisture-detection/">moisture detection</a> and <a href="/services/structural-drying-dehumidification/">structural drying</a> go together, and why water hiding under floors gets its own guide: <a href="/blog/water-under-basement-flooring/">water under basement flooring</a>.</p>
     </div>
   </section>
@@ -246,7 +270,7 @@ const webpageSchema = {
           <tr><td>Reconstruction</td><td>Rebuilding is usually priced separately from the emergency mitigation.</td></tr>
         </tbody>
       </table>
-      <p>The full guide, including what an itemized estimate should include, is in <a href="/blog/flooded-basement-cleanup-cost/">what flooded basement cleanup cost depends on</a>.</p>
+      <p>As a reference point, published third-party research (Angi, 2026) reports a common national range of about $2,000 to $7,000 for flooded basement cleanup, with an average near $4,000. That is an outside benchmark for context, not a quote or a price offered here, and an individual job can land well outside it. The full guide, including what an itemized estimate should include, is in <a href="/blog/flooded-basement-cleanup-cost/">what flooded basement cleanup cost depends on</a>.</p>
     </div>
   </section>
 
@@ -289,9 +313,9 @@ const webpageSchema = {
   <section class="section section-alt" id="choose">
     <div class="container section-body">
       <span class="eyebrow">Getting help</span>
-      <h2>How {site.name} connects you with help across the U.S.</h2>
-      <p>{site.name} is a flooded basement cleanup resource and restoration-provider referral service for the United States. Basement flooding happens everywhere, but the response is always local, so a call to <a href={site.phoneHref} class="callphone">{site.phone}</a> is routed to a provider who serves your area. The guides here exist so you can judge that provider and ask the right questions.</p>
-      <p>Before you hire anyone, these are the markers of a provider worth trusting:</p>
+      <h2>How to get flooded basement cleanup help fast</h2>
+      <p>Basement flooding is time-sensitive and the response is always local, so the quickest route to help is the phone. A call to <a href={site.phoneHref} class="callphone">{site.phone}</a> reaches a flood cleanup specialist 24/7, anywhere in the United States. The guides on this site exist so you can judge any company and ask the right questions before you commit.</p>
+      <p>Before you hire anyone, these are the markers of a company worth trusting:</p>
       <ul class="checklist">
         <li>They take moisture readings and give you a drying log.</li>
         <li>They put the scope of work in writing before anything is removed.</li>
@@ -299,7 +323,7 @@ const webpageSchema = {
         <li>They can explain what is being removed and why.</li>
         <li>They are transparent about how equipment charges and change orders work.</li>
       </ul>
-      <p>More on this in <a href="/how-it-works/">how it works</a>, <a href="/how-providers-are-selected/">how providers are selected</a>, and <a href="/blog/how-to-choose-water-mitigation-company/">how to choose a water mitigation company</a>. See where help is available on the <a href="/locations/">service areas</a> page.</p>
+      <p>More on this in <a href="/how-it-works/">how it works</a> and <a href="/blog/how-to-choose-water-mitigation-company/">how to choose a water mitigation company</a>. See where help is available on the <a href="/locations/">service areas</a> page.</p>
     </div>
   </section>
 
@@ -332,7 +356,14 @@ const webpageSchema = {
   <section class="section section-alt">
     <div class="container section-body">
       <h2>How this information is sourced</h2>
-      <p>The safety and technical guidance on this site is grounded in recognized public and industry sources, not opinion: the <strong>EPA</strong> for flood cleanup and the 24 to 48 hour drying window, the <strong>CDC</strong> for electrical and contamination safety, <strong>FEMA and the NFIP</strong> for flood insurance and basement coverage limits, and the <strong>IICRC S500</strong> standard for professional water damage restoration. How content is researched and reviewed is described on the <a href="/editorial-policy/">editorial and sources</a> page, and the business model is explained on <a href="/about/">about</a>.</p>
+      <p>The safety and technical guidance on this site is grounded in recognized public and industry sources, not opinion. Where a claim is safety-critical or technical, it traces back to the authorities below.</p>
+      <ul>
+        <li><strong>EPA</strong>, flood cleanup, indoor air quality and the 24 to 48 hour drying window: <a href="https://www.epa.gov/emergencies-iaq/flooded-home" target="_blank" rel="noopener nofollow">Flooded Home guidance</a>.</li>
+        <li><strong>CDC</strong>, electrical and contamination safety after flooding: <a href="https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html" target="_blank" rel="noopener nofollow">re-entering a flooded home</a>.</li>
+        <li><strong>FEMA / NFIP</strong>, flood insurance and basement coverage limits: <a href="https://www.floodsmart.gov/" target="_blank" rel="noopener nofollow">FloodSmart</a>.</li>
+        <li><strong>IICRC S500</strong>, the recognized standard for professional water damage restoration: water categories, structural drying and drying verification.</li>
+      </ul>
+      <p>How content is researched and reviewed is described on the <a href="/editorial-policy/">editorial and sources</a> page, and the business model is explained on the <a href="/about/">about</a> page.</p>
     </div>
   </section>
 

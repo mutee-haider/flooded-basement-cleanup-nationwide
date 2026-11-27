@@ -135,9 +135,11 @@ strong { color: var(--color-dark); }
 .guide-card { display: block; }
 .guide-card .eyebrow { margin-bottom: var(--space-2); }
 
-/* Section intro constrained */
-.section-body { max-width: 860px; margin: 0 auto; }
-.section-body.wide { max-width: 1000px; }
+/* Section content width — fill the column, avoid a narrow centered look */
+.section-body { max-width: 1040px; margin: 0 auto; }
+.section-body.wide { max-width: 1180px; }
+.section-body > p, .section-body > ul, .section-body > ol { max-width: 920px; }
+.section-body > .intro { max-width: 980px; }
 
 /* Hero / content images */
 .hero-figure { max-width: 1000px; margin: 0 auto var(--space-4); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow); }
@@ -185,7 +187,7 @@ strong { color: var(--color-dark); }
 .page-header .lead { color: var(--color-text-muted); max-width: 720px; margin: 0 auto; }
 
 /* ===== Prose / Article ===== */
-.prose { max-width: 760px; margin: 0 auto; }
+.prose { max-width: 860px; margin: 0 auto; }
 .prose h2 { margin-top: var(--space-12); }
 .prose h3 { margin-top: var(--space-8); }
 .prose ul, .prose ol { margin: var(--space-4) 0 var(--space-4) var(--space-6); }
