@@ -135,7 +135,7 @@ strong { color: var(--color-dark); }
 .guide-card { display: block; }
 .guide-card .eyebrow { margin-bottom: var(--space-2); }
 
-/* Section content width — fill the column, avoid a narrow centered look */
+/* Section content width: fill the column, avoid a narrow centered look */
 .section-body { max-width: 1040px; margin: 0 auto; }
 .section-body.wide { max-width: 1180px; }
 .section-body > p, .section-body > ul, .section-body > ol { max-width: 920px; }
