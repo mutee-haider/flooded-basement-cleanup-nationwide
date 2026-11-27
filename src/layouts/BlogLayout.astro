@@ -1,0 +1,59 @@
+---
+import BaseLayout from "./BaseLayout.astro";
+import CTABand from "@components/CTABand.astro";
+
+export interface Props {
+  frontmatter: {
+    title: string;
+    description: string;
+    pubDate: string;
+    author?: string;
+    heroImage?: string;
+  };
+}
+const { frontmatter } = Astro.props;
+
+const articleSchema = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: frontmatter.title,
+  description: frontmatter.description,
+  datePublished: frontmatter.pubDate,
+  author: {
+    "@type": "Organization",
+    name: frontmatter.author ?? "Flooded Basement Cleanup",
+  },
+};
+
+const breadcrumbs = [
+  { label: "Home", href: "/" },
+  { label: "Resources", href: "/blog/" },
+  { label: frontmatter.title },
+];
+---
+
+<BaseLayout
+  title={frontmatter.title}
+  description={frontmatter.description}
+  type="article"
+  schema={articleSchema}
+  breadcrumbs={breadcrumbs}
+>
+  <header class="page-header">
+    <div class="container">
+      <h1>{frontmatter.title}</h1>
+      <p class="lead">{frontmatter.description}</p>
+      <p style="color: var(--color-text-muted); font-size: 0.9rem;">
+        Published {new Date(frontmatter.pubDate).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}
+      </p>
+    </div>
+  </header>
+
+  <article class="section">
+    <div class="container prose">
+      <slot />
+    </div>
+  </article>
+
+  <CTABand />
+</BaseLayout>

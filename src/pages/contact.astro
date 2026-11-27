@@ -1,0 +1,48 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import ContactForm from "@components/ContactForm.astro";
+import site from "@data/site.json";
+
+const breadcrumbs = [
+  { label: "Home", href: "/" },
+  { label: "Contact" },
+];
+---
+
+<BaseLayout
+  title="Contact — 24/7 Emergency Response"
+  description={`Contact ${site.legalName} for 24/7 emergency flooded basement cleanup. Request a free quote — we respond within hours in every US state.`}
+  canonical="/contact/"
+  breadcrumbs={breadcrumbs}
+>
+  <header class="page-header">
+    <div class="container">
+      <h1>Request Emergency Service</h1>
+      <p class="lead">24/7 response across all 50 US states. Tell us what's happening — we'll dispatch the nearest crew.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <ContactForm />
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container prose">
+      <h2>What happens after you submit</h2>
+      <ol>
+        <li>Your request routes immediately to the nearest available crew in your state.</li>
+        <li>A restoration coordinator contacts you to confirm the situation and dispatch an on-site assessment.</li>
+        <li>Emergency mitigation (water extraction, containment) begins on arrival.</li>
+        <li>You receive a documented scope of work and insurance-ready reporting.</li>
+      </ol>
+
+      <h2>Emergency situations</h2>
+      <p>
+        If your basement is actively flooding right now, shut off power to affected areas if safe to do so,
+        keep people and pets out of standing water, and submit this form — we respond to emergencies within hours.
+      </p>
+    </div>
+  </section>
+</BaseLayout>

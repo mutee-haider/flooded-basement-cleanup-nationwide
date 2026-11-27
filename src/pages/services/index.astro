@@ -1,0 +1,51 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import ServiceCard from "@components/ServiceCard.astro";
+import CTABand from "@components/CTABand.astro";
+import services from "@data/services.json";
+
+const breadcrumbs = [
+  { label: "Home", href: "/" },
+  { label: "Services" },
+];
+---
+
+<BaseLayout
+  title="Our Flooded Basement Cleanup Services"
+  description="Complete list of flooded basement cleanup and water damage restoration services available nationwide — water removal, drying, sanitization, mold, reconstruction, and more."
+  canonical="/services/"
+  breadcrumbs={breadcrumbs}
+>
+  <header class="page-header">
+    <div class="container">
+      <h1>Flooded Basement Cleanup Services</h1>
+      <p class="lead">15 restoration services covering every stage of basement flood recovery — from the first pump-out to the final reconstruction.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container prose">
+      <p>
+        <strong>Flooded basement cleanup</strong> is a multi-stage process. Each of the services below covers one attribute
+        of that process. Every service is available in all 50 US states with 24/7 emergency response.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-3">
+        {services.map((s) => (
+          <ServiceCard
+            slug={s.slug}
+            title={s.title}
+            shortDescription={s.shortDescription}
+            icon={s.icon}
+          />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <CTABand />
+</BaseLayout>

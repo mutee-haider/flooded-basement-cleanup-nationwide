@@ -1,0 +1,23 @@
+---
+import StateLayout from "@layouts/StateLayout.astro";
+import states from "@data/states.json";
+
+export function getStaticPaths() {
+  return states.map((state) => ({
+    params: { state: state.slug },
+    props: { state },
+  }));
+}
+
+const { state } = Astro.props;
+---
+
+<StateLayout state={state}>
+  <!-- Expand with state-specific content: climate patterns, local regulations, notable flood events -->
+  <h3>Common causes of basement flooding in {state.name}</h3>
+  <p>
+    Across {state.name}, basement flooding commonly results from heavy rainfall, storm surge, aging municipal
+    sewer systems, groundwater table rise, and sump pump failures. The {state.climate} climate pattern of {state.name}
+    gives each cause its own seasonal profile — our crews respond to all of them year-round.
+  </p>
+</StateLayout>

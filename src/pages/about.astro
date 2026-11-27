@@ -1,0 +1,59 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import CTABand from "@components/CTABand.astro";
+import site from "@data/site.json";
+
+const breadcrumbs = [
+  { label: "Home", href: "/" },
+  { label: "About" },
+];
+---
+
+<BaseLayout
+  title={`About ${site.name}`}
+  description={`About ${site.legalName} — nationwide flooded basement cleanup and water damage restoration across all 50 US states.`}
+  canonical="/about/"
+  breadcrumbs={breadcrumbs}
+>
+  <header class="page-header">
+    <div class="container">
+      <h1>About {site.name}</h1>
+      <p class="lead">Nationwide flooded basement cleanup and water damage restoration, built on consistent standards and 24/7 response.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container prose">
+      <h2>Who we are</h2>
+      <p>
+        {site.legalName} is a nationwide flooded basement cleanup service covering all 50 US states. We deploy local
+        restoration crews that operate under consistent, documented standards aligned with the IICRC S500 water damage
+        restoration framework.
+      </p>
+
+      <h2>What we do</h2>
+      <p>
+        We handle the full lifecycle of basement water damage recovery — from first emergency pump-out, through structural
+        drying, sanitization, mold prevention, contents restoration, and final reconstruction. Every service is available
+        24 hours a day in every state we serve.
+      </p>
+
+      <h2>How we work with insurance</h2>
+      <p>
+        We document every job with moisture logs, photo evidence, drying verification, and itemized restoration reports
+        suitable for insurance claim submission. Our process meets the documentation standards expected by major carriers.
+      </p>
+
+      <h2>Our standards</h2>
+      <ul>
+        <li>IICRC S500 water damage restoration alignment</li>
+        <li>IICRC S520 mold remediation alignment</li>
+        <li>EPA-registered antimicrobial products</li>
+        <li>Verified drying endpoints with documented moisture readings</li>
+        <li>24/7 emergency response, nationwide</li>
+      </ul>
+    </div>
+  </section>
+
+  <CTABand />
+</BaseLayout>

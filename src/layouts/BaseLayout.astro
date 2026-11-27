@@ -1,0 +1,111 @@
+---
+import "@styles/global.css";
+import SEO from "@components/SEO.astro";
+import Header from "@components/Header.astro";
+import Footer from "@components/Footer.astro";
+import site from "@data/site.json";
+
+export interface Props {
+  title: string;
+  description: string;
+  canonical?: string;
+  ogImage?: string;
+  type?: "website" | "article" | "service";
+  schema?: object | object[];
+  noindex?: boolean;
+  breadcrumbs?: { label: string; href?: string }[];
+}
+
+const {
+  title,
+  description,
+  canonical,
+  ogImage,
+  type,
+  schema,
+  noindex,
+  breadcrumbs,
+} = Astro.props;
+
+// Build Organization + WebSite schema always
+const orgSchema = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: site.legalName,
+  url: site.url,
+  logo: `${site.url}/images/logo.png`,
+  description: site.description,
+  areaServed: {
+    "@type": "Country",
+    name: site.serviceAreaName,
+  },
+};
+
+const websiteSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: site.name,
+  url: site.url,
+};
+
+// Breadcrumb schema
+let breadcrumbSchema = null;
+if (breadcrumbs && breadcrumbs.length > 0) {
+  breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: breadcrumbs.map((b, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: b.label,
+      item: b.href ? new URL(b.href, site.url).href : undefined,
+    })),
+  };
+}
+
+const schemas = [orgSchema, websiteSchema];
+if (breadcrumbSchema) schemas.push(breadcrumbSchema);
+if (schema) {
+  if (Array.isArray(schema)) schemas.push(...schema);
+  else schemas.push(schema);
+}
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="generator" content={Astro.generator} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <SEO
+      title={title}
+      description={description}
+      canonical={canonical}
+      ogImage={ogImage}
+      type={type}
+      schema={schemas}
+      noindex={noindex}
+    />
+  </head>
+  <body>
+    <Header />
+
+    {breadcrumbs && breadcrumbs.length > 0 && (
+      <nav class="breadcrumbs container" aria-label="Breadcrumb">
+        {breadcrumbs.map((b, i) => (
+          <>
+            {b.href ? <a href={b.href}>{b.label}</a> : <span class="current">{b.label}</span>}
+            {i < breadcrumbs.length - 1 && <span>/</span>}
+          </>
+        ))}
+      </nav>
+    )}
+
+    <main id="main">
+      <slot />
+    </main>
+
+    <Footer />
+  </body>
+</html>

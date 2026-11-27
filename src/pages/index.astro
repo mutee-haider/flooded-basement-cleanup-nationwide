@@ -1,0 +1,126 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import Hero from "@components/Hero.astro";
+import ServiceCard from "@components/ServiceCard.astro";
+import StateGrid from "@components/StateGrid.astro";
+import CTABand from "@components/CTABand.astro";
+import site from "@data/site.json";
+import services from "@data/services.json";
+
+const featuredServices = services.slice(0, 6);
+
+const homeSchema = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": `${site.url}/#business`,
+  name: site.legalName,
+  url: site.url,
+  description: site.description,
+  areaServed: { "@type": "Country", name: site.serviceAreaName },
+  priceRange: "$$",
+  openingHours: "Mo-Su 00:00-23:59",
+};
+---
+
+<BaseLayout
+  title={site.tagline}
+  description={site.description}
+  canonical="/"
+  schema={homeSchema}
+>
+  <Hero />
+
+  <!-- Central entity definition (Koray) -->
+  <section class="section">
+    <div class="container prose">
+      <h2>Nationwide Flooded Basement Cleanup</h2>
+      <p>
+        <strong>Flooded basement cleanup</strong> is the complete process of removing water, drying structural materials,
+        sanitizing contaminated surfaces, and restoring a basement to its pre-loss condition after a flood or water intrusion event.
+        Every job covers <a href="/services/flood-water-removal/">water removal</a>,
+        <a href="/services/structural-drying-dehumidification/">structural drying</a>,
+        <a href="/services/flood-cleanup-sanitization/">sanitization</a>,
+        and where needed <a href="/services/basement-flood-damage-reconstruction/">reconstruction</a>.
+      </p>
+      <p>
+        We deliver this service across all 50 US states, 24 hours a day, with crews trained to IICRC S500 water damage
+        restoration standards. From storm flooding and sewage backups to burst pipes and sump pump failures,
+        we handle every category of basement water damage.
+      </p>
+    </div>
+  </section>
+
+  <!-- Services (attributes) -->
+  <section class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Our Core Restoration Services</h2>
+      <p class="section-subtitle">End-to-end flooded basement recovery, from first pump-out to final sanitization and reconstruction.</p>
+      <div class="grid grid-3">
+        {featuredServices.map((s) => (
+          <ServiceCard
+            slug={s.slug}
+            title={s.title}
+            shortDescription={s.shortDescription}
+            icon={s.icon}
+          />
+        ))}
+      </div>
+      <div style="text-align: center; margin-top: var(--space-8);">
+        <a href="/services/" class="btn btn-secondary btn-lg">View All 15 Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section">
+    <div class="container prose">
+      <h2>How Our Process Works</h2>
+      <p>A documented, insurance-approved restoration process every job follows:</p>
+      <ol>
+        <li><strong>Emergency call &amp; dispatch</strong> — 24/7 response, nearest crew deployed</li>
+        <li><strong>Inspection &amp; moisture mapping</strong> — thermal imaging and moisture meters</li>
+        <li><strong>Water extraction</strong> — pumps and truck-mounted extractors remove standing water</li>
+        <li><strong>Structural drying</strong> — industrial air movers and dehumidifiers restore moisture levels</li>
+        <li><strong>Sanitization &amp; deodorization</strong> — EPA-registered antimicrobials, odor neutralization</li>
+        <li><strong>Reconstruction</strong> — drywall, flooring, trim, paint, and finish</li>
+        <li><strong>Documentation &amp; claim support</strong> — photos, moisture logs, claim-ready reporting</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Nationwide coverage (context) -->
+  <section class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Nationwide Coverage — All 50 States</h2>
+      <p class="section-subtitle">Local response, consistent national standards. Select your state for local service info.</p>
+      <StateGrid />
+    </div>
+  </section>
+
+  <!-- FAQ (source context) -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Flooded Basement — Frequently Asked</h2>
+      <div class="faq">
+        <details>
+          <summary>How fast should a flooded basement be cleaned up?</summary>
+          <p>Within 24-48 hours. Mold growth begins within 24-48 hours of water exposure, and structural damage accelerates with every hour water sits. Emergency response is always the right call.</p>
+        </details>
+        <details>
+          <summary>Does homeowners insurance cover flooded basement cleanup?</summary>
+          <p>It depends on the source. Sudden, accidental water damage (burst pipe, sewer backup with endorsement, sump pump failure with endorsement) is usually covered. Flooding from outside (storm surge, rising groundwater) typically requires separate flood insurance through NFIP or a private carrier.</p>
+        </details>
+        <details>
+          <summary>What are the water damage categories?</summary>
+          <p>IICRC defines three: Category 1 (clean water from a supply line), Category 2 (gray water with some contamination), Category 3 (black water — sewage, flood water, highly contaminated). Each requires different protocols and PPE.</p>
+        </details>
+        <details>
+          <summary>Can I clean up a flooded basement myself?</summary>
+          <p>Small clean-water spills under 10 sq ft and less than 24 hours old can often be handled with wet/dry vacs and fans. Anything larger, older, or involving sewage or storm water should be handled professionally — hidden moisture causes mold and structural damage weeks or months later.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <CTABand />
+</BaseLayout>

@@ -1,0 +1,56 @@
+---
+import site from "@data/site.json";
+import services from "@data/services.json";
+
+const topServices = services.slice(0, 6);
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h4>{site.name}</h4>
+      <p>{site.description}</p>
+      <p><strong>{site.contact.hours}</strong></p>
+    </div>
+    <div>
+      <h4>Core Services</h4>
+      <ul>
+        {topServices.map((s) => (
+          <li><a href={`/services/${s.slug}/`}>{s.title}</a></li>
+        ))}
+        <li><a href="/services/">View all services →</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <ul>
+        <li><a href="/about/">About Us</a></li>
+        <li><a href="/states/">Service Areas</a></li>
+        <li><a href="/blog/">Resources</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="/privacy/">Privacy Policy</a></li>
+        <li><a href="/terms/">Terms of Service</a></li>
+        <li><a href="/disclaimer/">Disclaimer</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>&copy; {year} {site.domain} — All rights reserved. Nationwide flooded basement cleanup across the United States.</p>
+  </div>
+</footer>
+
+<style>
+  .site-footer { background: var(--color-dark); color: #cbd5e1; padding: var(--space-16) 0 var(--space-4); }
+  .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--space-8); margin-bottom: var(--space-8); }
+  .site-footer h4 { color: #fff; margin-bottom: var(--space-4); }
+  .site-footer a { color: #cbd5e1; }
+  .site-footer a:hover { color: #fff; }
+  .site-footer ul li { margin-bottom: var(--space-2); }
+  .footer-bottom { border-top: 1px solid #1e2d3f; padding-top: var(--space-4); text-align: center; font-size: 0.9rem; }
+</style>

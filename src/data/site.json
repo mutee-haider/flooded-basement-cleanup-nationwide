@@ -1,0 +1,37 @@
+{
+  "name": "Flooded Basement Cleanup",
+  "legalName": "Flooded Basement Cleanup Nationwide",
+  "domain": "floodedbasementcleanup.us",
+  "url": "https://floodedbasementcleanup.us",
+  "tagline": "Nationwide Flooded Basement Cleanup & Water Damage Restoration",
+  "description": "24/7 emergency flooded basement cleanup and water damage restoration services across all 50 US states. Certified technicians, insurance-approved process.",
+  "centralEntity": "flooded basement cleanup",
+  "serviceAreaType": "Country",
+  "serviceAreaName": "United States",
+  "foundingYear": 2024,
+  "contact": {
+    "email": "info@floodedbasementcleanup.us",
+    "phone": "",
+    "hours": "24/7 Emergency Response"
+  },
+  "social": {
+    "facebook": "",
+    "twitter": "",
+    "instagram": "",
+    "linkedin": ""
+  },
+  "nav": [
+    { "label": "Home", "href": "/" },
+    { "label": "Services", "href": "/services/" },
+    { "label": "Service Areas", "href": "/states/" },
+    { "label": "Resources", "href": "/blog/" },
+    { "label": "About", "href": "/about/" },
+    { "label": "Contact", "href": "/contact/" }
+  ],
+  "trustBadges": [
+    "24/7 Emergency Response",
+    "IICRC-Aligned Standards",
+    "Works With All Insurance",
+    "Nationwide Coverage"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "floodedbasementcleanup-us",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Nationwide flooded basement cleanup website — Astro static site, Koray semantic SEO framework.",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "astro": "^4.16.0",
+    "@astrojs/sitemap": "^3.2.0",
+    "@astrojs/rss": "^4.0.7"
+  }
+}

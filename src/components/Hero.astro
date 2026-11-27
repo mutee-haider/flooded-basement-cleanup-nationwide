@@ -1,0 +1,37 @@
+---
+import site from "@data/site.json";
+export interface Props {
+  heading?: string;
+  subheading?: string;
+  ctaLabel?: string;
+  ctaHref?: string;
+  secondaryLabel?: string;
+  secondaryHref?: string;
+  showBadges?: boolean;
+}
+const {
+  heading = site.tagline,
+  subheading = site.description,
+  ctaLabel = "Request Emergency Service",
+  ctaHref = "/contact/",
+  secondaryLabel = "Explore Services",
+  secondaryHref = "/services/",
+  showBadges = true,
+} = Astro.props;
+---
+
+<section class="hero">
+  <div class="container">
+    <h1>{heading}</h1>
+    <p class="lead">{subheading}</p>
+    <div class="hero-cta">
+      <a href={ctaHref} class="btn btn-primary btn-lg">{ctaLabel}</a>
+      <a href={secondaryHref} class="btn btn-secondary btn-lg">{secondaryLabel}</a>
+    </div>
+    {showBadges && (
+      <ul class="hero-badges">
+        {site.trustBadges.map((b) => <li>✓ {b}</li>)}
+      </ul>
+    )}
+  </div>
+</section>

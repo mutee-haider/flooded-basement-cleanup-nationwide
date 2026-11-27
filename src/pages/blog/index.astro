@@ -1,0 +1,51 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import CTABand from "@components/CTABand.astro";
+
+// When you add .md/.mdx posts to src/content/blog/, this will auto-list them.
+const posts = await Astro.glob("../../content/blog/*.{md,mdx}").catch(() => []);
+const sortedPosts = posts
+  .map((p: any) => p)
+  .sort((a: any, b: any) => new Date(b.frontmatter.pubDate).getTime() - new Date(a.frontmatter.pubDate).getTime());
+
+const breadcrumbs = [
+  { label: "Home", href: "/" },
+  { label: "Resources" },
+];
+---
+
+<BaseLayout
+  title="Water Damage Resources & Guides"
+  description="Guides, how-tos, and resources on flooded basement cleanup, water damage restoration, mold prevention, and insurance claims."
+  canonical="/blog/"
+  breadcrumbs={breadcrumbs}
+>
+  <header class="page-header">
+    <div class="container">
+      <h1>Resources &amp; Guides</h1>
+      <p class="lead">Practical guides on basement flooding, water damage, mold, and the restoration process.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      {sortedPosts.length === 0 ? (
+        <div class="prose" style="text-align: center;">
+          <p>Articles coming soon. Check back for guides on flood response, mold prevention, insurance claims, and more.</p>
+        </div>
+      ) : (
+        <div class="grid grid-2">
+          {sortedPosts.map((post: any) => (
+            <a href={post.url} class="card">
+              <h3>{post.frontmatter.title}</h3>
+              <p>{post.frontmatter.description}</p>
+              <span class="card-link">Read more →</span>
+            </a>
+          ))}
+        </div>
+      )}
+    </div>
+  </section>
+
+  <CTABand />
+</BaseLayout>

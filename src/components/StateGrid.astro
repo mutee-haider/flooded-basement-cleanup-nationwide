@@ -1,0 +1,35 @@
+---
+import states from "@data/states.json";
+export interface Props {
+  basePath?: string;
+  servicePath?: string;
+}
+const { basePath = "/states" } = Astro.props;
+---
+
+<div class="state-grid">
+  {states.map((s) => (
+    <a href={`${basePath}/${s.slug}/`}>{s.name}</a>
+  ))}
+</div>
+
+<style>
+  .state-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: var(--space-2);
+  }
+  .state-grid a {
+    padding: 10px 14px;
+    background: var(--color-bg-soft);
+    border-radius: var(--radius);
+    color: var(--color-text);
+    font-weight: 500;
+    transition: all 0.15s;
+    text-decoration: none;
+  }
+  .state-grid a:hover {
+    background: var(--color-primary);
+    color: #fff;
+  }
+</style>

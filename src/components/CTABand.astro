@@ -1,0 +1,19 @@
+---
+export interface Props {
+  heading?: string;
+  ctaLabel?: string;
+  ctaHref?: string;
+}
+const {
+  heading = "Flooded basement? Don't wait — water damage worsens by the hour.",
+  ctaLabel = "Request Emergency Service",
+  ctaHref = "/contact/",
+} = Astro.props;
+---
+
+<section class="cta-band">
+  <div class="container cta-inner">
+    <h2>{heading}</h2>
+    <a href={ctaHref} class="btn btn-primary btn-lg">{ctaLabel}</a>
+  </div>
+</section>
