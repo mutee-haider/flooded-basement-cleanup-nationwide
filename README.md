@@ -1,6 +1,6 @@
 # floodedbasementcleanup.us — MH Restoration
 
-Nationwide flooded basement cleanup website. Astro (static output), built around a **Koray-inspired semantic SEO framework**, branded as **MH Restoration**, with the 24/7 call line **(800) 231-6861** as the primary call-to-action throughout.
+Nationwide flooded basement cleanup website. Astro (static output), built around a **Koray-inspired semantic SEO framework**, branded as **MH Restoration**, with the 24/7 call line **(877) 927-8127** as the primary call-to-action throughout.
 
 **Live domain:** https://floodedbasementcleanup.us · **Hosting:** Cloudflare Pages · **Repo:** https://github.com/mutee-haider/flooded-basement-cleanup-nationwide
 
@@ -28,7 +28,7 @@ Node 20 (see `.nvmrc`).
 
 ## Content & brand rules enforced sitewide
 These are baked into the content and components:
-- **Call CTA first** — (800) 231-6861 in the header, hero, every CTA band, footer, and a sticky mobile call bar.
+- **Call CTA first** — (877) 927-8127 in the header, hero, every CTA band, footer, and a sticky mobile call bar.
 - **No prices or price promises, no discounts/deals, no guarantees/warranties.** The only dollar figures anywhere are a clearly-attributed third-party national benchmark (Angi) in the cost guide.
 - **No first-person provider voice** (no "we/our/us/I") and nothing that claims the site performs the work. The model is stated honestly as an information + restoration-provider referral service.
 - **No fabricated trust** — no invented reviews, testimonials, ratings, certifications, crews, offices or background-check claims.
