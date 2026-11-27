@@ -5,7 +5,7 @@
     "metaDescription": "A safety-first checklist for the first hour after your basement floods: electrical hazards, stopping the source, documenting damage, and when to call for help.",
     "category": "Emergency",
     "date": "2026-11-27",
-    "intro": "When a basement floods, the first hour is about safety and limiting damage — not heroics. The order that matters most is: protect people first, stop or slow the water if you can do it safely, document the damage, then get the water out and the structure dried. This guide walks the first steps in that order and flags the moments to stop and call for help on a 24/7 line.",
+    "intro": "When a basement floods, the first hour is about safety and limiting damage, not heroics. The order that matters most is: protect people first, stop or slow the water if you can do it safely, document the damage, then get the water out and the structure dried. This guide walks the first steps in that order and flags the moments to stop and call for help on a 24/7 line.",
     "sections": [
       {
         "h": "1. Stay out of the water until it's safe",
@@ -15,7 +15,7 @@
         ]
       },
       {
-        "h": "2. Stop or slow the water — if you can do it safely",
+        "h": "2. Stop or slow the water, if you can do it safely",
         "body": [
           "If the flooding is coming from a plumbing source you can reach safely, shutting off the water supply stops it at the source. If it is coming from outside during a storm, you usually cannot stop it, and the focus shifts to safety and limiting spread rather than fighting the flow.",
           "Resist the urge to immediately pump out a deeply flooded basement. When the ground outside is saturated, pumping too fast can crack or collapse foundation walls, so deep flooding is pumped down gradually, ideally after a professional assessment."
@@ -25,7 +25,7 @@
         "h": "3. Protect belongings and document everything",
         "body": [
           "Move what you safely can to a dry level, and photograph the damage before you start cleaning. The EPA and insurers both recommend documenting flood damage with photos before cleanup, because those images support an insurance claim later.",
-          "Capture the water line on walls, affected belongings, and the source if it is visible. This record matters whether or not the loss turns out to be covered — and coverage depends heavily on the water source, as the [[blog:flooded-basement-insurance-coverage|insurance coverage guide]] explains."
+          "Capture the water line on walls, affected belongings, and the source if it is visible. This record matters whether or not the loss turns out to be covered, and coverage depends heavily on the water source, as the [[blog:flooded-basement-insurance-coverage|insurance coverage guide]] explains."
         ]
       },
       {
@@ -37,7 +37,7 @@
       {
         "h": "5. Get the water out, then get it dry",
         "body": [
-          "Once it is safe, the cleanup sequence is extraction, then drying, then cleaning and restoration. Removing the standing water is only the start — the EPA points to a 24–48 hour window for drying flood-affected areas to limit mold, and moisture hides in drywall, flooring and framing after the visible water is gone.",
+          "Once it is safe, the cleanup sequence is extraction, then drying, then cleaning and restoration. Removing the standing water is only the start, the EPA points to a 24-48 hour window for drying flood-affected areas to limit mold, and moisture hides in drywall, flooring and framing after the visible water is gone.",
           "That is the hand-off to [[flood-water-removal|flood water removal]], [[structural-drying-dehumidification|structural drying]] and, where materials are ruined, [[basement-water-damaged-material-removal|material removal]]. For a quick read on whether to handle it yourself, see [[blog:diy-vs-professional-basement-cleanup|DIY vs professional cleanup]]."
         ]
       }
@@ -45,7 +45,7 @@
     "faqs": [
       { "q": "What is the very first thing to do when a basement floods?", "a": "Protect people. Stay out of standing water if there is any chance it is in contact with electricity, and don't touch electrical equipment while standing in or near water. Shut off power only if you can reach the panel without stepping into the water; otherwise have the utility or an electrician do it." },
       { "q": "Should I pump out my flooded basement right away?", "a": "Not if it's deep. When the soil outside is saturated, pumping too fast can collapse foundation walls. Shallow water can be removed promptly, but deep flooding should be pumped down gradually, ideally after a professional assessment." },
-      { "q": "Do I need to call someone, or can I wait?", "a": "The EPA points to a 24–48 hour window for drying to limit mold, so waiting works against you. If the water is contaminated, deep, or from an unknown source — or if the furnace got wet — calling a 24/7 line early is the safer choice." }
+      { "q": "Do I need to call someone, or can I wait?", "a": "The EPA points to a 24-48 hour window for drying to limit mold, so waiting works against you. If the water is contaminated, deep, or from an unknown source, or if the furnace got wet, calling a 24/7 line early is the safer choice." }
     ],
     "relatedServices": ["flood-water-removal", "basement-storm-flood-cleanup", "basement-sewage-backup-cleanup"],
     "relatedBlogs": ["diy-vs-professional-basement-cleanup", "is-basement-floodwater-dangerous"]
@@ -54,10 +54,10 @@
   "flooded-basement-cleanup-cost": {
     "title": "What Flooded Basement Cleanup Cost Depends On",
     "h1": "What Flooded Basement Cleanup Cost Depends On",
-    "metaDescription": "Flooded basement cleanup cost isn't one number. Learn the factors that drive it — water category, size, materials, drying and reconstruction — and what a written estimate should include.",
+    "metaDescription": "Flooded basement cleanup cost isn't one number. Learn the factors that drive it, water category, size, materials, drying and reconstruction, and what a written estimate should include.",
     "category": "Cost & decisions",
     "date": "2026-11-27",
-    "intro": "There is no single price for flooded basement cleanup, because the cost tracks the damage, not a flat rate. Published consumer research gives a sense of the range — Angi's 2026 guide reports a national average around $4,000 with many projects between roughly $2,000 and $7,000 — but those are third-party benchmarks, and an individual job can land well outside them. What actually determines a number is a short list of factors, and understanding them is how you read and compare written estimates.",
+    "intro": "There is no single price for flooded basement cleanup, because the cost tracks the damage, not a flat rate. Published consumer research gives a sense of the range, Angi's 2026 guide reports a national average around $4,000 with many projects between roughly $2,000 and $7,000, but those are third-party benchmarks, and an individual job can land well outside them. What actually determines a number is a short list of factors, and understanding them is how you read and compare written estimates.",
     "sections": [
       {
         "h": "Why cleanup cost varies so much",
@@ -67,14 +67,14 @@
         "list": {
           "ordered": false,
           "items": [
-            "Water source and contamination — contaminated water needs more removal, containment and decontamination.",
-            "Affected area and water depth — more area and deeper water mean more labor and equipment.",
-            "How long materials stayed wet — longer exposure means more saturation and more removal.",
-            "Finished vs unfinished basement — drywall, flooring, insulation and built-ins expand the scope.",
-            "Hidden moisture — wall cavities and subfloors can need assessment and extended drying.",
-            "Material removal and disposal — unsalvageable materials add removal, hauling and replacement.",
-            "Drying equipment and monitoring — days of equipment and verification add to the total.",
-            "Reconstruction — rebuilding is usually priced separately from the emergency mitigation."
+            "Water source and contamination, contaminated water needs more removal, containment and decontamination.",
+            "Affected area and water depth, more area and deeper water mean more labor and equipment.",
+            "How long materials stayed wet, longer exposure means more saturation and more removal.",
+            "Finished vs unfinished basement, drywall, flooring, insulation and built-ins expand the scope.",
+            "Hidden moisture, wall cavities and subfloors can need assessment and extended drying.",
+            "Material removal and disposal, unsalvageable materials add removal, hauling and replacement.",
+            "Drying equipment and monitoring, days of equipment and verification add to the total.",
+            "Reconstruction, rebuilding is usually priced separately from the emergency mitigation."
           ]
         }
       },
@@ -110,8 +110,8 @@
       }
     ],
     "faqs": [
-      { "q": "How much does flooded basement cleanup cost?", "a": "Third-party consumer research (Angi, 2026) reports a national average around $4,000, with many projects between roughly $2,000 and $7,000 — but those are benchmarks, not quotes. Actual cost depends on the water category, affected area, how long materials were wet, how much must be removed, and whether reconstruction is needed. A written, itemized estimate is the only meaningful number for a specific basement." },
-      { "q": "Why is cleanup and reconstruction priced separately?", "a": "Because they are different phases. Mitigation (water removal, material removal, cleaning, drying) stabilizes the basement; reconstruction rebuilds drywall, flooring and finishes afterward. They are often estimated — and sometimes performed — separately." },
+      { "q": "How much does flooded basement cleanup cost?", "a": "Third-party consumer research (Angi, 2026) reports a national average around $4,000, with many projects between roughly $2,000 and $7,000, but those are benchmarks, not quotes. Actual cost depends on the water category, affected area, how long materials were wet, how much must be removed, and whether reconstruction is needed. A written, itemized estimate is the only meaningful number for a specific basement." },
+      { "q": "Why is cleanup and reconstruction priced separately?", "a": "Because they are different phases. Mitigation (water removal, material removal, cleaning, drying) stabilizes the basement; reconstruction rebuilds drywall, flooring and finishes afterward. They are often estimated, and sometimes performed, separately." },
       { "q": "Why did my estimate go up after work started?", "a": "Mitigation frequently uncovers damage that wasn't visible at the start, such as wet framing behind a wall or a saturated subfloor. A written scope and documented change orders keep those adjustments transparent." }
     ],
     "relatedServices": ["basement-flood-damage-reconstruction", "basement-water-damaged-material-removal", "structural-drying-dehumidification"],
@@ -124,7 +124,7 @@
     "metaDescription": "Whether a flooded basement is covered depends on where the water came from. Learn how homeowners insurance, water-backup endorsements and NFIP flood insurance treat different causes.",
     "category": "Insurance",
     "date": "2026-11-27",
-    "intro": "Whether a flooded basement is covered comes down to one question: where did the water come from? Homeowners often use 'flood,' 'water damage' and 'backup' interchangeably, but insurance policies do not. A burst pipe, a sewer backup and rising storm water are three different events with three different coverage answers. This guide maps the common causes to the coverage questions they raise — it is general information, not a coverage determination for your policy.",
+    "intro": "Whether a flooded basement is covered comes down to one question: where did the water come from? Homeowners often use 'flood,' 'water damage' and 'backup' interchangeably, but insurance policies do not. A burst pipe, a sewer backup and rising storm water are three different events with three different coverage answers. This guide maps the common causes to the coverage questions they raise, it is general information, not a coverage determination for your policy.",
     "sections": [
       {
         "h": "Coverage follows the water source",
@@ -134,7 +134,7 @@
         "list": {
           "ordered": false,
           "items": [
-            "Sudden interior pipe failure (e.g. a burst supply line): often falls under a homeowners policy's sudden-and-accidental water damage — subject to the policy.",
+            "Sudden interior pipe failure (e.g. a burst supply line): often falls under a homeowners policy's sudden-and-accidental water damage, subject to the policy.",
             "Sewer or drain backup: usually covered only if a specific water-backup endorsement has been added.",
             "Sump-pump overflow or failure: typically needs the relevant backup/overflow endorsement.",
             "Heavy rain or surface water entering at ground level: generally excluded from standard homeowners and tied to flood insurance.",
@@ -145,28 +145,28 @@
       {
         "h": "Why standard homeowners often excludes 'flooding'",
         "body": [
-          "Standard homeowners policies generally exclude overland flooding — water that rises from outside and enters the home. That coverage comes from a separate flood policy, most commonly through the National Flood Insurance Program (NFIP) or a private flood insurer. This is why a storm-flooded basement and a burst-pipe basement can have completely different outcomes.",
+          "Standard homeowners policies generally exclude overland flooding, water that rises from outside and enters the home. That coverage comes from a separate flood policy, most commonly through the National Flood Insurance Program (NFIP) or a private flood insurer. This is why a storm-flooded basement and a burst-pipe basement can have completely different outcomes.",
           "Storm and surface water scenarios connect to [[basement-storm-flood-cleanup|storm flood cleanup]]; sewer backups connect to [[basement-sewage-backup-cleanup|sewage backup cleanup]]."
         ]
       },
       {
         "h": "NFIP basement coverage is limited even when you have it",
         "body": [
-          "A detail many homeowners miss: even with NFIP flood insurance, basement coverage is restricted. NFIP limits what it pays for in a basement — certain building equipment (such as a furnace, water heater or sump pump) may qualify under the policy's provisions, while finished-basement improvements and many personal belongings stored there are restricted.",
+          "A detail many homeowners miss: even with NFIP flood insurance, basement coverage is restricted. NFIP limits what it pays for in a basement, certain building equipment (such as a furnace, water heater or sump pump) may qualify under the policy's provisions, while finished-basement improvements and many personal belongings stored there are restricted.",
           "In plain terms, having flood insurance does not mean a finished basement and everything in it are fully covered. The specifics are set by the policy, so the policy and the insurer are the authority on any given loss."
         ]
       },
       {
         "h": "What helps any claim",
         "body": [
-          "Regardless of cause, a few things consistently help. Photograph the damage before cleanup, keep the itemized scope of work from any [[basement-contents-pack-out-storage|pack-out]] or restoration, and identify the water source clearly, because that is what the coverage question turns on. None of this guarantees a payout — only your insurer can determine coverage — but it gives the claim the documentation it needs."
+          "Regardless of cause, a few things consistently help. Photograph the damage before cleanup, keep the itemized scope of work from any [[basement-contents-pack-out-storage|pack-out]] or restoration, and identify the water source clearly, because that is what the coverage question turns on. None of this guarantees a payout, only your insurer can determine coverage, but it gives the claim the documentation it needs."
         ]
       }
     ],
     "faqs": [
       { "q": "Does homeowners insurance cover a flooded basement?", "a": "It depends on the water source. Sudden, accidental interior water damage like a burst pipe is often covered; sewer or drain backups usually need a water-backup endorsement; and water that rises from outside (storm or surface flooding) is generally excluded and falls under separate flood insurance. Your policy and insurer determine any specific loss." },
       { "q": "Is a sewer backup covered by insurance?", "a": "Usually only if a water-backup (sewer/drain backup) endorsement has been added to the policy. It is commonly not part of base homeowners coverage, and it is separate from flood insurance." },
-      { "q": "If I have flood insurance, is my whole basement covered?", "a": "Not necessarily. NFIP flood coverage for basements is limited — some building equipment may qualify, but finished-basement improvements and many personal belongings are restricted. The policy sets the specifics." },
+      { "q": "If I have flood insurance, is my whole basement covered?", "a": "Not necessarily. NFIP flood coverage for basements is limited, some building equipment may qualify, but finished-basement improvements and many personal belongings are restricted. The policy sets the specifics." },
       { "q": "What should I document for a flooded basement claim?", "a": "Photograph the damage and affected belongings before cleanup, identify the water source, and keep itemized scopes and inventories from the restoration. This documentation supports the claim, though only the insurer can determine coverage." }
     ],
     "relatedServices": ["basement-sewage-backup-cleanup", "basement-contents-restoration", "basement-flood-damage-reconstruction"],
@@ -179,7 +179,7 @@
     "metaDescription": "When is a flooded basement safe to clean yourself, and when does it need a professional? A practical decision guide based on water category, depth, time and hidden moisture.",
     "category": "Cost & decisions",
     "date": "2026-11-27",
-    "intro": "Some flooded basements are a reasonable DIY job; many are not. The deciding factors aren't about confidence or tools — they're about the water category, how deep and how long, whether the furnace or electrical got wet, and whether moisture is hiding where you can't dry it. This guide gives a clear line between the two so you can make the call quickly.",
+    "intro": "Some flooded basements are a reasonable DIY job; many are not. The deciding factors aren't about confidence or tools, they're about the water category, how deep and how long, whether the furnace or electrical got wet, and whether moisture is hiding where you can't dry it. This guide gives a clear line between the two so you can make the call quickly.",
     "sections": [
       {
         "h": "When DIY can be reasonable",
@@ -191,7 +191,7 @@
           "items": [
             "Clean water (Category 1) from a known source such as a supply line.",
             "A small area, shallow water, and only a few hours of exposure.",
-            "Unfinished space — concrete and limited porous materials.",
+            "Unfinished space, concrete and limited porous materials.",
             "No electrical equipment or HVAC in contact with the water."
           ]
         }
@@ -199,12 +199,12 @@
       {
         "h": "When to call a professional",
         "body": [
-          "The situation crosses into professional territory when safety, contamination, or hidden moisture enters the picture — and those are common in basement floods."
+          "The situation crosses into professional territory when safety, contamination, or hidden moisture enters the picture, and those are common in basement floods."
         ],
         "list": {
           "ordered": false,
           "items": [
-            "Any sewage or storm water — treated as contaminated (Category 2 or 3).",
+            "Any sewage or storm water, treated as contaminated (Category 2 or 3).",
             "Deep water, or water that sat long enough to soak materials.",
             "A finished basement with drywall, carpet, insulation or flooring.",
             "The furnace, electrical panel or ductwork got wet.",
@@ -215,7 +215,7 @@
       {
         "h": "The real gap: verification, not effort",
         "body": [
-          "The hardest part of a flooded basement to DIY isn't removing water — it's confirming the structure is actually dry. A shop vacuum and rented fans can dry a surface, but without moisture readings there is no way to know the subfloor, wall cavity or slab underneath is dry. This is why trapped moisture turns into mold and odor weeks later, and it's the core of [[structural-drying-dehumidification|structural drying]] and [[basement-moisture-detection|moisture detection]].",
+          "The hardest part of a flooded basement to DIY isn't removing water, it's confirming the structure is actually dry. A shop vacuum and rented fans can dry a surface, but without moisture readings there is no way to know the subfloor, wall cavity or slab underneath is dry. This is why trapped moisture turns into mold and odor weeks later, and it's the core of [[structural-drying-dehumidification|structural drying]] and [[basement-moisture-detection|moisture detection]].",
           "A homeowner comparing a professional drying quote against equipment rental is really comparing documented, verified drying against hoping the surface drying was enough. That's the trade-off to weigh, discussed further in [[blog:water-under-basement-flooring|water under basement flooring]]."
         ]
       },
@@ -229,7 +229,7 @@
     "faqs": [
       { "q": "Can I clean up a flooded basement myself?", "a": "Sometimes. A small, clean-water spill in an unfinished space, caught within hours and with no electrical or HVAC contact, can be a reasonable DIY job. Contaminated water, deep or long-standing water, a finished basement, or wet electrical/HVAC equipment are reasons to call a professional." },
       { "q": "What's the risk of cleaning a flooded basement myself?", "a": "The main risk after safety is hidden moisture. Surface drying with fans doesn't confirm the subfloor, wall cavity or slab is dry, and trapped moisture causes mold and odor later. Professionals verify drying with moisture readings against a dry standard." },
-      { "q": "When should I absolutely not clean a flooded basement myself?", "a": "When electricity may be in contact with the water, when fuel oil is floating on it, or when the water is sewage. These are safety hard-stops — stay out of the water and call for help." }
+      { "q": "When should I absolutely not clean a flooded basement myself?", "a": "When electricity may be in contact with the water, when fuel oil is floating on it, or when the water is sewage. These are safety hard-stops, stay out of the water and call for help." }
     ],
     "relatedServices": ["structural-drying-dehumidification", "basement-moisture-detection", "flood-water-removal"],
     "relatedBlogs": ["what-to-do-when-basement-floods", "is-basement-floodwater-dangerous"]
@@ -241,7 +241,7 @@
     "metaDescription": "A failed sump pump is a leading cause of basement flooding. Learn why it happens, how the cleanup differs, the power-outage connection, and how insurance treats it.",
     "category": "Causes",
     "date": "2026-11-27",
-    "intro": "A sump pump failure is one of the most common ways a basement floods — often during the exact storm the pump was meant to handle. The cleanup itself follows the standard extraction-and-drying sequence, but a few things about sump failures are distinct: the power-outage connection, the hidden water under flooring it tends to leave, and how insurance treats it differently from other causes.",
+    "intro": "A sump pump failure is one of the most common ways a basement floods, often during the exact storm the pump was meant to handle. The cleanup itself follows the standard extraction-and-drying sequence, but a few things about sump failures are distinct: the power-outage connection, the hidden water under flooring it tends to leave, and how insurance treats it differently from other causes.",
     "sections": [
       {
         "h": "Why sump pumps fail when you need them most",
@@ -272,7 +272,7 @@
       }
     ],
     "faqs": [
-      { "q": "My basement flooded after a power outage — was it the sump pump?", "a": "Very likely. A standard sump pump needs power, so an outage during a storm stops it exactly when groundwater is surging. A battery backup or water-powered backup pump is what keeps it running through an outage." },
+      { "q": "My basement flooded after a power outage, was it the sump pump?", "a": "Very likely. A standard sump pump needs power, so an outage during a storm stops it exactly when groundwater is surging. A battery backup or water-powered backup pump is what keeps it running through an outage." },
       { "q": "Is water from a sump pump failure contaminated?", "a": "It's groundwater, so it is generally treated as contaminated (Category 2 or 3) depending on what it contacted. That affects which materials can be saved and how the area is cleaned." },
       { "q": "Does insurance cover sump pump failure flooding?", "a": "Usually only with a specific sump-overflow or water-backup endorsement. It is commonly excluded from base homeowners coverage, and the exact answer depends on your policy and how the water entered." }
     ],
@@ -283,7 +283,7 @@
   "what-to-remove-after-basement-flood": {
     "title": "What to Remove After a Basement Flood (and What You Can Keep)",
     "h1": "What to Remove After a Basement Flood",
-    "metaDescription": "A material-by-material guide to what usually has to be removed after a basement flood — drywall, insulation, carpet, flooring — and what can often be saved.",
+    "metaDescription": "A material-by-material guide to what usually has to be removed after a basement flood, drywall, insulation, carpet, flooring, and what can often be saved.",
     "category": "Material salvage",
     "date": "2026-11-27",
     "intro": "After a basement flood, the hardest decisions are about materials: what has to come out and what can be dried and kept. The answer isn't the same for every material, and it changes with the water category. This guide goes material by material, because 'remove everything' wastes salvageable items and 'dry everything' traps contamination and moisture.",
@@ -292,7 +292,7 @@
         "h": "The two questions that decide everything",
         "body": [
           "For any material, two questions settle it: is it porous, and did it contact contaminated water? A non-porous surface touched by clean water can usually be cleaned and kept. A porous material soaked by contaminated water usually has to go, because disinfecting the surface doesn't decontaminate the inside.",
-          "Time is the third factor. Even clean water, left long enough, saturates porous materials past the point of saving them — which is why the EPA's 24–48 hour drying window matters."
+          "Time is the third factor. Even clean water, left long enough, saturates porous materials past the point of saving them, which is why the EPA's 24-48 hour drying window matters."
         ]
       },
       {
@@ -303,15 +303,15 @@
         "list": {
           "ordered": false,
           "items": [
-            "Drywall — often removed when it wicked contaminated water or stayed wet; cut above the water line (a flood cut). See [[basement-water-damaged-material-removal|material removal]].",
-            "Fiberglass insulation — frequently removed when saturated or contaminated; it holds water and loses function.",
-            "Carpet — sometimes saved after clean water caught quickly; removed after gray/black water. See [[basement-carpet-padding-restoration|carpet restoration]].",
-            "Carpet padding — usually removed; it's absorbent and sits against the floor.",
-            "Laminate flooring — usually removed once the core swells; see [[basement-flooring-subfloor-restoration|flooring restoration]].",
-            "Vinyl plank (LVP) — surface may survive, but can trap water beneath; often lifted to dry the subfloor.",
-            "Concrete slab — not removed; it's cleaned and dried, though it holds moisture longer than it looks.",
-            "Wood framing — often dried in place if structurally sound and clean; assessed, not automatically removed.",
-            "Upholstered furniture & belongings — judged item by item; see [[basement-contents-restoration|contents restoration]]."
+            "Drywall, often removed when it wicked contaminated water or stayed wet; cut above the water line (a flood cut). See [[basement-water-damaged-material-removal|material removal]].",
+            "Fiberglass insulation, frequently removed when saturated or contaminated; it holds water and loses function.",
+            "Carpet, sometimes saved after clean water caught quickly; removed after gray/black water. See [[basement-carpet-padding-restoration|carpet restoration]].",
+            "Carpet padding, usually removed; it's absorbent and sits against the floor.",
+            "Laminate flooring, usually removed once the core swells; see [[basement-flooring-subfloor-restoration|flooring restoration]].",
+            "Vinyl plank (LVP), surface may survive, but can trap water beneath; often lifted to dry the subfloor.",
+            "Concrete slab, not removed; it's cleaned and dried, though it holds moisture longer than it looks.",
+            "Wood framing, often dried in place if structurally sound and clean; assessed, not automatically removed.",
+            "Upholstered furniture & belongings, judged item by item; see [[basement-contents-restoration|contents restoration]]."
           ]
         }
       },
@@ -337,19 +337,19 @@
     "metaDescription": "A dry-looking floor can hide a wet subfloor. Learn how water gets trapped under vinyl plank, laminate and tile, how it's detected, and when the floor has to come up.",
     "category": "Hidden damage",
     "date": "2026-11-27",
-    "intro": "One of the most common — and most missed — problems after a basement flood is water trapped under the flooring. A floor can look and feel completely dry on top while the subfloor beneath it stays soaked. Because water-resistant surfaces like vinyl plank actually trap water underneath, 'the floor looks fine' is not evidence the assembly is dry. Here's how to tell, and what the options are.",
+    "intro": "One of the most common, and most missed, problems after a basement flood is water trapped under the flooring. A floor can look and feel completely dry on top while the subfloor beneath it stays soaked. Because water-resistant surfaces like vinyl plank actually trap water underneath, 'the floor looks fine' is not evidence the assembly is dry. Here's how to tell, and what the options are.",
     "sections": [
       {
         "h": "How water gets under a 'waterproof' floor",
         "body": [
           "Water-resistant flooring resists water from above, not from the edges and seams. In a flood, water travels around the perimeter of the room, through seams, and up from the slab, then sits between the flooring and the subfloor. The same surface that kept water off the top now keeps trapped water from evaporating.",
-          "This is why a sump overflow or a slow leak can leave a floor that feels dry over a subfloor that's holding water — the scenario behind countless 'do I need to pull up my floor?' questions."
+          "This is why a sump overflow or a slow leak can leave a floor that feels dry over a subfloor that's holding water, the scenario behind countless 'do I need to pull up my floor?' questions."
         ]
       },
       {
         "h": "How it's detected",
         "body": [
-          "You usually can't confirm trapped water by looking. It's found with [[basement-moisture-detection|moisture detection]] — moisture meters read the subfloor through or around the flooring, and readings are compared to a dry standard elsewhere. A thermal camera can flag a suspicious area, but it shows temperature, not water, so a meter confirms it.",
+          "You usually can't confirm trapped water by looking. It's found with [[basement-moisture-detection|moisture detection]], moisture meters read the subfloor through or around the flooring, and readings are compared to a dry standard elsewhere. A thermal camera can flag a suspicious area, but it shows temperature, not water, so a meter confirms it.",
           "If readings show the subfloor is wet, leaving the floor down seals the moisture in. That's when a section may need to be lifted."
         ]
       },
@@ -371,7 +371,7 @@
           {
             "h3": "Why this matters so much",
             "body": [
-              "New flooring laid over a subfloor that was never actually dry is the classic recurring-problem scenario: odor, warping and mold months later. Confirming the subfloor is dry — with readings, not appearance — before closing it up is the whole point of [[basement-flooring-subfloor-restoration|flooring and subfloor restoration]]."
+              "New flooring laid over a subfloor that was never actually dry is the classic recurring-problem scenario: odor, warping and mold months later. Confirming the subfloor is dry, with readings, not appearance, before closing it up is the whole point of [[basement-flooring-subfloor-restoration|flooring and subfloor restoration]]."
             ]
           }
         ]
@@ -392,7 +392,7 @@
     "metaDescription": "What to ask a flood cleanup company before you hire: moisture documentation, written scope, the standard they work to, and the red flags that signal trouble.",
     "category": "Hiring",
     "date": "2026-11-27",
-    "intro": "After a flood you're hiring under pressure, which is exactly when bad decisions get made. The companies worth hiring have a few things in common — they document moisture, they put the scope in writing, and they can explain what they're doing and why. This guide gives the questions to ask and the red flags to walk away from, so you can judge a company on substance rather than on who answers the phone fastest.",
+    "intro": "After a flood you're hiring under pressure, which is exactly when bad decisions get made. The companies worth hiring have a few things in common, they document moisture, they put the scope in writing, and they can explain what they're doing and why. This guide gives the questions to ask and the red flags to walk away from, so you can judge a company on substance rather than on who answers the phone fastest.",
     "sections": [
       {
         "h": "The questions that actually matter",
@@ -414,7 +414,7 @@
       {
         "h": "Why moisture documentation is the dividing line",
         "body": [
-          "The clearest signal of a professional is whether they measure and document drying. A company that sets fans and leaves without readings has no way to prove the basement is dry — and you have no way to dispute a charge or confirm completion. Documented moisture readings against a dry standard are what [[structural-drying-dehumidification|structural drying]] is built on, and they're what protect you later.",
+          "The clearest signal of a professional is whether they measure and document drying. A company that sets fans and leaves without readings has no way to prove the basement is dry, and you have no way to dispute a charge or confirm completion. Documented moisture readings against a dry standard are what [[structural-drying-dehumidification|structural drying]] is built on, and they're what protect you later.",
           "Disputes in restoration almost always trace back to missing documentation: unexplained equipment-day charges, work that didn't match the loss, and no record of what was actually dried."
         ]
       },
@@ -443,7 +443,7 @@
     ],
     "faqs": [
       { "q": "What should I ask a flood cleanup company before hiring?", "a": "Ask whether they take moisture readings and provide a drying log, whether you'll get a written scope before removal, what standard they work to (IICRC S500 is the recognized one), how they decide what to remove versus dry, and how changes and equipment charges are handled." },
-      { "q": "What's the biggest red flag with a water mitigation company?", "a": "No documentation. A company that won't provide moisture readings, a drying log, or a written scope has no way to prove the basement is dry or justify charges — and that's where most restoration disputes come from." },
+      { "q": "What's the biggest red flag with a water mitigation company?", "a": "No documentation. A company that won't provide moisture readings, a drying log, or a written scope has no way to prove the basement is dry or justify charges, and that's where most restoration disputes come from." },
       { "q": "Should one company do both cleanup and reconstruction?", "a": "Either can work, but get it in writing. Mitigation and reconstruction are usually separate phases; knowing whether your company handles one or both avoids a gap after the drying equipment is removed." }
     ],
     "relatedServices": ["structural-drying-dehumidification", "basement-moisture-detection", "basement-flood-damage-reconstruction"],
@@ -453,10 +453,10 @@
   "is-basement-floodwater-dangerous": {
     "title": "Is Basement Floodwater Dangerous? Electrical, Contamination and Structural Risks",
     "h1": "Is Basement Floodwater Dangerous?",
-    "metaDescription": "Basement floodwater can carry electrical, contamination and structural hazards. Learn the real risks — and when it is not safe to enter a flooded basement.",
+    "metaDescription": "Basement floodwater can carry electrical, contamination and structural hazards. Learn the real risks, and when it is not safe to enter a flooded basement.",
     "category": "Safety",
     "date": "2026-11-27",
-    "intro": "Yes — basement floodwater can be dangerous, and the danger is usually not obvious by looking. The three risks that matter most are electricity, contamination, and, in deep flooding, structural pressure on the foundation. Knowing which applies tells you whether it's safe to enter at all, which is the most important decision in the first minutes of a flood.",
+    "intro": "Yes, basement floodwater can be dangerous, and the danger is usually not obvious by looking. The three risks that matter most are electricity, contamination, and, in deep flooding, structural pressure on the foundation. Knowing which applies tells you whether it's safe to enter at all, which is the most important decision in the first minutes of a flood.",
     "sections": [
       {
         "h": "Electrical hazard: the first thing to rule out",
@@ -468,20 +468,20 @@
       {
         "h": "Contamination: don't trust clear water",
         "body": [
-          "Floodwater can carry sewage, chemicals and other harmful substances, and the EPA warns not to assume water is safe just because it looks clear. The source tells you the risk: a clean supply line is Category 1, but storm water, groundwater and sewer backups are Category 2 or 3 — contaminated — and are kept away from skin, and away from children and pets.",
+          "Floodwater can carry sewage, chemicals and other harmful substances, and the EPA warns not to assume water is safe just because it looks clear. The source tells you the risk: a clean supply line is Category 1, but storm water, groundwater and sewer backups are Category 2 or 3, contaminated, and are kept away from skin, and away from children and pets.",
           "A specific, serious case: if fuel oil is floating on the water (possible when a basement has an oil tank), health departments warn against removing the water yourself. That combines contamination with a fire hazard and calls for professional handling, as covered under [[basement-sewage-backup-cleanup|sewage backup cleanup]]."
         ]
       },
       {
         "h": "Structural pressure in deep flooding",
         "body": [
-          "The third risk is less known. When a basement is deeply flooded and the soil outside is saturated, the water inside is partly balancing the pressure pushing on the foundation walls. Pumping it out too fast removes that balance and can crack or collapse the walls. Deep flooding is pumped down gradually, and assessment comes before aggressive pumping — detailed on the [[basement-storm-flood-cleanup|storm flood cleanup]] page."
+          "The third risk is less known. When a basement is deeply flooded and the soil outside is saturated, the water inside is partly balancing the pressure pushing on the foundation walls. Pumping it out too fast removes that balance and can crack or collapse the walls. Deep flooding is pumped down gradually, and assessment comes before aggressive pumping, detailed on the [[basement-storm-flood-cleanup|storm flood cleanup]] page."
         ]
       },
       {
         "h": "Other hazards to keep in mind",
         "body": [
-          "Two more: never run a gasoline generator or pump indoors — the CDC advises keeping them well away from doors, windows and vents because of carbon monoxide — and don't switch on a furnace or HVAC system that got wet until it's inspected. When in doubt, the safe move is to stay out and call for help on a 24/7 line."
+          "Two more: never run a gasoline generator or pump indoors, the CDC advises keeping them well away from doors, windows and vents because of carbon monoxide, and don't switch on a furnace or HVAC system that got wet until it's inspected. When in doubt, the safe move is to stay out and call for help on a 24/7 line."
         ]
       }
     ],
@@ -500,39 +500,39 @@
     "metaDescription": "Basement flood cleanup time depends on extraction, drying and reconstruction. Learn why drying is measured in days, verified with readings, and why reconstruction takes longer.",
     "category": "Timelines",
     "date": "2026-11-27",
-    "intro": "Flooded basement cleanup doesn't have a single timeline, because it's really three phases with very different clocks: water removal (hours), structural drying (days, verified by readings), and reconstruction (longer, and often separate). The honest answer to 'how long' is that drying ends when moisture readings hit a target, not on a fixed date — but here's how the phases usually stack up.",
+    "intro": "Flooded basement cleanup doesn't have a single timeline, because it's really three phases with very different clocks: water removal (hours), structural drying (days, verified by readings), and reconstruction (longer, and often separate). The honest answer to 'how long' is that drying ends when moisture readings hit a target, not on a fixed date, but here's how the phases usually stack up.",
     "sections": [
       {
-        "h": "Phase 1: Water removal — hours",
+        "h": "Phase 1: Water removal, hours",
         "body": [
           "Extracting standing water is usually the fastest phase, often done in hours once it's safe and the equipment is on site. But removing the water is not the same as drying the basement, so this phase is the start of the clock, not the end. It hands off to [[flood-water-removal|water removal]] and then drying."
         ]
       },
       {
-        "h": "Phase 2: Structural drying — days, measured not guessed",
+        "h": "Phase 2: Structural drying, days, measured not guessed",
         "body": [
-          "Drying is where most of the time goes, and it's the phase people most want to rush. Many basements take several days of monitored drying, but the real answer is that drying is complete when moisture readings in the affected materials reach a target compared to a dry standard — not when a set number of days has passed.",
+          "Drying is where most of the time goes, and it's the phase people most want to rush. Many basements take several days of monitored drying, but the real answer is that drying is complete when moisture readings in the affected materials reach a target compared to a dry standard, not when a set number of days has passed.",
           "The variables are how much water there was, how long materials stayed wet, the materials themselves, and the environment. A saturated subfloor or concrete slab holds moisture longer than drywall, which is why [[structural-drying-dehumidification|structural drying]] is tracked with daily readings rather than a calendar."
         ]
       },
       {
-        "h": "Phase 3: Reconstruction — the longer tail",
+        "h": "Phase 3: Reconstruction, the longer tail",
         "body": [
-          "If materials were removed, rebuilding them is usually the longest phase, and it's typically separate from the emergency work. [[basement-flood-damage-reconstruction|Reconstruction]] can't start until the structure is verified dry, and its length depends on how much was removed — from patching a flood cut to re-drywalling, re-flooring and refinishing a whole basement.",
+          "If materials were removed, rebuilding them is usually the longest phase, and it's typically separate from the emergency work. [[basement-flood-damage-reconstruction|Reconstruction]] can't start until the structure is verified dry, and its length depends on how much was removed, from patching a flood cut to re-drywalling, re-flooring and refinishing a whole basement.",
           "This is why a 'quick' flood cleanup and a 'long' one can both be accurate: the drying may finish in days while the rebuild stretches on."
         ]
       },
       {
         "h": "Why faster isn't always better",
         "body": [
-          "Rushing drying is how trapped moisture, odor and mold get sealed into a basement. The 24–48 hour window the EPA points to is about starting drying promptly to limit mold — not a promise that everything is dry by hour 48. Completion based on readings, not speed, is what prevents the problems covered in [[blog:water-under-basement-flooring|water under basement flooring]]."
+          "Rushing drying is how trapped moisture, odor and mold get sealed into a basement. The 24-48 hour window the EPA points to is about starting drying promptly to limit mold, not a promise that everything is dry by hour 48. Completion based on readings, not speed, is what prevents the problems covered in [[blog:water-under-basement-flooring|water under basement flooring]]."
         ]
       }
     ],
     "faqs": [
-      { "q": "How long does it take to dry a flooded basement?", "a": "Often several days of monitored drying, but the real answer is that drying is complete when moisture readings reach a target compared to a dry standard — not on a fixed date. Time depends on how much water there was, how long materials were wet, the materials, and the environment." },
-      { "q": "Why does drying take days when the water is already gone?", "a": "Because removing standing water doesn't dry the materials. Drywall, subfloor, framing and concrete hold moisture after the visible water is gone, and that has to be evaporated out and verified with readings — which takes days, not hours." },
-      { "q": "How long until my basement is fully rebuilt?", "a": "Reconstruction is usually the longest phase and is separate from cleanup. It can't start until the basement is verified dry, and its length depends on how much was removed — from a small flood-cut patch to refinishing an entire basement." }
+      { "q": "How long does it take to dry a flooded basement?", "a": "Often several days of monitored drying, but the real answer is that drying is complete when moisture readings reach a target compared to a dry standard, not on a fixed date. Time depends on how much water there was, how long materials were wet, the materials, and the environment." },
+      { "q": "Why does drying take days when the water is already gone?", "a": "Because removing standing water doesn't dry the materials. Drywall, subfloor, framing and concrete hold moisture after the visible water is gone, and that has to be evaporated out and verified with readings, which takes days, not hours." },
+      { "q": "How long until my basement is fully rebuilt?", "a": "Reconstruction is usually the longest phase and is separate from cleanup. It can't start until the basement is verified dry, and its length depends on how much was removed, from a small flood-cut patch to refinishing an entire basement." }
     ],
     "relatedServices": ["structural-drying-dehumidification", "basement-flood-damage-reconstruction", "flood-water-removal"],
     "relatedBlogs": ["flooded-basement-cleanup-cost", "water-under-basement-flooring"]

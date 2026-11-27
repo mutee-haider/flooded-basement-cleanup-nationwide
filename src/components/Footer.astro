@@ -7,7 +7,7 @@ const year = new Date().getFullYear();
 <footer class="site-footer">
   <div class="container footer-grid">
     <div>
-      <img src="/images/logo-light.svg" alt={`${site.name} logo`} width="160" height="42" class="footer-logo" />
+      <a href="/" class="footer-brand">{site.name}</a>
       <p>Flooded basement cleanup and water damage restoration help across the United States, from emergency extraction through drying, sanitization and reconstruction.</p>
       <a href={site.phoneHref} class="btn btn-call">📞 {site.phone}</a>
       <p class="footer-hours">24/7 emergency line</p>
@@ -51,7 +51,7 @@ const year = new Date().getFullYear();
 <style>
   .site-footer { background: var(--color-dark); color: #cbd5e1; padding: var(--space-16) 0 var(--space-6); }
   .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: var(--space-8); margin-bottom: var(--space-8); }
-  .footer-logo { height: 42px; width: auto; margin-bottom: var(--space-4); }
+  .footer-brand { display: inline-block; font-size: 1.3rem; font-weight: 800; color: #fff; margin-bottom: var(--space-4); text-decoration: none; }
   .site-footer h4 { color: #fff; margin-bottom: var(--space-4); }
   .site-footer a { color: #cbd5e1; }
   .site-footer a:hover { color: #fff; }

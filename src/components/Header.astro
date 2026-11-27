@@ -4,10 +4,17 @@ const path = Astro.url.pathname;
 const isActive = (href) => (href === "/" ? path === "/" : path.startsWith(href));
 ---
 
+<div class="callbar">
+  <div class="container">
+    <span class="callbar-note">24/7 emergency flooded basement cleanup help, anywhere in the United States</span>
+    <span>Call now: <a href={site.phoneHref}>{site.phone}</a></span>
+  </div>
+</div>
+
 <header class="site-header">
   <div class="container header-inner">
-    <a href="/" class="logo" aria-label={`${site.name} — flooded basement cleanup`}>
-      <img src="/images/logo.svg" alt={`${site.name} logo`} width="150" height="40" />
+    <a href="/" class="logo" aria-label={`${site.name}, flooded basement cleanup`}>
+      <img src="/images/mh-basement-flood-cleanup-logo.webp" alt={`${site.name} logo`} width="150" height="48" />
     </a>
 
     <nav class="main-nav" aria-label="Primary">
@@ -18,8 +25,8 @@ const isActive = (href) => (href === "/" ? path === "/" : path.startsWith(href))
       </ul>
     </nav>
 
-    <a href={site.phoneHref} class="btn btn-call header-cta" aria-label={`Call ${site.phone} for 24/7 flooded basement cleanup`}>
-      <span class="call-icon" aria-hidden="true">📞</span> {site.phone}
+    <a href={site.phoneHref} class="btn btn-call header-cta" aria-label={`Call ${site.phone}`}>
+      <span aria-hidden="true">📞</span> {site.phone}
     </a>
 
     <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false" id="menuToggle">☰</button>
@@ -27,17 +34,16 @@ const isActive = (href) => (href === "/" ? path === "/" : path.startsWith(href))
 </header>
 
 <style>
-  .site-header { background: #fff; border-bottom: 1px solid var(--color-border); position: sticky; top: 0; z-index: 50; }
+  .site-header { background: #fff; border-bottom: 1px solid var(--color-border); position: sticky; top: 0; z-index: 50; box-shadow: var(--shadow-sm); }
   .header-inner { display: flex; align-items: center; justify-content: space-between; padding: var(--space-3) var(--space-6); gap: var(--space-4); }
   .logo { display: flex; align-items: center; }
-  .logo img { height: 40px; width: auto; }
+  .logo img { height: 48px; width: auto; }
   .main-nav ul { display: flex; gap: var(--space-6); }
-  .main-nav a { color: var(--color-text); font-weight: 500; padding: var(--space-2) 0; border-bottom: 2px solid transparent; }
+  .main-nav a { color: var(--color-navy); font-weight: 600; padding: var(--space-2) 0; border-bottom: 2px solid transparent; font-size: 0.97rem; }
   .main-nav a:hover, .main-nav a.active { color: var(--color-primary); border-bottom-color: var(--color-primary); text-decoration: none; }
   .header-cta { white-space: nowrap; }
-  .call-icon { font-size: 0.95em; }
-  .menu-toggle { display: none; background: none; border: none; font-size: 1.5rem; cursor: pointer; color: var(--color-dark); }
-  @media (max-width: 900px) {
+  .menu-toggle { display: none; background: none; border: none; font-size: 1.5rem; cursor: pointer; color: var(--color-navy); }
+  @media (max-width: 960px) {
     .main-nav { display: none; position: absolute; top: 100%; left: 0; right: 0; background: #fff; border-bottom: 1px solid var(--color-border); padding: var(--space-4) var(--space-6); }
     .main-nav.open { display: block; }
     .main-nav ul { flex-direction: column; gap: var(--space-3); }

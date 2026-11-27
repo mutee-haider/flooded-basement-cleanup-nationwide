@@ -1,33 +1,41 @@
 ---
 import site from "@data/site.json";
 export interface Props {
+  eyebrow?: string;
   heading?: string;
   subheading?: string;
-  showBadges?: boolean;
+  image?: string;
+  imageAlt?: string;
 }
 const {
-  heading = site.tagline,
-  subheading = "A flooded basement gets worse by the hour. Reach a 24/7 flood cleanup line for emergency water extraction, structural drying, sanitization and reconstruction help — anywhere in the United States.",
-  showBadges = true,
+  eyebrow = "24/7 Emergency Water Damage Response",
+  heading = "Flooded Basement Cleanup & Water Damage Restoration",
+  subheading = "A flooded basement gets worse by the hour. Get emergency water extraction, structural drying, sanitization and reconstruction help, anywhere in the United States.",
+  image = "/images/basement-flood-cleanup-air-movers.webp",
+  imageAlt = "Professional air movers and a dehumidifier drying a flooded basement",
 } = Astro.props;
 ---
 
 <section class="hero">
-  <div class="container">
-    <h1>{heading}</h1>
-    <p class="lead">{subheading}</p>
-    <div class="hero-cta">
-      <a href={site.phoneHref} class="btn btn-call btn-lg">📞 Call {site.phone}</a>
-      <a href="/services/" class="btn btn-secondary btn-lg">See all cleanup services</a>
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <span class="eyebrow">{eyebrow}</span>
+      <h1>{heading}</h1>
+      <p class="lead">{subheading}</p>
+      <div class="hero-cta hero-cta-row">
+        <a href={site.phoneHref} class="btn btn-call btn-lg">📞 Call {site.phone}</a>
+        <a href="/services/" class="btn btn-ghost btn-lg">See all services</a>
+      </div>
+      <p class="hero-callnote">24/7 emergency line · water extraction, drying, sanitization and reconstruction</p>
     </div>
-    <p class="hero-callnote">24/7 emergency line · Speak to a flood cleanup specialist now</p>
-    {showBadges && (
-      <ul class="hero-badges">
-        {site.trustBadges.map((b) => <li>✓ {b}</li>)}
-      </ul>
-    )}
+    <div class="hero-media">
+      <img src={image} alt={imageAlt} width="620" height="465" loading="eager" fetchpriority="high" />
+    </div>
   </div>
 </section>
 <style>
-  .hero-callnote { color: #dbeafe; font-size: 0.95rem; margin-top: -0.5rem; margin-bottom: var(--space-8); }
+  .hero-cta-row { display: flex; gap: var(--space-4); flex-wrap: wrap; margin-bottom: var(--space-4); }
+  .btn-ghost { background: transparent; color: #fff; border-color: rgba(255,255,255,.55); }
+  .btn-ghost:hover { background: #fff; color: var(--color-navy); }
+  .hero-callnote { color: #aebfd4; font-size: 0.92rem; margin: 0; }
 </style>

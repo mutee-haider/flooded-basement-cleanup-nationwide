@@ -1,44 +1,41 @@
 :root {
-  /* Brand */
-  --color-primary: #0a66c2;
-  --color-primary-dark: #084b94;
-  --color-primary-light: #f0f6ff;
-  --color-accent: #e63946;
+  /* Brand, deep navy system */
+  --color-navy: #0f2742;
+  --color-navy-700: #163352;
+  --color-navy-600: #1d4268;
+  --color-primary: #15598f;
+  --color-primary-dark: #0e436d;
+  --color-primary-light: #eaf2fa;
+  --color-accent: #e24a2c;
+  --color-accent-dark: #c43c20;
 
   /* Neutrals */
-  --color-dark: #0d1b2a;
-  --color-text: #1a2332;
-  --color-text-muted: #475569;
-  --color-border: #e2e8f0;
+  --color-dark: #0f2742;
+  --color-text: #1f2a37;
+  --color-text-muted: #51607a;
+  --color-border: #dde5ef;
   --color-bg: #ffffff;
-  --color-bg-alt: #f5f8fb;
-  --color-bg-soft: #f1f5f9;
+  --color-bg-alt: #f2f6fb;
+  --color-bg-soft: #e9f0f8;
+  --color-navy-tint: #eef3f9;
 
   /* Typography */
-  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
   --font-serif: Georgia, "Times New Roman", serif;
 
   /* Spacing */
-  --space-1: 0.25rem;
-  --space-2: 0.5rem;
-  --space-3: 0.75rem;
-  --space-4: 1rem;
-  --space-6: 1.5rem;
-  --space-8: 2rem;
-  --space-12: 3rem;
-  --space-16: 4rem;
-  --space-20: 5rem;
+  --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem; --space-4: 1rem;
+  --space-6: 1.5rem; --space-8: 2rem; --space-12: 3rem; --space-16: 4rem; --space-20: 5rem;
 
   /* Layout */
   --container-max: 1180px;
   --radius: 8px;
-  --radius-lg: 12px;
+  --radius-lg: 14px;
 
   /* Shadows */
-  --shadow-sm: 0 1px 3px rgba(13, 27, 42, 0.08);
-  --shadow: 0 4px 12px rgba(13, 27, 42, 0.08);
-  --shadow-lg: 0 10px 25px rgba(13, 27, 42, 0.12);
+  --shadow-sm: 0 1px 3px rgba(15, 39, 66, 0.08);
+  --shadow: 0 6px 18px rgba(15, 39, 66, 0.10);
+  --shadow-lg: 0 16px 40px rgba(15, 39, 66, 0.16);
 
-  /* Transition */
   --transition: 0.2s ease;
 }
