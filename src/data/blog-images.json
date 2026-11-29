@@ -8,5 +8,13 @@
   "water-under-basement-flooring": { "image": "/images/wet-carpet-moisture-testing.webp", "alt": "Moisture testing to find water trapped under basement flooring" },
   "how-to-choose-water-mitigation-company": { "image": "/images/psychrometer-and-moisture-meter.webp", "alt": "A psychrometer and moisture meter used to document drying" },
   "is-basement-floodwater-dangerous": { "image": "/images/basement-sewage-contamination.webp", "alt": "Contaminated basement floodwater, which can carry health hazards" },
-  "how-long-does-basement-flood-cleanup-take": { "image": "/images/basement-moisture-monitoring.webp", "alt": "Daily moisture monitoring that determines when drying is complete" }
+  "how-long-does-basement-flood-cleanup-take": { "image": "/images/basement-moisture-monitoring.webp", "alt": "Daily moisture monitoring that determines when drying is complete" },
+  "basement-mold-after-flooding": { "image": "/images/damp-basement-corner-mold.webp", "alt": "Mold growing in a damp basement corner after a flood" },
+  "how-to-prevent-basement-flooding": { "image": "/images/basement-foundation-water-intrusion.webp", "alt": "Water intruding at a basement foundation, the kind of entry prevention targets" },
+  "water-damage-categories-explained": { "image": "/images/basement-sewage-contamination.webp", "alt": "Contaminated basement water, an example of Category 3 black water" },
+  "how-to-get-rid-of-musty-basement-smell": { "image": "/images/wall-moisture-inspection.webp", "alt": "Inspecting a basement wall for the moisture source behind a musty smell" },
+  "how-to-file-water-damage-insurance-claim": { "image": "/images/water-damaged-basement-baseboards.webp", "alt": "Documenting water-damaged basement baseboards for an insurance claim" },
+  "burst-pipe-basement-flood": { "image": "/images/burst-pipe-water-spray.webp", "alt": "Water spraying from a burst pipe, a common basement flooding cause" },
+  "basement-flooded-after-heavy-rain": { "image": "/images/flooded-basement-conditions.webp", "alt": "A basement flooded with outside water after heavy rain" },
+  "how-to-dry-out-a-flooded-basement": { "image": "/images/basement-drying-equipment-setup.webp", "alt": "Drying equipment set up to dry out a flooded basement" }
 }

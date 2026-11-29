@@ -536,5 +536,463 @@
     ],
     "relatedServices": ["structural-drying-dehumidification", "basement-flood-damage-reconstruction", "flood-water-removal"],
     "relatedBlogs": ["flooded-basement-cleanup-cost", "water-under-basement-flooring"]
+  },
+
+  "basement-mold-after-flooding": {
+    "title": "Mold After a Basement Flood: Timeline, Risks and What to Do",
+    "h1": "Mold After a Basement Flood",
+    "metaDescription": "How fast mold grows after a basement flood, the health risks, which materials can be saved, and when to call a professional. The first 24 to 48 hours decide it.",
+    "category": "Mold & health",
+    "date": "2026-11-29",
+    "intro": "Mold can begin growing within 24 to 48 hours of a basement flood, which is why those first two days decide whether water damage turns into a mold problem. The EPA and the IICRC both point to that window, and the single most reliable way to prevent mold is to dry the affected materials inside it. Everything below follows from that one fact.",
+    "sections": [
+      {
+        "h": "How fast mold grows after a flood",
+        "body": [
+          "Under the right conditions, mold starts colonizing damp materials within 24 to 48 hours, and in warm, humid spaces it can begin even faster. The EPA is direct about it: if a flooded area cannot be dried within roughly 24 to 48 hours, mold growth should be assumed rather than hoped against.",
+          "There is also a hard line for porous materials. Items that stay saturated beyond about 48 hours are often not worth drying, because microbial growth becomes very likely, and the EPA recommends discarding many saturated porous materials rather than trying to save them."
+        ],
+        "table": {
+          "head": ["Time since the flood", "What is happening"],
+          "rows": [
+            ["0 to 24 hours", "Spores settle on damp surfaces and begin to germinate"],
+            ["24 to 48 hours", "Active growth generally begins (the IICRC and EPA window)"],
+            ["48 to 96 hours", "Visible growth can appear on exposed surfaces"],
+            ["Beyond 96 hours", "Growth is dense and often spreads to nearby materials"]
+          ]
+        }
+      },
+      {
+        "h": "Why basements are high risk for mold",
+        "body": [
+          "Basements combine everything mold needs: moisture, limited airflow and plenty of porous materials like drywall, carpet pad and framing. They also hide moisture well. Water sits under flooring, behind walls and in the slab long after the surface looks dry, so growth can start out of sight. That hidden moisture is exactly what [[basement-moisture-detection|moisture detection]] is for."
+        ]
+      },
+      {
+        "h": "What mold means for your materials",
+        "body": [
+          "The porous-versus-non-porous rule drives salvage decisions. Non-porous surfaces such as sealed concrete, metal and glass can usually be cleaned and kept. Porous materials that stayed wet past the 24 to 48 hour window, including drywall, fiberglass insulation and carpet padding, are frequently removed rather than dried. The material-by-material view is in [[blog:what-to-remove-after-basement-flood|what to remove after a basement flood]], and the removal itself is covered under [[basement-water-damaged-material-removal|water-damaged material removal]]."
+        ]
+      },
+      {
+        "h": "Do not spread it while cleaning",
+        "body": [
+          "One common mistake makes mold worse: pointing fans at it. The EPA warns against running fans over visible mold, because moving air scatters spores through the rest of the home. Visible growth is contained first, then addressed, which is part of [[flood-cleanup-sanitization|cleanup and sanitization]]."
+        ]
+      },
+      {
+        "h": "When to call a professional",
+        "body": [
+          "Small, clean-water dampness caught early can sometimes be dried by a careful homeowner. Larger areas, contaminated water, mold inside walls or HVAC, or growth that keeps returning are reasons to bring in help. The EPA suggests considering professional assistance when mold covers more than about 10 square feet. Drying that is verified with readings is the core of [[structural-drying-dehumidification|structural drying]]."
+        ]
+      }
+    ],
+    "faqs": [
+      { "q": "How long after a basement floods does mold grow?", "a": "Generally within 24 to 48 hours under the right conditions, and faster in warm, humid spaces. That window is why prompt drying matters more than anything else; the EPA advises assuming mold growth if a flooded area cannot be dried within roughly 24 to 48 hours." },
+      { "q": "Is mold after a basement flood dangerous?", "a": "Mold is worth addressing both because it damages materials and because it affects indoor air quality. This site does not give medical advice; if anyone in the home has health concerns, that is a question for a doctor. The practical priority is removing the moisture source and the affected materials." },
+      { "q": "Can I remove flood mold myself?", "a": "A small area of surface mold from clean water can sometimes be handled by a homeowner with proper protection. The EPA suggests considering a professional for mold covering more than about 10 square feet, and contaminated water, hidden mold or HVAC involvement are reasons to call for help." },
+      { "q": "Will drying the basement stop mold from growing?", "a": "Drying the affected materials within the 24 to 48 hour window is the most reliable way to prevent mold, but materials that were already saturated past that window, or that met contaminated water, may need removal rather than drying." }
+    ],
+    "relatedServices": ["structural-drying-dehumidification", "basement-moisture-detection", "basement-water-damaged-material-removal"],
+    "relatedBlogs": ["how-long-does-basement-flood-cleanup-take", "what-to-remove-after-basement-flood"]
+  },
+
+  "how-to-prevent-basement-flooding": {
+    "title": "How to Prevent Basement Flooding: A Homeowner's Checklist",
+    "h1": "How to Prevent Basement Flooding",
+    "metaDescription": "The fixable weak points behind most basement flooding, with a prevention checklist based on FEMA guidance: drainage, sump pump backup, backflow valves, and foundation sealing.",
+    "category": "Prevention",
+    "date": "2026-11-29",
+    "intro": "You cannot control the weather, but most basement flooding traces back to a short list of fixable weak points: where rainwater goes once it hits your property, whether the sump pump keeps running when you need it, and whether the foundation and drains can hold water back. FEMA's property-protection guidance points to the same handful of measures, and they are what actually lower the risk.",
+    "sections": [
+      {
+        "h": "Start outside: move water away from the foundation",
+        "body": [
+          "Most rain-driven basement flooding starts with water pooling against the house. Keep gutters clear, extend downspouts well away from the foundation, and make sure the ground slopes away from the walls rather than toward them. This is the cheapest and most effective first line of defense."
+        ]
+      },
+      {
+        "h": "Keep the sump pump working, even in an outage",
+        "body": [
+          "FEMA calls a sump pump an excellent defense against basement seepage and flooding. The catch is that the storms which cause flooding also cause power outages, and a standard pump stops when the power does. FEMA specifically recommends a battery backup sump pump so it keeps running through an outage. A failed pump is one of the most common flooding causes, covered in [[blog:sump-pump-failure-basement-cleanup|sump pump failure cleanup]]."
+        ]
+      },
+      {
+        "h": "Stop sewer and drain backups",
+        "body": [
+          "Water can also come up through the basement, not just in from outside. FEMA recommends installing drain plugs for basement floor drains or, better, a backflow (backwater) valve to prevent sewer backups from pushing into the basement during heavy flow."
+        ]
+      },
+      {
+        "h": "Seal the foundation and window wells",
+        "body": [
+          "Close foundation cracks with hydraulic cement or masonry caulk, which is a solid defense against seepage. Address leaky basement windows and add window-well covers where wells let in runoff."
+        ],
+        "table": {
+          "head": ["Weak point", "Prevention step"],
+          "rows": [
+            ["Gutters and downspouts", "Keep clear; extend downspouts away from the foundation"],
+            ["Ground grading", "Slope soil away from the walls"],
+            ["Sump pump", "Add a battery backup so it runs during outages"],
+            ["Floor drains", "Install a backflow valve or drain plugs"],
+            ["Foundation cracks", "Seal with hydraulic cement or masonry caulk"],
+            ["Window wells", "Add covers; reseal leaky basement windows"]
+          ]
+        }
+      },
+      {
+        "h": "When prevention is not enough",
+        "body": [
+          "No measure makes a basement flood-proof, and a severe enough storm can overwhelm any of them. If water does get in, the response steps are in [[blog:what-to-do-when-basement-floods|what to do when your basement floods]], and outside-source flooding is handled under [[basement-storm-flood-cleanup|storm flood cleanup]]."
+        ]
+      }
+    ],
+    "faqs": [
+      { "q": "What is the most common cause of basement flooding?", "a": "The common causes are heavy rain overwhelming drainage, a sump pump that fails or loses power, sewer or drain backups, and water entering through foundation cracks or window wells. Most prevention targets those specific paths." },
+      { "q": "Does a sump pump stop basement flooding?", "a": "A working sump pump is a strong defense, which FEMA endorses, but it is not a guarantee. It can be overwhelmed by extreme water or stop during a power outage, which is why a battery backup is recommended." },
+      { "q": "Will insurance cover basement flooding if I did not maintain the home?", "a": "Possibly not. Policies can exclude damage tied to neglect or lack of maintenance, and coverage also depends on the water source. See [[blog:flooded-basement-insurance-coverage|does insurance cover a flooded basement]]; your insurer determines any specific loss." }
+    ],
+    "relatedServices": ["basement-storm-flood-cleanup", "basement-moisture-detection", "flood-water-removal"],
+    "relatedBlogs": ["sump-pump-failure-basement-cleanup", "what-to-do-when-basement-floods"]
+  },
+
+  "water-damage-categories-explained": {
+    "title": "Water Damage Categories and Classes Explained (IICRC S500)",
+    "h1": "Water Damage Categories and Classes Explained",
+    "metaDescription": "The IICRC S500 water damage categories (1, 2, 3) and classes (1 to 4) in plain English, how category decides what you can keep, and why clean water turns dirty fast.",
+    "category": "How it works",
+    "date": "2026-11-29",
+    "intro": "Restoration professionals describe every water loss two ways, and both come from the IICRC S500 standard. The category says how contaminated the water is, which decides what is safe to keep. The class says how much water is present and how hard it will be to dry, which decides the drying plan. Knowing the difference explains most of what a crew does in a flooded basement.",
+    "sections": [
+      {
+        "h": "The three water categories",
+        "body": [
+          "Category is about contamination, and it is the first question a restorer asks, ahead of how much water there is."
+        ],
+        "table": {
+          "head": ["Category", "Also called", "Source examples", "What it means for materials"],
+          "rows": [
+            ["Category 1", "Clean water", "Broken supply line, clean source", "Many materials can be dried and kept if addressed quickly"],
+            ["Category 2", "Gray water", "Appliance discharge, groundwater seepage, toilet overflow (no solids)", "Some contamination; more porous materials removed"],
+            ["Category 3", "Black water", "Sewer backup, flood water, river water", "Grossly contaminated; porous materials that contacted it are generally removed"]
+          ]
+        }
+      },
+      {
+        "h": "Categories get worse over time",
+        "body": [
+          "A category is not fixed. The IICRC S500 recognizes that Category 1 water can degrade to Category 2, and then to Category 3, as it sits and bacteria multiply. In a warm basement that shift can happen within 24 to 48 hours. This is one more reason speed matters: a clean-water loss left for days is no longer a clean-water loss. Storm and sewer water, covered under [[basement-sewage-backup-cleanup|sewage backup cleanup]], usually starts at Category 2 or 3."
+        ]
+      },
+      {
+        "h": "The four classes of water loss",
+        "body": [
+          "Where category measures contamination, class measures how much water the structure absorbed and how fast it will evaporate. That drives how much drying equipment is needed and for how long."
+        ],
+        "table": {
+          "head": ["Class", "Roughly means"],
+          "rows": [
+            ["Class 1", "Least water; little absorption; slow evaporation"],
+            ["Class 2", "A whole room affected; water wicked up walls; carpet and pad wet"],
+            ["Class 3", "The most water; walls, ceilings and subfloor saturated; fastest evaporation needed"],
+            ["Class 4", "Deeply bound moisture in materials like hardwood, plaster and concrete; specialty drying"]
+          ]
+        }
+      },
+      {
+        "h": "Why this matters for your basement",
+        "body": [
+          "Put together, category and class explain the plan. Category drives what is removed versus cleaned, which connects to [[basement-water-damaged-material-removal|material removal]] and [[flood-cleanup-sanitization|cleanup and sanitization]]. Class drives the drying setup and timeline, which is [[structural-drying-dehumidification|structural drying]]. A homeowner who understands both can read an estimate and a drying plan with far more confidence."
+        ]
+      }
+    ],
+    "faqs": [
+      { "q": "What category of water is a flooded basement?", "a": "It depends on the source. A clean supply-line leak is Category 1, groundwater seepage is often Category 2, and sewer backup or storm flood water is Category 3. The category can also worsen the longer the water sits." },
+      { "q": "Is groundwater Category 2 or 3?", "a": "Groundwater seeping into a basement is commonly treated as Category 2 (gray water), but it can be Category 3 if it is mixed with sewage or has been sitting and contaminating. A restorer assesses it on site." },
+      { "q": "What is the difference between a water damage category and class?", "a": "Category measures how contaminated the water is (1 clean, 2 gray, 3 black), which decides what is safe to keep. Class measures how much water is present and how fast it will dry (1 through 4), which decides the drying equipment and timeline." }
+    ],
+    "relatedServices": ["basement-sewage-backup-cleanup", "flood-cleanup-sanitization", "basement-water-damaged-material-removal"],
+    "relatedBlogs": ["what-to-remove-after-basement-flood", "is-basement-floodwater-dangerous"]
+  },
+
+  "how-to-get-rid-of-musty-basement-smell": {
+    "title": "How to Get Rid of a Musty Basement Smell",
+    "h1": "How to Get Rid of a Musty Basement Smell",
+    "metaDescription": "A musty basement smell means moisture feeding mold or mildew. Learn why masking it fails, how to find the source, and the steps that actually clear the odor for good.",
+    "category": "Odor",
+    "date": "2026-11-29",
+    "intro": "A musty basement smell is almost always moisture feeding mold or mildew, so air fresheners and deodorizers do nothing lasting. The only approach that works is finding and removing the moisture source, then cleaning and drying what is left. If the smell gets stronger after rain, that is a strong sign water is getting in from outside.",
+    "sections": [
+      {
+        "h": "What the smell actually is",
+        "body": [
+          "That earthy, damp odor comes from microbial growth, mold and mildew, living on moist materials. It is a symptom, not the problem, which is why covering it never lasts: the source keeps producing the smell. A musty odor that intensifies after rain points to water intrusion through walls, windows or the slab."
+        ]
+      },
+      {
+        "h": "Find the moisture source first",
+        "body": [
+          "Before treating the air, track down where the moisture is coming from: a plumbing leak, seepage through the foundation, condensation on cold surfaces, or water trapped under flooring and behind walls after a past flood. Hidden moisture is exactly what [[basement-moisture-detection|moisture detection]] is for, and it is often the reason an odor keeps coming back."
+        ]
+      },
+      {
+        "h": "Remove or dry the source, then clean",
+        "body": [
+          "Once the source is found, the fix is to remove contaminated porous materials that are holding the smell, dry the space with a dehumidifier and airflow, and then clean hard surfaces. Cleaning concrete and other hard surfaces helps, but it is not a substitute for fixing the moisture, and a dehumidifier controls dampness without, on its own, removing an established odor."
+        ],
+        "table": {
+          "head": ["Likely source", "What actually fixes it"],
+          "rows": [
+            ["Damp materials growing mold or mildew", "Remove or fully dry the material"],
+            ["Foundation seepage or a leak", "Stop the water, then dry"],
+            ["High humidity and poor airflow", "Dehumidify and improve ventilation"],
+            ["Trapped water under floors or in walls", "Locate with [[basement-moisture-detection|moisture detection]] and dry"],
+            ["Residual odor after the source is gone", "Professional [[basement-flood-odor-removal|odor removal]], such as thermal fogging or hydroxyl"]
+          ]
+        }
+      },
+      {
+        "h": "When the smell keeps coming back",
+        "body": [
+          "A musty smell that returns means the source was missed: moisture in a wall cavity or subfloor, contamination in [[basement-hvac-duct-flood-cleanup|HVAC ductwork]], or a drain issue. That is the point at which professional [[basement-flood-odor-removal|odor removal]] and [[structural-drying-dehumidification|structural drying]] earn their keep, because they target the source rather than the air."
+        ]
+      }
+    ],
+    "faqs": [
+      { "q": "Why does my basement smell musty after it rains?", "a": "Because rain is driving moisture into the basement through walls, windows or the slab, and that moisture feeds mold and mildew. A smell that spikes after rain is a reliable sign of water intrusion rather than just stale air." },
+      { "q": "Does a dehumidifier get rid of a musty basement smell?", "a": "A dehumidifier helps by controlling the moisture that feeds the odor, but on its own it usually does not remove an established smell. You still have to fix the moisture source and remove or clean the materials holding the odor." },
+      { "q": "Do vinegar or baking soda remove musty basement odor?", "a": "They can help on surface odors and light mildew, but they do not fix the underlying moisture or reach mold inside porous materials, so the smell returns if the source is left in place." },
+      { "q": "Is a musty basement smell a health concern?", "a": "The smell signals mold and moisture, which affect indoor air quality and are worth addressing. This site does not offer medical advice; health questions belong to a doctor. The practical fix is removing the moisture and the materials harboring it." }
+    ],
+    "relatedServices": ["basement-flood-odor-removal", "basement-moisture-detection", "structural-drying-dehumidification"],
+    "relatedBlogs": ["basement-mold-after-flooding", "water-under-basement-flooring"]
+  },
+
+  "how-to-file-water-damage-insurance-claim": {
+    "title": "How to File a Water Damage Insurance Claim, Step by Step",
+    "h1": "How to File a Water Damage Insurance Claim",
+    "metaDescription": "A step-by-step guide to filing a water damage insurance claim: stop the source, confirm coverage, document the damage, file promptly, and work with the adjuster.",
+    "category": "Insurance",
+    "date": "2026-11-29",
+    "intro": "Water damage is one of the most common home insurance claims, and whether yours is paid often comes down to two things: whether the cause is covered, and how well you documented it. This is the process from the first minutes through the adjuster visit. It is general information, not a coverage determination, because only your insurer can decide your specific claim.",
+    "sections": [
+      {
+        "h": "Step 1: stop the source and prevent further damage",
+        "body": [
+          "Most policies require you to take reasonable steps to prevent further damage once a loss happens. Stop the water at the source if you safely can, get the standing water out, and begin drying. Keep receipts for anything you spend on emergency mitigation, because that is often reimbursable, and do not make permanent repairs until the damage is documented."
+        ]
+      },
+      {
+        "h": "Step 2: figure out whether it is covered",
+        "body": [
+          "Coverage follows the water source. Sudden and accidental damage, such as a burst pipe, is commonly covered by a standard homeowners policy. Water that rises from outside, such as storm or surface flooding, is generally excluded and needs separate flood insurance. Sewer or drain backup usually requires a specific endorsement. The distinctions are laid out in [[blog:flooded-basement-insurance-coverage|does insurance cover a flooded basement]]."
+        ]
+      },
+      {
+        "h": "Step 3: document everything before cleanup",
+        "body": [
+          "Documentation is what makes or breaks a water claim. Photograph and video the source and the damage before you clean, list the damaged belongings, and keep damaged samples where you can. This record is the evidence the insurer uses to evaluate the claim."
+        ],
+        "table": {
+          "head": ["Step", "What to do", "Why it matters"],
+          "rows": [
+            ["Mitigate", "Stop the source, extract, start drying, keep receipts", "Required by most policies; limits the loss"],
+            ["Confirm coverage", "Identify the water source and check the policy", "Coverage depends entirely on the cause"],
+            ["Document", "Photos, video, inventory, keep samples", "This is the evidence for the claim"],
+            ["File promptly", "Contact the insurer right away", "Delays can complicate or weaken a claim"],
+            ["Work the claim", "Meet deadlines, cooperate with the adjuster", "Keeps the claim moving to settlement"]
+          ]
+        }
+      },
+      {
+        "h": "Step 4: file promptly and work with the adjuster",
+        "body": [
+          "Contact your insurer as soon as the home is safe, because delays can complicate a claim. An adjuster will be assigned, may inspect the damage and will request documentation. Expect to pay your deductible, with the insurer covering the covered remainder up to your limits. Keep copies of every communication."
+        ]
+      },
+      {
+        "h": "If reconstruction is needed",
+        "body": [
+          "Remember that the emergency work and the rebuild are usually separate. Mitigation stabilizes the basement, then [[basement-flood-damage-reconstruction|reconstruction]] puts it back together, and the two are often estimated separately. What drives those numbers is in [[blog:flooded-basement-cleanup-cost|what flooded basement cleanup cost depends on]]."
+        ]
+      }
+    ],
+    "faqs": [
+      { "q": "Does homeowners insurance cover water damage?", "a": "It depends on the cause. Sudden and accidental damage like a burst pipe is often covered; overland flooding from outside needs separate flood insurance; and sewer backup usually needs an endorsement. Your policy and insurer determine any specific loss." },
+      { "q": "How long do I have to file a water damage claim?", "a": "File as soon as the home is safe. Policies expect prompt notice and set their own deadlines, and delays can complicate a claim or be used to question it. Document first, then file quickly." },
+      { "q": "Will filing a water damage claim raise my premium?", "a": "It can, because claims history is a factor insurers weigh, and water claims are common. For a very small loss, some homeowners weigh the repair against the deductible before filing. That is a personal decision, not something this site can decide for you." },
+      { "q": "Should I hire a public adjuster?", "a": "Some homeowners use a public adjuster for large or disputed claims to represent their side, while many claims are handled directly with the insurer. It is optional and depends on the size and complexity of the loss." }
+    ],
+    "relatedServices": ["basement-flood-damage-reconstruction", "basement-contents-restoration", "structural-drying-dehumidification"],
+    "relatedBlogs": ["flooded-basement-insurance-coverage", "flooded-basement-cleanup-cost"]
+  },
+
+  "burst-pipe-basement-flood": {
+    "title": "Burst Pipe in the Basement: What to Do First",
+    "h1": "Burst Pipe in the Basement: What to Do First",
+    "metaDescription": "A burst pipe floods a basement fast. The right order: shut off the main water, cut power if safe, drain the faucets, document, then call a plumber and cleanup.",
+    "category": "Causes",
+    "date": "2026-11-29",
+    "intro": "A burst pipe can put inches of water in a basement in minutes, and the first few of those minutes matter most. The priority order is simple: shut off the water, cut power to the area if it is safe, drain the pressure out of the lines, then document and call for help. Doing them in that order limits the damage more than anything a cleanup crew can do later.",
+    "sections": [
+      {
+        "h": "1. Shut off the main water supply",
+        "body": [
+          "This is the first and most important step. Find the main shut-off valve, usually where the water line enters the house, often in the basement near the meter, and turn it clockwise to close it. If the valve is buried or you cannot reach it, call your water utility or a plumber to shut it off. Nothing else helps while water is still flowing."
+        ]
+      },
+      {
+        "h": "2. Turn off power to the area if it is safe",
+        "body": [
+          "Water and electricity are a dangerous mix. If water has reached outlets, appliances or the panel, cut power to the affected area, but only if you can reach the breaker without standing in water. If you cannot do it safely, call an electrician or the utility."
+        ]
+      },
+      {
+        "h": "3. Drain the faucets",
+        "body": [
+          "With the main off, open the faucets, starting with the lowest ones, to drain the water left in the pipes and relieve pressure. This helps stop the burst section from leaking further while you arrange repairs."
+        ],
+        "table": {
+          "head": ["Step", "Action"],
+          "rows": [
+            ["1", "Shut off the main water valve (clockwise)"],
+            ["2", "Cut power to the affected area if you can reach the panel safely"],
+            ["3", "Open faucets to drain the lines and relieve pressure"],
+            ["4", "Photograph the damage for insurance"],
+            ["5", "Call a plumber for the pipe and a cleanup crew for extraction and drying"]
+          ]
+        }
+      },
+      {
+        "h": "4. Document, then call for the pipe and the cleanup",
+        "body": [
+          "Photograph the damage before you clean, because a burst pipe is usually an insurance matter. Then make two calls: a plumber to repair the pipe, and a cleanup crew for [[flood-water-removal|water extraction]] and [[structural-drying-dehumidification|structural drying]], since the water left behind soaks into drywall and flooring the same as any flood. Wet, unsalvageable materials are handled under [[basement-water-damaged-material-removal|material removal]]."
+        ]
+      },
+      {
+        "h": "Is a burst pipe covered by insurance?",
+        "body": [
+          "A sudden, accidental burst pipe is one of the losses standard homeowners policies commonly cover, unlike water that rises from outside. Coverage still depends on your policy and the circumstances. See [[blog:flooded-basement-insurance-coverage|insurance coverage]] and, for the claim itself, [[blog:how-to-file-water-damage-insurance-claim|how to file a water damage claim]]."
+        ]
+      }
+    ],
+    "faqs": [
+      { "q": "Where is my main water shut-off valve?", "a": "Usually where the water line enters the home, often in the basement near the meter, or in a crawl space or near the water heater. Turn it clockwise to close it. If it is buried or stuck, your water utility or a plumber can shut it off." },
+      { "q": "Is a burst pipe covered by homeowners insurance?", "a": "A sudden and accidental burst pipe is commonly covered by standard homeowners insurance, unlike overland flooding. Coverage depends on your policy and the circumstances, and freezing-related bursts can have their own conditions, so confirm with your insurer." },
+      { "q": "What do I do if a frozen pipe bursts?", "a": "The steps are the same: shut off the main water, cut power to the area if safe, drain the faucets, document and call a plumber. To reduce the risk of freezing, keep faucets dripping in extreme cold and insulate exposed pipes." },
+      { "q": "How much damage can a burst pipe cause?", "a": "A lot, quickly. A burst supply line keeps flowing until the water is shut off, so it can put significant water into a basement in minutes. That is why shutting off the main is the first move, before anything else." }
+    ],
+    "relatedServices": ["flood-water-removal", "structural-drying-dehumidification", "basement-water-damaged-material-removal"],
+    "relatedBlogs": ["what-to-do-when-basement-floods", "flooded-basement-insurance-coverage"]
+  },
+
+  "basement-flooded-after-heavy-rain": {
+    "title": "Why Your Basement Floods After Heavy Rain, and What to Do",
+    "h1": "Basement Flooded After Heavy Rain",
+    "metaDescription": "When a basement floods after heavy rain, the water came from outside. Learn why it happens, why that water is treated as contaminated, what to do, and how it is insured.",
+    "category": "Causes",
+    "date": "2026-11-29",
+    "intro": "When a basement floods after heavy rain, the water came from outside, and that single fact shapes both how you respond and how it is likely covered. Rain overwhelms drainage, raises the groundwater table and finds its way in through window wells, wall cracks and floor seams. Because it traveled over ground, it is treated as contaminated even when it looks clear.",
+    "sections": [
+      {
+        "h": "Why heavy rain floods basements",
+        "body": [
+          "Several things happen at once in a hard rain. Surface drainage gets overwhelmed, the soil around the foundation saturates and presses water against the walls, window wells fill, and any existing crack or seam becomes an entry point. If the basement relies on a sump pump, a heavy storm can overwhelm it or knock out the power that runs it, which is covered in [[blog:sump-pump-failure-basement-cleanup|sump pump failure cleanup]]."
+        ],
+        "table": {
+          "head": ["Entry point", "Why rain gets in"],
+          "rows": [
+            ["Window wells", "Fill with runoff and spill over the sill"],
+            ["Foundation cracks", "Saturated soil pushes water through gaps"],
+            ["Floor and wall seams", "Rising groundwater finds the cove joint"],
+            ["Overwhelmed or failed sump pump", "More water than the pump can move, or an outage"],
+            ["Poor grading and downspouts", "Water pooling against the house instead of draining away"]
+          ]
+        }
+      },
+      {
+        "h": "The water is usually contaminated",
+        "body": [
+          "Rain and groundwater that reach a basement have traveled over soil and surfaces, so they are generally treated as Category 2 or 3 water rather than clean. Keep it off skin and away from children and pets, and do not assume it is safe because it looks clear. The hazards are detailed in [[blog:is-basement-floodwater-dangerous|is basement floodwater dangerous]]."
+        ]
+      },
+      {
+        "h": "What to do",
+        "body": [
+          "Safety comes first: do not enter standing water that may be energized, and confirm the power to the area is off. Do not rush to pump out a deeply flooded basement, because the saturated soil outside can crack the foundation if the water is removed too fast. Once it is safe, extract the water and dry the structure. The full sequence is in [[basement-storm-flood-cleanup|storm flood cleanup]] and [[flood-water-removal|flood water removal]]."
+        ]
+      },
+      {
+        "h": "Insurance and stopping it from happening again",
+        "body": [
+          "Coverage is the sticking point with rain flooding. Water that rises or flows in from outside is generally excluded from standard homeowners policies and falls under separate flood insurance, which is explained in [[blog:flooded-basement-insurance-coverage|insurance coverage]]. Because rain flooding tends to recur, the prevention steps in [[blog:how-to-prevent-basement-flooding|how to prevent basement flooding]] are worth doing before the next storm."
+        ]
+      }
+    ],
+    "faqs": [
+      { "q": "Is rainwater that floods a basement dangerous?", "a": "It is generally treated as contaminated. Rain and groundwater travel over soil and surfaces and pick up bacteria and debris, so they are handled as Category 2 or 3 water even when clear, and kept away from skin, children and pets." },
+      { "q": "Why does my basement flood only when it rains hard?", "a": "Because hard rain overwhelms drainage, saturates the soil and raises groundwater, which then enters through window wells, cracks and floor seams, or overwhelms the sump pump. The cleanup addresses this event, but recurring rain flooding points to a drainage or entry issue worth fixing." },
+      { "q": "Does homeowners insurance cover rain flooding in the basement?", "a": "Usually not. Water that enters from outside, including heavy rain and rising groundwater, is generally excluded from standard homeowners policies and covered by separate flood insurance instead. Your insurer determines any specific loss." },
+      { "q": "How do I stop my basement from flooding when it rains?", "a": "Move water away from the foundation (gutters, downspouts, grading), keep the sump pump running with a battery backup, seal foundation cracks, and cover window wells. The full checklist is in how to prevent basement flooding." }
+    ],
+    "relatedServices": ["basement-storm-flood-cleanup", "flood-water-removal", "basement-moisture-detection"],
+    "relatedBlogs": ["what-to-do-when-basement-floods", "how-to-prevent-basement-flooding"]
+  },
+
+  "how-to-dry-out-a-flooded-basement": {
+    "title": "How to Dry Out a Basement After a Flood",
+    "h1": "How to Dry Out a Basement After a Flood",
+    "metaDescription": "Drying a flooded basement is two jobs: remove the water, then remove the moisture inside materials. Why fans alone fail, how air movers and dehumidifiers work, and how to verify.",
+    "category": "Drying",
+    "date": "2026-11-29",
+    "intro": "Drying a basement is a two-part job that people often get half right. First you remove the standing water, then you remove the moisture left inside the materials. Fans alone move air but do not pull moisture out, so real drying pairs airflow with dehumidification and is confirmed with moisture readings, not by how a surface feels. The target is to dry the affected materials within about 24 to 48 hours to limit mold.",
+    "sections": [
+      {
+        "h": "Step 1: get the standing water out",
+        "body": [
+          "Drying cannot start while water is pooling. Extract the standing water first with a pump or wet/dry vacuum for smaller volumes, which is the job of [[flood-water-removal|flood water removal]]. Remember that removing the water you can see is the start of drying, not the end of it."
+        ]
+      },
+      {
+        "h": "Step 2: combine air movement with dehumidification",
+        "body": [
+          "This is where drying succeeds or fails. Air movers push air across wet surfaces to speed evaporation, moving moisture from the material into the air. Dehumidifiers then pull that moisture out of the air so it does not simply redeposit elsewhere in the basement. Run air movers without dehumidification and you just raise the humidity. The two together, sized to the space, are the core of [[structural-drying-dehumidification|structural drying]]."
+        ],
+        "table": {
+          "head": ["Tool", "Role", "On its own"],
+          "rows": [
+            ["Air mover", "Speeds evaporation from wet surfaces", "Raises humidity; moisture lingers"],
+            ["Dehumidifier", "Removes moisture from the air", "Surfaces dry slowly without airflow"],
+            ["Moisture meter", "Confirms materials have reached a dry target", "The only reliable proof of completion"]
+          ]
+        }
+      },
+      {
+        "h": "Step 3: open up what is trapping moisture",
+        "body": [
+          "Moisture hides. Pull wet baseboards, remove saturated carpet pad, and check under flooring and behind walls, because a dry-looking floor can sit over a soaked subfloor. Finding that hidden water is [[basement-moisture-detection|moisture detection]], and water trapped under floors has its own guide in [[blog:water-under-basement-flooring|water under basement flooring]]."
+        ]
+      },
+      {
+        "h": "Step 4: verify it is actually dry",
+        "body": [
+          "The job is finished when moisture readings in the affected materials reach a target compared to an unaffected dry standard, not when the surface feels dry or a set number of days has passed. Building or laying new flooring over materials that were never verified dry is what traps moisture and causes mold later. How long this takes is covered in [[blog:how-long-does-basement-flood-cleanup-take|how long does basement flood cleanup take]]."
+        ]
+      },
+      {
+        "h": "When DIY drying is not enough",
+        "body": [
+          "A small, clean-water event in an unfinished space can sometimes be dried by a careful homeowner. Contaminated water, a large area, a finished basement, or any sign of hidden moisture are reasons to bring in verified drying, as weighed in [[blog:diy-vs-professional-basement-cleanup|DIY vs professional cleanup]]."
+        ]
+      }
+    ],
+    "faqs": [
+      { "q": "How long does it take to dry out a flooded basement?", "a": "Often several days of monitored drying, but the real answer is that it is done when moisture readings reach a target, not on a fixed date. The goal is to dry affected materials within about 24 to 48 hours of the flood to limit mold, then continue until readings confirm completion." },
+      { "q": "Can I dry a basement with just fans?", "a": "Not well. Fans move air and speed surface evaporation, but they push moisture into the air rather than removing it, so humidity rises and materials dry slowly. Effective drying pairs air movers with a dehumidifier." },
+      { "q": "Do I need a dehumidifier to dry a flooded basement?", "a": "For anything beyond a minor spill, yes. The dehumidifier removes the moisture that air movers lift into the air; without it, that moisture just redeposits elsewhere in the basement and drying stalls." },
+      { "q": "How do I know when my basement is completely dry?", "a": "By moisture readings, not appearance. A meter compares the affected materials to an unaffected dry standard, and the basement is dry when they match. A surface can feel dry while the subfloor or wall cavity underneath is still wet." }
+    ],
+    "relatedServices": ["structural-drying-dehumidification", "basement-moisture-detection", "flood-water-removal"],
+    "relatedBlogs": ["how-long-does-basement-flood-cleanup-take", "diy-vs-professional-basement-cleanup"]
   }
 }
