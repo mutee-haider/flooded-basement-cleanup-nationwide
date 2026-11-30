@@ -994,5 +994,435 @@
     ],
     "relatedServices": ["structural-drying-dehumidification", "basement-moisture-detection", "flood-water-removal"],
     "relatedBlogs": ["how-long-does-basement-flood-cleanup-take", "diy-vs-professional-basement-cleanup"]
+  },
+
+  "signs-of-water-damage-in-basement": {
+    "title": "Signs of Water Damage in a Basement (Including the Hidden Ones)",
+    "h1": "Signs of Water Damage in a Basement",
+    "metaDescription": "The early and hidden signs of basement water damage, from a musty smell and stains to efflorescence and bowing walls, and what each one is telling you to check next.",
+    "category": "Detection",
+    "date": "2026-11-30",
+    "intro": "Most basement water damage announces itself quietly before it ever becomes standing water. A musty smell, a faint stain, a patch of bubbling paint: these are the early signals, and catching them is the difference between a small fix and a major one. The trick is knowing which signs are cosmetic and which are telling you water is moving where you cannot see it.",
+    "sections": [
+      {
+        "h": "The sign people notice first: smell",
+        "body": [
+          "A persistent musty or earthy odor is usually the earliest warning, often before anything is visible, because it comes from mold and mildew feeding on moisture behind walls or under flooring. If the smell gets stronger after rain, treat that as a near-certain sign of water intrusion rather than stale air. The odor itself is covered in [[blog:how-to-get-rid-of-musty-basement-smell|how to get rid of a musty basement smell]]."
+        ]
+      },
+      {
+        "h": "What to look for, sign by sign",
+        "body": [
+          "Beyond smell, a handful of visual cues map to specific problems. Some are surface-level; others point to moisture inside the structure."
+        ],
+        "table": {
+          "head": ["Sign", "What it usually means"],
+          "rows": [
+            ["Musty smell, worse after rain", "Active moisture feeding mold or mildew"],
+            ["Yellow-brown stains on walls or ceiling", "Water has traveled through the material"],
+            ["Bubbling or peeling paint", "Moisture pushing out from behind the surface"],
+            ["White chalky residue (efflorescence)", "Water moving through concrete or masonry"],
+            ["Warped or cupped flooring, soft spots", "Water in or under the floor assembly"],
+            ["Drywall soft or pulling from screws", "Saturation inside the wall, not just the surface"],
+            ["Cracks or bowing in foundation walls", "Outside water pressure against the foundation"],
+            ["Rust on appliance legs or fasteners", "Recurring dampness at floor level"]
+          ]
+        }
+      },
+      {
+        "h": "The hidden damage a look will miss",
+        "body": [
+          "The most costly water damage is the kind you cannot see: moisture trapped in a wall cavity, under vinyl plank, or in the subfloor, where a surface can look bone dry over a soaked assembly. Confirming it takes meters and, sometimes, a small inspection opening, which is the job of [[basement-moisture-detection|moisture detection]]. Water hiding under floors has its own guide in [[blog:water-under-basement-flooring|water under basement flooring]]."
+        ]
+      },
+      {
+        "h": "Why acting early pays off",
+        "body": [
+          "Every one of these signs gets worse with time, and moisture that sits long enough turns into mold within 24 to 48 hours and begins to degrade materials. Finding the source and drying it early keeps a minor issue from becoming demolition and [[basement-flood-damage-reconstruction|reconstruction]]. If a sign points to active or past flooding, the response steps are in [[blog:what-to-do-when-basement-floods|what to do when your basement floods]]."
+        ]
+      }
+    ],
+    "faqs": [
+      { "q": "What is the first sign of water damage in a basement?", "a": "Usually a musty or earthy smell, often before anything is visible, because mold and mildew start feeding on hidden moisture. A smell that intensifies after rain is a strong sign of water getting in rather than just stale basement air." },
+      { "q": "What is the white powder on my basement walls?", "a": "That chalky white residue is efflorescence, a mineral deposit left when water moves through concrete or masonry and evaporates. It is a sign that moisture is passing through the wall, so it points to a water-intrusion source worth tracking down." },
+      { "q": "Can a basement have water damage without visible water?", "a": "Yes, and it is common. Moisture hides in wall cavities, under flooring and in the subfloor, so a surface can look dry over a wet assembly. That is why professionals confirm it with moisture meters rather than by appearance." },
+      { "q": "When should I call a professional about basement water signs?", "a": "If you see stains, peeling paint, warping, bowing walls or a persistent musty smell, it is worth an inspection, because those indicate moisture in the structure. The longer it sits, the higher the risk of mold and structural damage." }
+    ],
+    "relatedServices": ["basement-moisture-detection", "structural-drying-dehumidification", "basement-flood-odor-removal"],
+    "relatedBlogs": ["basement-mold-after-flooding", "water-under-basement-flooring"]
+  },
+
+  "wet-drywall-repair-or-replace": {
+    "title": "Water-Damaged Drywall: Repair or Replace?",
+    "h1": "Water-Damaged Drywall: Repair or Replace?",
+    "metaDescription": "When wet drywall can be dried and repaired versus when it has to be replaced, based on the water category, how long it was wet, and whether mold is present.",
+    "category": "Material decisions",
+    "date": "2026-11-30",
+    "intro": "Whether water-damaged drywall can be repaired or has to be replaced comes down to three things: what kind of water touched it, how long it stayed wet, and whether it has started to break down or grow mold. Clean water caught quickly often allows a repair. Contaminated water, long saturation, or softening usually means replacement, because disinfecting a surface does not fix what the water did inside the panel.",
+    "sections": [
+      {
+        "h": "The water category decides more than the amount",
+        "body": [
+          "The single biggest factor is the water category. Drywall touched briefly by clean water from a supply line can often be dried and kept. Drywall that absorbed gray or black water, such as a sewer backup or storm flooding, is generally removed, because the contamination soaks into the gypsum and paper where a surface cleaning cannot reach. That connects directly to [[flood-cleanup-sanitization|cleanup and sanitization]] and, for the worst cases, [[basement-sewage-backup-cleanup|sewage backup cleanup]]."
+        ]
+      },
+      {
+        "h": "Repair or replace, at a glance",
+        "body": [
+          "Here is how the common situations usually break down. Moisture readings make the final call, because a wall can look dry on the surface while the cavity behind it is still wet."
+        ],
+        "table": {
+          "head": ["Situation", "Usual decision"],
+          "rows": [
+            ["Clean water, brief exposure, dried fast and verified", "Repair possible"],
+            ["Water wicked only a few inches up, no softening", "Dry and monitor; often repairable"],
+            ["Contaminated (gray or black) water contact", "Replace"],
+            ["Drywall soft, crumbling, or sagging", "Replace"],
+            ["Visible mold on or behind the drywall", "Replace the affected sections"],
+            ["Insulation behind it is wet", "Open the wall; usually replace both"]
+          ]
+        }
+      },
+      {
+        "h": "Why the flood cut exists",
+        "body": [
+          "When drywall is removed after flooding, it is usually cut in a straight line above the water line, commonly about a foot above the highest point water reached, and deeper flooding means a higher cut. This flood cut removes the wet, unsalvageable section and the insulation behind it while leaving the sound upper wall, and it lets the cavity dry. The removal itself is covered under [[basement-water-damaged-material-removal|water-damaged material removal]], and putting the wall back is [[basement-flood-damage-reconstruction|reconstruction]]."
+        ]
+      },
+      {
+        "h": "Do not skip finding the source",
+        "body": [
+          "Repairing or replacing drywall without fixing what wet it just resets the clock. Before closing a wall back up, the moisture source has to be found and the cavity confirmed dry with readings, which is where [[basement-moisture-detection|moisture detection]] and [[structural-drying-dehumidification|structural drying]] come in. The broader keep-or-remove picture is in [[blog:what-to-remove-after-basement-flood|what to remove after a basement flood]]."
+        ]
+      }
+    ],
+    "faqs": [
+      { "q": "Does wet drywall always need to be replaced?", "a": "No. Drywall touched briefly by clean water and dried quickly, with readings confirming it is dry, can often be kept. Drywall that absorbed contaminated water, stayed wet, softened, or grew mold is replaced, because the damage is inside the panel, not just on the surface." },
+      { "q": "How do I know if drywall is damaged inside the wall?", "a": "Surface appearance is not enough. Signs include softness, sagging, drywall pulling away from its screws, staining that keeps spreading, and a musty smell. A moisture meter, and sometimes a small inspection opening, confirms whether the cavity is wet." },
+      { "q": "How high do you cut drywall after a flood?", "a": "Commonly about a foot above the highest point the water reached, so the full wet zone and the insulation behind it come out. Deeper flooding calls for a higher cut, and very deep flooding can mean removing wall material well up toward the ceiling." },
+      { "q": "Can I just dry wet drywall with a fan?", "a": "Sometimes, for a minor clean-water event, but a fan only moves air. It does not confirm the cavity and insulation are dry, and it does nothing about contamination. For anything beyond a small, clean, quickly-caught area, verified drying or replacement is the safer call." }
+    ],
+    "relatedServices": ["basement-water-damaged-material-removal", "structural-drying-dehumidification", "basement-flood-damage-reconstruction"],
+    "relatedBlogs": ["what-to-remove-after-basement-flood", "basement-mold-after-flooding"]
+  },
+
+  "how-to-save-water-damaged-belongings": {
+    "title": "How to Save Water-Damaged Belongings: Furniture, Photos, Documents and Electronics",
+    "h1": "How to Save Water-Damaged Belongings",
+    "metaDescription": "A practical, source-backed guide to salvaging water-damaged furniture, photos, documents and electronics after a basement flood, including the freezing trick the experts use.",
+    "category": "Contents",
+    "date": "2026-11-30",
+    "intro": "After a basement flood, a lot of what looks ruined can actually be saved if you act fast and handle each material the right way. The two rules that matter most: flood water may be contaminated, so protect yourself first, and anything you cannot dry within about 48 hours should be frozen to buy time before mold sets in. FEMA's guidance on salvaging family treasures is the basis for most of what follows.",
+    "sections": [
+      {
+        "h": "Safety and the 48-hour clock",
+        "body": [
+          "Flood water can carry sewage and chemicals, so FEMA advises wearing gloves, protective clothing and eye protection while handling soaked items. After that, the enemy is time: items that cannot be dried within roughly 48 hours should be frozen. Freezing photos, books, documents and textiles stops mold, keeps ink from running and buys you time to restore them later when you are not in crisis mode."
+        ]
+      },
+      {
+        "h": "Handling each type of item",
+        "body": [
+          "Different materials need different handling, and a few common instincts (wringing, direct sun, high heat) do more harm than good."
+        ],
+        "table": {
+          "head": ["Item", "What to do"],
+          "rows": [
+            ["Photographs", "Rinse gently in clean water, air-dry image-side up, do not let anything touch the surface; if stuck together, do not force them apart"],
+            ["Books and documents", "Air-dry, or freeze if you cannot dry within 48 hours; interleave pages with paper towels"],
+            ["Wood furniture", "Clean with a damp sponge, then air-dry slowly indoors, never in the sun, to avoid warping and cracking"],
+            ["Textiles and clothing", "Rinse, press out water (do not wring), air-dry; freeze if you cannot get to them"],
+            ["Metal objects", "Rinse with clean water and blot dry immediately to limit rust"],
+            ["Electronics", "Do not power on; leave unplugged and have a specialist evaluate before use"]
+          ]
+        }
+      },
+      {
+        "h": "What usually cannot be saved",
+        "body": [
+          "Be realistic about porous items that soaked up contaminated water. Mattresses, upholstered furniture, carpet padding and many soft goods exposed to gray or black water are generally discarded, because they cannot be reliably decontaminated. The broader material view is in [[blog:what-to-remove-after-basement-flood|what to remove after a basement flood]], and professional handling of belongings is [[basement-contents-restoration|contents restoration]]."
+        ]
+      },
+      {
+        "h": "Document before you discard, and consider a pack-out",
+        "body": [
+          "Photograph damaged belongings before cleaning or throwing anything away, because that record supports an insurance claim, as explained in [[blog:how-to-file-water-damage-insurance-claim|how to file a water damage claim]]. For a larger loss, items worth keeping can be inventoried and moved to secure storage through [[basement-contents-pack-out-storage|pack-out and storage]] while the basement is restored."
+        ]
+      }
+    ],
+    "faqs": [
+      { "q": "Can water-damaged photos be saved?", "a": "Often yes. Rinse them gently in clean water and air-dry them image-side up without letting anything touch the surface. If photos are stuck together, do not force them apart; and if you cannot dry items within about 48 hours, freezing them stops mold and buys time for restoration." },
+      { "q": "How do I dry water-damaged wood furniture?", "a": "Clean it with a damp sponge, then let it air-dry slowly indoors. Never dry wood furniture in direct sun or with high heat, because uneven, rapid drying causes warping, cracking and fading. For valuable pieces, a furniture conservator can advise." },
+      { "q": "Why should I freeze water-damaged books and documents?", "a": "Freezing stops mold from growing and keeps ink and dyes from running, which effectively pauses the damage. It buys you time to dry and restore paper items properly instead of losing them in the first 48 hours." },
+      { "q": "Are water-damaged electronics safe to use?", "a": "Not until a specialist checks them. Leave them off and unplugged, because powering on a wet device can cause further damage or a shock hazard. Whether they can be recovered depends on the exposure and the water category." }
+    ],
+    "relatedServices": ["basement-contents-restoration", "basement-contents-pack-out-storage", "flood-cleanup-sanitization"],
+    "relatedBlogs": ["what-to-remove-after-basement-flood", "how-to-file-water-damage-insurance-claim"]
+  },
+
+  "can-water-damaged-hardwood-floors-be-saved": {
+    "title": "Can Water-Damaged Hardwood Floors Be Saved?",
+    "h1": "Can Water-Damaged Hardwood Floors Be Saved?",
+    "metaDescription": "When water-damaged hardwood floors can be dried and restored versus replaced, why cupping and buckling matter, and the drying mistakes that ruin a salvageable floor.",
+    "category": "Material decisions",
+    "date": "2026-11-30",
+    "intro": "Water-damaged hardwood can often be saved, but the outcome depends almost entirely on how fast professional drying starts and what the water did to the boards and the subfloor. Clean water, caught within a day or two and dried the right way, gives the best odds. Contaminated water, long soaking, severe buckling or a swollen subfloor move the floor toward replacement.",
+    "sections": [
+      {
+        "h": "How water damages hardwood",
+        "body": [
+          "Wood is hygroscopic, meaning it absorbs and releases moisture, and it does so unevenly after a flood. That uneven swelling shows up as cupping (edges rise higher than the center), crowning (the center rises) and, at the severe end, buckling or tenting, where boards lift off the subfloor entirely. The longer water sits, and the more it soaks the subfloor beneath, the worse the distortion."
+        ]
+      },
+      {
+        "h": "Saved or replaced: what tips the decision",
+        "body": [
+          "Mild to moderate cupping from clean water, with a subfloor that dried quickly, is often recoverable. Buckling, contaminated water or a swollen, delaminating subfloor usually is not."
+        ],
+        "table": {
+          "head": ["Factor", "Leans toward saving", "Leans toward replacing"],
+          "rows": [
+            ["Water category", "Clean water", "Gray or black water"],
+            ["Time wet", "Dried within 24 to 48 hours", "Saturated for days"],
+            ["Distortion", "Mild to moderate cupping", "Buckling or tenting boards"],
+            ["Subfloor", "Dry or quickly dried", "Swollen, soft or delaminating"],
+            ["Mold", "None", "Mold under or around the boards"]
+          ]
+        }
+      },
+      {
+        "h": "The drying has to be controlled",
+        "body": [
+          "The most common way a salvageable floor gets ruined is rushed drying. High heat or aggressive air causes the surface to dry faster than the core, which cracks boards and worsens cupping, and sanding a floor before it has fully re-acclimated locks in the distortion. Professionals dry the floor and the subfloor together, monitor moisture daily, and let the wood re-acclimate before any repair. That measured process is the heart of [[structural-drying-dehumidification|structural drying]] and [[basement-flooring-subfloor-restoration|flooring and subfloor restoration]]."
+        ]
+      },
+      {
+        "h": "Do not trust a dry-looking surface",
+        "body": [
+          "A hardwood floor can feel dry on top while moisture is trapped in the subfloor, which leads to delayed cupping and mold weeks later. Confirming the whole assembly is dry takes meter readings, not a hand on the boards, which is why [[basement-moisture-detection|moisture detection]] pairs with any hardwood drying. Hidden water under floors is covered in [[blog:water-under-basement-flooring|water under basement flooring]]."
+        ]
+      }
+    ],
+    "faqs": [
+      { "q": "Can hardwood floors be saved after water damage?", "a": "Often, yes, if drying starts within about 24 to 48 hours, the water was clean, and the subfloor is dried too. Mild to moderate cupping is frequently recoverable. Severe buckling, contaminated water, mold, or a swollen subfloor push the floor toward replacement." },
+      { "q": "Will cupped hardwood flatten back out?", "a": "Mild cupping can often flatten as the wood dries evenly and re-acclimates, which is why professionals avoid rushing. Sanding too early, before the moisture has equalized, locks the distortion in and can ruin an otherwise savable floor." },
+      { "q": "Should I use a heater to dry my wet hardwood floor?", "a": "No. High heat dries the surface faster than the core and causes cracking and worse cupping. Hardwood is dried with controlled air movement and dehumidification, and the subfloor is dried at the same time, monitored with moisture readings." },
+      { "q": "How long do I have to save a wet hardwood floor?", "a": "The best odds come from starting professional drying within 24 to 48 hours. After that, boards and the subfloor keep absorbing moisture, distortion worsens, and the chance of saving the floor drops." }
+    ],
+    "relatedServices": ["basement-flooring-subfloor-restoration", "basement-moisture-detection", "structural-drying-dehumidification"],
+    "relatedBlogs": ["water-under-basement-flooring", "what-to-remove-after-basement-flood"]
+  },
+
+  "sump-pump-maintenance-and-testing": {
+    "title": "Sump Pump Maintenance and Testing: A Simple Checklist",
+    "h1": "Sump Pump Maintenance and Testing",
+    "metaDescription": "How to test and maintain a sump pump so it works when the storm hits: the bucket test, how often to check it, cleaning the pit, the discharge line, and battery backup.",
+    "category": "Prevention",
+    "date": "2026-11-30",
+    "intro": "A sump pump is only a defense against basement flooding if it actually runs when groundwater surges, and the time to find out it has failed is not during the storm. Testing it is simple: pour water into the pit and confirm the pump kicks on and clears it. Doing that a few times a year, plus a little cleaning and a backup for power outages, is most of what keeps a basement dry.",
+    "sections": [
+      {
+        "h": "The basic test takes five minutes",
+        "body": [
+          "FEMA's test is about as simple as home maintenance gets: pour a bucket of water into the sump pit and the pump should turn on, pump the water out, and shut off on its own. If it does not start, runs without pumping, or keeps running after the pit empties, something needs attention before the next heavy rain."
+        ]
+      },
+      {
+        "h": "A short maintenance routine",
+        "body": [
+          "Beyond the test, a few checks keep the system reliable. Unplug the pump before cleaning anything, and reconnect power last."
+        ],
+        "table": {
+          "head": ["Task", "How often"],
+          "rows": [
+            ["Pour-water test (pump turns on and clears the pit)", "Every few months, and before spring and fall storms"],
+            ["Clean the pit, inlet screen and check for debris", "A few times a year"],
+            ["Check the discharge line is clear and directs water well away from the foundation", "A few times a year"],
+            ["Inspect the check valve and float switch for sticking or wear", "A few times a year"],
+            ["Test the battery backup and replace the battery", "Test regularly; replace every few years"],
+            ["Professional inspection", "About once a year"]
+          ]
+        }
+      },
+      {
+        "h": "Why a battery backup matters so much",
+        "body": [
+          "The storms that cause basement flooding are also the storms that knock out power, and a standard sump pump stops the moment the power does. FEMA recommends a battery-operated backup so the pump keeps running through an outage. A failed or powerless pump is one of the most common flooding causes, as covered in [[blog:sump-pump-failure-basement-cleanup|sump pump failure cleanup]]."
+        ]
+      },
+      {
+        "h": "Maintenance is one piece of prevention",
+        "body": [
+          "A healthy sump pump is a cornerstone of keeping a basement dry, but it works alongside good drainage and a sealed foundation. The full picture is in [[blog:how-to-prevent-basement-flooding|how to prevent basement flooding]]. And if the pump does fail and water gets in, the response is [[basement-storm-flood-cleanup|storm flood cleanup]] and [[flood-water-removal|flood water removal]]."
+        ]
+      }
+    ],
+    "faqs": [
+      { "q": "How do I test my sump pump?", "a": "Pour a bucket of water into the sump pit until the float rises. The pump should switch on, pump the water out, and shut off by itself. If it does not start, does not clear the water, or keeps running, it needs attention before the next storm." },
+      { "q": "How often should I test my sump pump?", "a": "Every few months is a good habit, and especially before the spring and fall storm seasons. Testing before a major forecasted storm is also wise, so you are not discovering a failure when you need the pump most." },
+      { "q": "Do I really need a battery backup sump pump?", "a": "It is strongly recommended. The heavy storms that cause basement flooding frequently cause power outages, and a standard pump stops without power. FEMA recommends a battery-operated backup so the pump keeps running through an outage." },
+      { "q": "Where should the sump pump discharge?", "a": "Well away from the foundation so the water does not simply drain back toward the basement. A common recommendation is to direct the discharge at least about 20 feet from the house, and to keep the line clear of clogs and freezing." }
+    ],
+    "relatedServices": ["basement-storm-flood-cleanup", "flood-water-removal", "basement-moisture-detection"],
+    "relatedBlogs": ["sump-pump-failure-basement-cleanup", "how-to-prevent-basement-flooding"]
+  },
+
+  "flooded-furnace-what-to-do": {
+    "title": "Flooded Furnace: What to Do After a Basement Flood",
+    "h1": "Flooded Furnace: What to Do",
+    "metaDescription": "If flood water reached your furnace, do not run it. Learn the safety steps, why a flooded furnace must be professionally inspected, and when it can be repaired versus replaced.",
+    "category": "HVAC",
+    "date": "2026-11-30",
+    "intro": "If flood water reached your furnace, the most important thing is what not to do: do not turn it on. A flood-affected heating system has to be shut down and professionally inspected before it runs again, because wet gas and electrical components are a genuine safety hazard and running a contaminated system can spread problems through the house. Whether it can be repaired or must be replaced depends mostly on how deep the water got.",
+    "sections": [
+      {
+        "h": "First, make it safe",
+        "body": [
+          "Shut off the power and the fuel to the unit before anything else. If you cannot reach the furnace switch safely, cut power at the main panel or have the utility do it, and stand on a dry surface when touching any switch. If the system runs on propane, take extra care, because propane is heavier than air and can collect in a basement, so a leak is especially dangerous in a low space."
+        ]
+      },
+      {
+        "h": "Do not run it until it is inspected",
+        "body": [
+          "Any heating system exposed to flooding should be professionally inspected, cleaned and reconditioned before reuse. Even if a control appears to work after being submerged, safety devices that were underwater may be unreliable and are often unfit for continued use. Running a wet system risks electrical failure, and a flooded gas burner or cracked part can create a carbon monoxide hazard. This is specialist work, which is why it sits under [[basement-hvac-duct-flood-cleanup|HVAC and duct flood cleanup]] rather than general water cleanup."
+        ]
+      },
+      {
+        "h": "Repair or replace: how deep did the water get?",
+        "body": [
+          "Depth is the clearest guide to the outcome. The electronics and controls are usually the first casualties, and a unit that was fully submerged is often a replacement."
+        ],
+        "table": {
+          "head": ["How high the water reached", "Typical outlook"],
+          "rows": [
+            ["Below the unit, only the base got damp", "May be cleaned and dried after inspection"],
+            ["Up to the controls or burners", "Control board and components often need replacement"],
+            ["Fully submerged furnace", "Commonly replaced; submerged safety devices are not reusable"],
+            ["Contaminated (sewage or storm) water", "Components and ductwork liners often replaced"]
+          ]
+        }
+      },
+      {
+        "h": "Ducts, contamination and the claim",
+        "body": [
+          "The furnace is only part of the system. Ductwork that held contaminated water, especially with porous internal liners, is frequently cleaned or replaced, and the refrigerant and gas components have their own safety checks. Because flooded HVAC is often part of an insurance claim, document it before any work, as explained in [[blog:how-to-file-water-damage-insurance-claim|how to file a water damage claim]], and keep people clear until it is assessed, per [[blog:is-basement-floodwater-dangerous|is basement floodwater dangerous]]."
+        ]
+      }
+    ],
+    "faqs": [
+      { "q": "Can I run my furnace after it was flooded?", "a": "No. A flood-affected furnace must be shut down and professionally inspected before it runs again. Wet gas and electrical components are a safety hazard, and running the system can spread contamination and risk a carbon monoxide problem." },
+      { "q": "Can a flooded furnace be saved?", "a": "It depends on how deep the water got. If only the base got damp, it may be cleaned and dried after inspection. If water reached the controls or burners, components often need replacement, and a fully submerged furnace is commonly replaced because submerged safety devices are not reliable." },
+      { "q": "What should I do first if my furnace flooded?", "a": "Shut off the power and the fuel to the unit, standing on a dry surface or having the utility cut power if you cannot reach it safely. Then leave it off and have a qualified HVAC professional inspect it before any attempt to restart it." },
+      { "q": "Is a flooded furnace covered by insurance?", "a": "It can be, depending on the cause and your policy. Flooded gas and oil appliances are often addressed through flood insurance or disaster assistance for qualifying events. Document the damage before work begins, and your insurer determines any specific claim." }
+    ],
+    "relatedServices": ["basement-hvac-duct-flood-cleanup", "basement-moisture-detection", "flood-cleanup-sanitization"],
+    "relatedBlogs": ["is-basement-floodwater-dangerous", "what-to-do-when-basement-floods"]
+  },
+
+  "basement-flooded-while-away-what-to-do": {
+    "title": "Came Home to a Flooded Basement: What to Do After Water Has Sat",
+    "h1": "Basement Flooded While You Were Away",
+    "metaDescription": "Returning to a basement that flooded while you were away is different from catching it live. Why water that sat changes the cleanup, the mold risk, and what to do first.",
+    "category": "Scenarios",
+    "date": "2026-11-30",
+    "intro": "Walking into a flooded basement that happened while you were away is a different situation from catching a flood as it starts, because the water has had time to work. The response steps are the same at first (safety, then extraction and drying), but the decisions shift toward removal rather than rescue, because standing water and mold change the math after a day or two.",
+    "sections": [
+      {
+        "h": "Safety first, same as any flood",
+        "body": [
+          "Start exactly where any flood response starts. Do not enter standing water that may be in contact with electricity, confirm the power to the area is off, and treat the water as contaminated, since water that sat is almost certainly no longer clean. If the furnace or HVAC was underwater, leave it off until it is inspected, as covered in [[blog:flooded-furnace-what-to-do|flooded furnace: what to do]]. The general first steps are in [[blog:what-to-do-when-basement-floods|what to do when your basement floods]]."
+        ]
+      },
+      {
+        "h": "Why time changes everything",
+        "body": [
+          "Two things happen when water sits. First, the water category degrades: clean water turns gray and then black as bacteria multiply, often within 24 to 48 hours in a warm basement. Second, mold begins to grow in that same 24 to 48 hour window, and porous materials saturated beyond about 48 hours are generally discarded rather than dried. So a flood you return to days later usually means more removal than a flood caught live."
+        ],
+        "table": {
+          "head": ["What sat", "Likely outcome"],
+          "rows": [
+            ["Carpet and padding", "Usually removed after days of saturation"],
+            ["Drywall and insulation that wicked water", "Often removed, especially if contaminated"],
+            ["Porous belongings in the water", "Frequently not salvageable; document before discarding"],
+            ["Concrete and solid, non-porous surfaces", "Clean, disinfect and dry"],
+            ["The whole space", "Assume mold growth has started; contain and assess"]
+          ]
+        }
+      },
+      {
+        "h": "What to do right now",
+        "body": [
+          "Once it is safe, photograph everything for insurance before you move or discard anything, then get the standing water out and drying started, because every additional hour makes it worse. Given the mold risk and likely contamination, this is a situation where professional help is usually warranted, through [[flood-water-removal|water removal]], [[structural-drying-dehumidification|structural drying]] and, for ruined materials, [[basement-water-damaged-material-removal|material removal]]."
+        ]
+      },
+      {
+        "h": "Insurance and the sat-water problem",
+        "body": [
+          "Be aware that water which sat can complicate a claim. Insurers may question damage tied to a leak that went unaddressed, and coverage still depends on the original source. Document thoroughly and file promptly, as explained in [[blog:how-to-file-water-damage-insurance-claim|how to file a water damage claim]] and [[blog:flooded-basement-insurance-coverage|does insurance cover a flooded basement]]."
+        ]
+      }
+    ],
+    "faqs": [
+      { "q": "My basement flooded while I was on vacation. Is the water still safe?", "a": "Treat it as contaminated. Water that has sat for a day or more degrades from clean toward gray and black water as bacteria multiply, often within 24 to 48 hours in a warm basement, so keep it off skin and away from children and pets." },
+      { "q": "Will there be mold if the basement sat flooded for days?", "a": "Assume so. Mold generally begins growing within 24 to 48 hours of water exposure, so a basement that sat flooded for days has very likely started. Porous materials saturated beyond about 48 hours are usually removed rather than dried." },
+      { "q": "What is the first thing to do when I find a basement that already flooded?", "a": "Safety: do not enter standing water that could be energized, confirm the power is off, and do not run a furnace or HVAC that got wet. Then photograph the damage for insurance before you move anything, and get extraction and drying started quickly." },
+      { "q": "Can I still file an insurance claim if the water sat for days?", "a": "You can file, but water that went unaddressed can complicate a claim, and coverage depends on the original source. Document the damage thoroughly, file promptly, and remember that your insurer determines any specific loss." }
+    ],
+    "relatedServices": ["flood-water-removal", "structural-drying-dehumidification", "basement-water-damaged-material-removal"],
+    "relatedBlogs": ["basement-mold-after-flooding", "what-to-do-when-basement-floods"]
+  },
+
+  "does-a-flooded-basement-need-to-be-gutted": {
+    "title": "Does a Flooded Basement Need to Be Gutted?",
+    "h1": "Does a Flooded Basement Need to Be Gutted?",
+    "metaDescription": "Whether a flooded basement needs to be gutted depends on the water category, saturation and mold, not the amount of water. How much really has to come out, and why.",
+    "category": "Material decisions",
+    "date": "2026-11-30",
+    "intro": "Gutting a basement, tearing out drywall, insulation and flooring down to the studs and slab, is sometimes necessary and often not. The honest answer is that it depends on the water category, how long materials stayed wet, and whether mold is present, not simply on how much water came in. The goal of a good crew is to remove exactly what cannot be saved and no more.",
+    "sections": [
+      {
+        "h": "What drives a full gut versus a partial tear-out",
+        "body": [
+          "Clean water, caught quickly, can often be dried in place with minimal removal. Contaminated water changes the calculation, because gray and black water soak into porous materials that cannot be reliably decontaminated, which pushes toward removal. The deciding factors are the same ones that govern every material decision after a flood."
+        ],
+        "table": {
+          "head": ["Condition", "Points toward"],
+          "rows": [
+            ["Clean water, dried within 24 to 48 hours", "Minimal removal; dry in place"],
+            ["Gray or black (contaminated) water", "Removing porous materials it touched"],
+            ["Materials saturated for days", "Removal rather than drying"],
+            ["Mold already present", "Removing affected materials, with containment"],
+            ["Finished basement with drywall, insulation, carpet", "More removal than an unfinished space"],
+            ["Unfinished basement, mostly concrete", "Often little or no gutting"]
+          ]
+        }
+      },
+      {
+        "h": "Selective removal is the goal, not demolition for its own sake",
+        "body": [
+          "A proper approach is selective: a flood cut takes out wet drywall above the water line and the insulation behind it, saturated carpet pad comes up, and sound, clean materials stay. That targeted removal is [[basement-water-damaged-material-removal|water-damaged material removal]], and the wall or floor goes back during [[basement-flood-damage-reconstruction|reconstruction]]. Over-removal adds cost and rebuild; under-removal traps moisture and mold, so the aim is to match the removal to the damage."
+        ]
+      },
+      {
+        "h": "How the decision is actually made",
+        "body": [
+          "The call is not a guess. Moisture readings show which materials are wet and how deep, the water category sets what is safe to keep, and the condition of each material (soft, swollen, moldy) finishes the picture. That assessment is why [[basement-moisture-detection|moisture detection]] comes before the sledgehammer. The material-by-material view is in [[blog:what-to-remove-after-basement-flood|what to remove after a basement flood]], and the drywall-specific decision is in [[blog:wet-drywall-repair-or-replace|water-damaged drywall: repair or replace]]."
+        ]
+      },
+      {
+        "h": "Unfinished versus finished basements",
+        "body": [
+          "An unfinished basement that is mostly concrete and framing often needs little or no gutting after clean water, because concrete can be cleaned and dried and sound framing can dry in place. A finished basement, with drywall, insulation, carpet and built-ins, has far more porous material in the water's path, so it tends to need more removal. The finish, not just the flood, drives the scope."
+        ]
+      }
+    ],
+    "faqs": [
+      { "q": "Does a flooded basement always need to be gutted?", "a": "No. Clean water caught and dried within 24 to 48 hours often needs little removal. Gutting becomes necessary when the water was contaminated, materials stayed saturated for days, or mold is present, especially in a finished basement with drywall, insulation and carpet." },
+      { "q": "How much of a flooded basement has to be torn out?", "a": "Only what cannot be dried or decontaminated. That typically means a flood cut of wet drywall above the water line, the insulation behind it, and saturated carpet pad, while sound, clean concrete and framing stay. Moisture readings and the water category decide the exact scope." },
+      { "q": "Do I have to remove concrete after a basement flood?", "a": "No. Concrete is not removed; it is cleaned and dried, though it holds moisture after it looks dry and is checked with a meter before new flooring goes down. Gutting refers to porous materials like drywall, insulation and carpet, not the slab." },
+      { "q": "Why did one contractor want to gut more than another?", "a": "Usually because of how they read the water category, the moisture levels and the condition of the materials. A written scope and moisture documentation let you see the reasoning, which is why those matter when comparing proposals." }
+    ],
+    "relatedServices": ["basement-water-damaged-material-removal", "basement-flood-damage-reconstruction", "structural-drying-dehumidification"],
+    "relatedBlogs": ["what-to-remove-after-basement-flood", "wet-drywall-repair-or-replace"]
   }
 }
