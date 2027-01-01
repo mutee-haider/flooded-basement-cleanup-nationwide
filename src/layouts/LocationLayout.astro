@@ -1,0 +1,149 @@
+---
+import BaseLayout from "./BaseLayout.astro";
+import CTABand from "@components/CTABand.astro";
+import FAQ from "@components/FAQ.astro";
+import { linkify } from "@lib/linkify.js";
+import site from "@data/site.json";
+import services from "@data/services.json";
+import paData from "@data/locations-pa.json";
+
+export interface Props {
+  city: any;
+  state: any;
+}
+const { city, state } = Astro.props;
+
+// A focused set of related services for a location page (the recovery arc).
+const relatedSlugs = ["flood-water-removal", "structural-drying-dehumidification", "flood-cleanup-sanitization", "basement-sewage-backup-cleanup", "basement-moisture-detection", "basement-storm-flood-cleanup"];
+const byslug = Object.fromEntries(services.map((s) => [s.slug, s]));
+const relatedServices = relatedSlugs.map((s) => byslug[s]).filter(Boolean);
+
+// Sibling cities in the same PA set (for contextual internal links).
+const siblings = Object.values(paData.cities)
+  .filter((c) => c.slug !== city.slug)
+  .sort(() => 0)
+  .slice(0, 6);
+
+const url = `${site.url}/locations/${state.slug}/${city.slug}/`;
+
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: `Flooded Basement Cleanup in ${city.city}, ${state.abbr}`,
+  serviceType: "Flooded basement cleanup and water damage restoration referral",
+  description: city.metaDescription,
+  provider: { "@type": "Organization", name: site.legalName, url: site.url, telephone: site.phone },
+  areaServed: {
+    "@type": "City",
+    name: `${city.city}, ${state.name}`,
+    containedInPlace: { "@type": "AdministrativeArea", name: `${city.county}, ${state.name}` },
+  },
+  url,
+};
+const faqSchema = city.faqs && city.faqs.length ? {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: city.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+} : null;
+const schema = faqSchema ? [serviceSchema, faqSchema] : [serviceSchema];
+
+const breadcrumbs = [
+  { label: "Home", href: "/" },
+  { label: "Service Areas", href: "/locations/" },
+  { label: state.name, href: `/locations/${state.slug}/` },
+  { label: `${city.city}, ${state.abbr}` },
+];
+---
+
+<BaseLayout
+  title={city.metaTitle}
+  description={city.metaDescription}
+  canonical={`/locations/${state.slug}/${city.slug}/`}
+  type="service"
+  schema={schema}
+  breadcrumbs={breadcrumbs}
+>
+  <header class="page-header loc-head">
+    <div class="container">
+      <p class="eyebrow">{city.regionLabel} · {city.county}</p>
+      <h1>{city.h1}</h1>
+      <p class="lead">{city.lead}</p>
+      <div class="head-cta">
+        <a href={site.phoneHref} class="btn btn-call btn-lg">📞 Call {site.phone}</a>
+        <span class="head-note">24/7 emergency line · {city.city}, {state.abbr}</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container prose">
+      <p class="intro" set:html={linkify(city.intro)}></p>
+
+      {city.sections.map((sec) => (
+        <>
+          <h2>{sec.h}</h2>
+          {sec.body && sec.body.map((p) => <p set:html={linkify(p)}></p>)}
+          {sec.list && (
+            sec.list.ordered
+              ? <ol>{sec.list.items.map((it) => <li set:html={linkify(it)}></li>)}</ol>
+              : <ul>{sec.list.items.map((it) => <li set:html={linkify(it)}></li>)}</ul>
+          )}
+        </>
+      ))}
+
+      <div class="callout" style="margin-top: var(--space-8);">
+        <p style="margin:0;">Water in your basement now? Reach a flood cleanup provider serving {city.city} and {city.county} on the 24/7 line at <a href={site.phoneHref} class="callphone">{site.phone}</a>.</p>
+      </div>
+
+      <h2>Areas served around {city.city}</h2>
+      <p>A provider reached through this line serves {city.city} ({city.zips.join(", ")}) and nearby {city.county} communities, including {city.nearbyTowns.join(", ")}. Coverage and arrival times depend on local provider availability.</p>
+
+      <p class="sourceline">Safety and technical points on this page follow guidance from the <strong>EPA</strong>, <strong>CDC</strong>, <strong>FEMA / NFIP</strong> and the <strong>IICRC S500</strong> water damage restoration standard. {site.name} is an information and referral service, not a restoration contractor. See <a href="/how-it-works/">how it works</a> and <a href="/editorial-policy/">editorial and sources</a>.</p>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">The {city.city} basement flood recovery arc</h2>
+      <div class="grid grid-3 related-grid">
+        {relatedServices.map((s) => (
+          <a href={`/services/${s.slug}/`} class="card">
+            <div class="service-icon" aria-hidden="true">{s.icon}</div>
+            <h3>{s.title}</h3>
+            <p>{s.shortDescription}</p>
+            <span class="card-link">Learn more →</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <FAQ items={city.faqs} title={`Flooded basement cleanup in ${city.city}: frequently asked questions`} />
+
+  <section class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Other Pennsylvania areas</h2>
+      <p class="pa-intro">See more <a href={`/locations/${state.slug}/`}>Pennsylvania flooded basement cleanup</a> pages:</p>
+      <div class="state-chips">
+        {siblings.map((c) => (
+          <a class="chip" href={`/locations/${state.slug}/${c.slug}/`}>{c.city}, {state.abbr}</a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <CTABand heading={`Flooded basement in ${city.city}? Reach a ${state.name} provider on the 24/7 line.`} />
+</BaseLayout>
+
+<style>
+  .loc-head .eyebrow { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.8rem; font-weight: 700; color: var(--color-primary); margin-bottom: var(--space-2); }
+  .head-cta { margin-top: var(--space-6); display: flex; gap: var(--space-4); align-items: center; justify-content: center; flex-wrap: wrap; }
+  .head-note { color: var(--color-text-muted); font-size: 0.9rem; }
+  .prose .intro { font-size: 1.12rem; color: var(--color-text); }
+  .service-icon { font-size: 2rem; margin-bottom: var(--space-2); }
+  .pa-intro { text-align: center; margin-bottom: var(--space-4); }
+  .state-chips { display: flex; flex-wrap: wrap; gap: var(--space-2); justify-content: center; max-width: 900px; margin: 0 auto; }
+  .state-chips .chip { background: #fff; border: 1px solid var(--color-border); border-radius: 999px; padding: 8px 16px; font-weight: 500; color: var(--color-text); font-size: 0.95rem; text-decoration: none; }
+  .state-chips .chip:hover { border-color: var(--color-primary); color: var(--color-primary); }
+  .sourceline { font-size: 0.9rem; color: var(--color-text-muted); margin-top: var(--space-6); border-top: 1px solid var(--color-border); padding-top: var(--space-4); }
+</style>

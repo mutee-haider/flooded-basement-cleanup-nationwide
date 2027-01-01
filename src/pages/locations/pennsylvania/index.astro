@@ -1,0 +1,141 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import CTABand from "@components/CTABand.astro";
+import FAQ from "@components/FAQ.astro";
+import { linkify } from "@lib/linkify.js";
+import site from "@data/site.json";
+import services from "@data/services.json";
+import paData from "@data/locations-pa.json";
+
+const state = paData.state;
+const cities = Object.values(paData.cities);
+
+const relatedSlugs = ["flood-water-removal", "structural-drying-dehumidification", "basement-sewage-backup-cleanup"];
+const byslug = Object.fromEntries(services.map((s) => [s.slug, s]));
+const relatedServices = relatedSlugs.map((s) => byslug[s]).filter(Boolean);
+
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: `Flooded Basement Cleanup in ${state.name}`,
+  serviceType: "Flooded basement cleanup and water damage restoration referral",
+  description: state.metaDescription,
+  provider: { "@type": "Organization", name: site.legalName, url: site.url, telephone: site.phone },
+  areaServed: { "@type": "AdministrativeArea", name: `${state.name}, United States` },
+  url: `${site.url}/locations/${state.slug}/`,
+};
+const itemListSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: `Flooded basement cleanup areas in ${state.name}`,
+  itemListElement: cities.map((c, i) => ({
+    "@type": "ListItem",
+    position: i + 1,
+    name: `${c.city}, ${state.abbr}`,
+    url: `${site.url}/locations/${state.slug}/${c.slug}/`,
+  })),
+};
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: state.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+};
+const schema = [serviceSchema, itemListSchema, faqSchema];
+
+const breadcrumbs = [
+  { label: "Home", href: "/" },
+  { label: "Service Areas", href: "/locations/" },
+  { label: state.name },
+];
+---
+
+<BaseLayout
+  title={state.metaTitle}
+  description={state.metaDescription}
+  canonical={`/locations/${state.slug}/`}
+  type="service"
+  schema={schema}
+  breadcrumbs={breadcrumbs}
+>
+  <header class="page-header loc-head">
+    <div class="container">
+      <p class="eyebrow">{state.name} · Statewide 24/7 line</p>
+      <h1>{state.h1}</h1>
+      <p class="lead">{state.lead}</p>
+      <div class="head-cta">
+        <a href={site.phoneHref} class="btn btn-call btn-lg">📞 Call {site.phone}</a>
+        <span class="head-note">24/7 emergency line · statewide {state.name}</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container prose">
+      <p class="intro" set:html={linkify(state.intro)}></p>
+
+      {state.sections.map((sec) => (
+        <>
+          <h2>{sec.h}</h2>
+          {sec.body && sec.body.map((p) => <p set:html={linkify(p)}></p>)}
+          {sec.list && (
+            sec.list.ordered
+              ? <ol>{sec.list.items.map((it) => <li set:html={linkify(it)}></li>)}</ol>
+              : <ul>{sec.list.items.map((it) => <li set:html={linkify(it)}></li>)}</ul>
+          )}
+        </>
+      ))}
+
+      <div class="city-grid">
+        {cities.map((c) => (
+          <a class="city-card" href={`/locations/${state.slug}/${c.slug}/`}>
+            <span class="city-name">{c.city}, {state.abbr}</span>
+            <span class="city-meta">{c.county} · {c.regionLabel}</span>
+            <span class="city-link">Flooded basement cleanup →</span>
+          </a>
+        ))}
+      </div>
+
+      <div class="callout" style="margin-top: var(--space-8);">
+        <p style="margin:0;">Dealing with a flooded basement anywhere in {state.name}? Reach a local provider on the 24/7 line at <a href={site.phoneHref} class="callphone">{site.phone}</a>.</p>
+      </div>
+
+      <p class="sourceline">Safety and technical points on this page follow guidance from the <strong>EPA</strong>, <strong>CDC</strong>, <strong>FEMA / NFIP</strong> and the <strong>IICRC S500</strong> water damage restoration standard. {site.name} is an information and referral service, not a restoration contractor. See <a href="/how-it-works/">how it works</a> and <a href="/how-providers-are-selected/">how providers are selected</a>.</p>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Where cleanup starts in {state.name}</h2>
+      <div class="grid grid-3 related-grid">
+        {relatedServices.map((s) => (
+          <a href={`/services/${s.slug}/`} class="card">
+            <div class="service-icon" aria-hidden="true">{s.icon}</div>
+            <h3>{s.title}</h3>
+            <p>{s.shortDescription}</p>
+            <span class="card-link">Learn more →</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <FAQ items={state.faqs} title={`Flooded basement cleanup in ${state.name}: frequently asked questions`} />
+
+  <CTABand heading={`Flooded basement in ${state.name}? Reach a local provider on the 24/7 line.`} />
+</BaseLayout>
+
+<style>
+  .loc-head .eyebrow { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.8rem; font-weight: 700; color: var(--color-primary); margin-bottom: var(--space-2); }
+  .head-cta { margin-top: var(--space-6); display: flex; gap: var(--space-4); align-items: center; justify-content: center; flex-wrap: wrap; }
+  .head-note { color: var(--color-text-muted); font-size: 0.9rem; }
+  .prose .intro { font-size: 1.12rem; color: var(--color-text); }
+  .service-icon { font-size: 2rem; margin-bottom: var(--space-2); }
+  .city-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-4); margin: var(--space-8) 0; }
+  .city-card { display: flex; flex-direction: column; gap: 4px; background: #fff; border: 1px solid var(--color-border); border-radius: var(--radius); padding: var(--space-4) var(--space-5); text-decoration: none; transition: border-color .15s, box-shadow .15s; }
+  .city-card:hover { border-color: var(--color-primary); box-shadow: 0 4px 16px rgba(0,0,0,.06); }
+  .city-name { font-weight: 700; color: var(--color-navy); font-size: 1.05rem; }
+  .city-meta { color: var(--color-text-muted); font-size: 0.85rem; }
+  .city-link { color: var(--color-primary); font-size: 0.85rem; font-weight: 600; margin-top: 4px; }
+  .sourceline { font-size: 0.9rem; color: var(--color-text-muted); margin-top: var(--space-6); border-top: 1px solid var(--color-border); padding-top: var(--space-4); }
+  @media (max-width: 760px) { .city-grid { grid-template-columns: 1fr; } }
+</style>

@@ -1,0 +1,14 @@
+---
+import LocationLayout from "@layouts/LocationLayout.astro";
+import paData from "@data/locations-pa.json";
+
+export function getStaticPaths() {
+  return Object.values(paData.cities).map((city) => ({
+    params: { city: city.slug },
+    props: { city, state: paData.state },
+  }));
+}
+
+const { city, state } = Astro.props;
+---
+<LocationLayout city={city} state={state} />
